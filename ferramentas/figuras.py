@@ -186,6 +186,20 @@ CONSULTAS = {
   "onco13": ["endometrial adenocarcinoma histology", "endometrial cancer stages diagram", "hysterectomy specimen endometrial carcinoma"],
   "onco14": ["serous cystadenocarcinoma ovary", "ovarian cancer ultrasound", "high grade serous carcinoma ovary histology"],
   "onco15": ["dysgerminoma histology", "dysgerminoma ovary gross", "ovarian germ cell tumor MRI"],
+  # --- Mastologia (masto01–masto13): Ginecologia 2025, Obstetrícia 2025, Ginecologia 2022 ---
+  "masto01": ["E-cadherin", "hereditary diffuse gastric cancer", "lobular carcinoma breast histology"],
+  "masto02": ["breast conserving surgery", "sentinel lymph node biopsy breast", "mammography spiculated mass"],
+  "masto03": ["phyllodes tumor histology", "phyllodes tumor", "phyllodes tumour breast"],
+  "masto04": ["breast surgery operating room", "surgical hemostasis electrocautery", "Ginkgo biloba leaves"],
+  "masto05": ["ductal carcinoma in situ histology", "DCIS histopathology", "breast microcalcifications mammography"],
+  "masto06": ["intraductal papilloma ultrasound", "core needle biopsy breast ultrasound", "nipple discharge"],
+  "masto07": ["breast abscess ultrasound", "lactational mastitis", "breast abscess"],
+  "masto08": ["pregnant woman breast examination", "core needle biopsy", "chemotherapy infusion bag"],
+  "masto09": ["breast cyst ultrasound", "fine needle aspiration breast", "simple breast cyst"],
+  "masto10": ["intraductal papilloma histology", "intraductal papilloma", "bloody nipple discharge"],
+  "masto11": ["periductal mastitis", "subareolar abscess", "squamous metaplasia histology"],
+  "masto12": ["tamoxifen tablets", "tamoxifen", "selective estrogen receptor modulator"],
+  "masto13": ["breast MRI", "breast magnetic resonance imaging", "breast implant MRI"],
 }
 
 MIN_LADO = 400

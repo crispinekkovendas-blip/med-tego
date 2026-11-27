@@ -162,4 +162,18 @@ module.exports = {
   onco13: "Peça de histerectomia com adenocarcinoma do endométrio: invasão de menos da metade do miométrio, sem invasão angiolinfática e com linfonodos negativos, dispensa adjuvância.",
   onco14: "Cistoadenocarcinoma seroso do ovário em peça cirúrgica: massa sólido-cística papilífera, o tumor epitelial mais comum, com CA-125 alto na pós-menopausa.",
   onco15: "Disgerminoma do ovário durante a cirurgia, com o útero ao lado: salpingo-ooforectomia unilateral com estadiamento e linfonodos, preservando útero e ovário contralateral.",
+  /* --- Mastologia (masto01–masto13) ----------------------------------------- */
+  masto01: "Imuno-histoquímica para E-caderina num carcinoma lobular invasor: as células tumorais perdem a marcação que o tecido normal mantém, a assinatura da mutação em CDH1.",
+  masto02: "Cirurgia conservadora da mama, com a ferida da setorectomia aberta no quadrante do tumor: a retirada com margem que, somada ao sentinela e à radioterapia, equivale à mastectomia.",
+  masto03: "Histologia do tumor filoide em pequeno aumento: o estroma celular se projeta em folhas para dentro de fendas revestidas por epitélio, o desenho que o distingue do fibroadenoma.",
+  masto04: "Equipe cirúrgica durante uma biópsia mamária: a hemostasia cuidadosa, a delicadeza com os tecidos e a sutura sem tensão que previnem o hematoma da loja.",
+  masto05: "Carcinoma ductal in situ com calcificação no interior do ducto: a lesão que a mamografia mostra como microcalcificações e que se trata com setorectomia e radioterapia, sem sentinela.",
+  masto06: "Ultrassom com ducto dilatado e nódulo sólido em seu interior: o papiloma intraductal por trás do fluxo serossanguinolento, que se biopsia com agulha grossa.",
+  masto07: "Mama puerperal com abscesso drenado, hiperemia e secreção sanguinolenta pelo dreno: o tratamento com antibiótico, drenagem e esvaziamento, mantendo o aleitamento na outra mama.",
+  masto08: "Agulha de biópsia por fragmento, com a ponta cortante e a câmara de amostra: a core biópsia que diagnostica o câncer de mama da gestante com segurança.",
+  masto09: "Ultrassom da mama com cisto simples: imagem anecoica, oval, de paredes finas e reforço acústico posterior, que se esvazia com agulha fina quando dói.",
+  masto10: "Histologia do papiloma intraductal: eixos fibrovasculares ramificados revestidos por epitélio dentro de um ducto dilatado, a causa mais comum do fluxo papilar sanguinolento.",
+  masto11: "Metaplasia escamosa dos ductos lactíferos em pequeno aumento, com queratina obstruindo o ducto retroareolar: a lesão da mastite periductal da tabagista, origem do abscesso subareolar recidivante.",
+  masto12: "Frasco e comprimidos de tamoxifeno: o modulador seletivo do receptor de estrogênio que reduz pela metade o câncer de mama na mulher de alto risco pelo modelo de Gail.",
+  masto13: "Corte de ressonância magnética da mama com o tumor realçado pelo contraste: o exame de rastreamento anual da mulher de alto risco hereditário, desde os 25 anos, mesmo com prótese.",
 };

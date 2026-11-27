@@ -26,6 +26,7 @@ module.exports = {
     { id: "gine",  nome: "Ginecologia", curto: "Gine"  },
     { id: "repro", nome: "Reprodução",  curto: "Repro" },
     { id: "onco",  nome: "Oncologia",   curto: "Onco"  },
+    { id: "masto", nome: "Mastologia",  curto: "Masto" },
   ],
   /* uma fonte por prova (a FEBRASGO numera Ginecologia e Obstetrícia de 1 a 60, cada
      uma); os cadernos oficiais de 2023 a 2026 só existem na área do candidato (eduCAT),

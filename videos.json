@@ -1238,5 +1238,109 @@
   "q": null,
   "m": null,
   "busca": "Disgerminoma aos 12 anos — ooforectomia unilateral e linfadenectomia"
+ },
+ "masto01": {
+  "fonte": "tego2025g",
+  "numero": 6,
+  "tema": "Mutação em CDH1 — mastectomia redutora de risco entre 30 e 35 anos",
+  "q": null,
+  "m": null,
+  "busca": "Mutação em CDH1 — mastectomia redutora de risco entre 30 e 35 anos"
+ },
+ "masto02": {
+  "fonte": "tego2025g",
+  "numero": 8,
+  "tema": "Carcinoma de 2 cm com axila livre — conservadora, sentinela e RT",
+  "q": null,
+  "m": null,
+  "busca": "Carcinoma de 2 cm com axila livre — conservadora, sentinela e RT"
+ },
+ "masto03": {
+  "fonte": "tego2025g",
+  "numero": 24,
+  "tema": "Massa volumosa de crescimento rápido, estroma em folhas — filoide",
+  "q": null,
+  "m": null,
+  "busca": "Massa volumosa de crescimento rápido, estroma em folhas — filoide"
+ },
+ "masto04": {
+  "fonte": "tego2025g",
+  "numero": 28,
+  "tema": "Hematoma pós-nodulectomia — hemostasia e sutura sem tensão",
+  "q": null,
+  "m": null,
+  "busca": "Hematoma pós-nodulectomia — hemostasia e sutura sem tensão"
+ },
+ "masto05": {
+  "fonte": "tego2025g",
+  "numero": 47,
+  "tema": "Carcinoma intraductal de baixo grau — setorectomia e RT, sem sentinela",
+  "q": null,
+  "m": null,
+  "busca": "Carcinoma intraductal de baixo grau — setorectomia e RT, sem sentinela"
+ },
+ "masto06": {
+  "fonte": "tego2025g",
+  "numero": 51,
+  "tema": "Fluxo papilar serossanguinolento com lesão intraductal — core biópsia",
+  "q": null,
+  "m": null,
+  "busca": "Fluxo papilar serossanguinolento com lesão intraductal — core biópsia"
+ },
+ "masto07": {
+  "fonte": "tego2025o",
+  "numero": 8,
+  "tema": "Abscesso mamário na lactação — antibiótico, drenagem e manter o leite",
+  "q": null,
+  "m": null,
+  "busca": "Abscesso mamário na lactação — antibiótico, drenagem e manter o leite"
+ },
+ "masto08": {
+  "fonte": "tego2025o",
+  "numero": 21,
+  "tema": "Câncer de mama na gestação — core biópsia e quimio após 12 semanas",
+  "q": null,
+  "m": null,
+  "busca": "Câncer de mama na gestação — core biópsia e quimio após 12 semanas"
+ },
+ "masto09": {
+  "fonte": "tego2022g",
+  "numero": 35,
+  "tema": "Cisto simples doloroso — punção aspirativa com agulha fina",
+  "q": null,
+  "m": null,
+  "busca": "Cisto simples doloroso — punção aspirativa com agulha fina"
+ },
+ "masto10": {
+  "fonte": "tego2022g",
+  "numero": 36,
+  "tema": "Secreção sanguinolenta uniductal aos 42 anos — papiloma intraductal",
+  "q": null,
+  "m": null,
+  "busca": "Secreção sanguinolenta uniductal aos 42 anos — papiloma intraductal"
+ },
+ "masto11": {
+  "fonte": "tego2022g",
+  "numero": 37,
+  "tema": "Fístula periareolar de repetição na tabagista — abscesso subareolar",
+  "q": null,
+  "m": null,
+  "busca": "Fístula periareolar de repetição na tabagista — abscesso subareolar"
+ },
+ "masto12": {
+  "fonte": "tego2022g",
+  "numero": 40,
+  "tema": "Alto risco pelo modelo de Gail — quimioprevenção com tamoxifeno",
+  "q": null,
+  "m": null,
+  "busca": "Alto risco pelo modelo de Gail — quimioprevenção com tamoxifeno"
+ },
+ "masto13": {
+  "fonte": "tego2022g",
+  "numero": 41,
+  "tema": "Jovem de família BRCA1 com prótese — ressonância magnética anual",
+  "q": null,
+  "m": null,
+  "busca": "Jovem de família BRCA1 com prótese — ressonância magnética anual"
  }
 }

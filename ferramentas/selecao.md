@@ -91,3 +91,8 @@ domina (nove das 15: lesões precursoras, colposcopia, vacina, carcinoma invasor
 e a sua hemorragia), e o resto é endométrio (hiperplasia atípica, tamoxifeno,
 adjuvância), ovário (massa anexial, disgerminoma), vagina (NIVA) e BRCA1. A
 mama é Mastologia. Nenhuma repete tema de outra.
+
+
+## Mastologia (sessão 5, 2026-11-27 — 13 questões: 6 + 2 + 5)
+
+Todas as questões de mama das quatro provas, na ordem de `meta.fontes`: Ginecologia 2025 nº 6, 8, 24, 28, 47, 51 (`masto01`–`masto06`), Obstetrícia 2025 nº 8 e 21 (`masto07`–`masto08`), Ginecologia 2022 nº 35, 36, 37, 40, 41 (`masto09`–`masto13`); a Obstetrícia 2022 não tem questão de mama. Temas: risco hereditário (CDH1, família BRCA1 com prótese), quimioprevenção pelo modelo de Gail, carcinoma invasor inicial (conservadora, sentinela, radioterapia), carcinoma ductal in situ, câncer na gestação, tumor filoide, fluxo papilar e papiloma intraductal (duas questões, uma de 2025 e uma de 2022, com condutas diferentes: biópsia e diagnóstico), cisto simples sintomático, abscesso puerperal, abscesso subareolar recidivante da tabagista e complicações da cirurgia mamária. Nenhuma repete tema de outra; oito trazem a imagem da banca (mamografias, ultrassons e fotos clínicas, em `figuras/banca/`). Nenhuma anulada e nenhuma fora.

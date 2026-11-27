@@ -1393,5 +1393,122 @@
   "titulo": "File:Dysgerminoma surgery.jpg",
   "pagina": "https://commons.wikimedia.org/wiki/File:Dysgerminoma_surgery.jpg",
   "bytes": 78722
+ },
+ "masto01": {
+  "src": "figuras/masto01.jpg",
+  "w": 1400,
+  "h": 1047,
+  "fonte": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: Non · CC0 · Wikimedia Commons",
+  "titulo": "File:Chromogenic immunohistochemistry for E-cadherin in invasive lobular carcinoma.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Chromogenic_immunohistochemistry_for_E-cadherin_in_invasive_lobular_carcinoma.jpg",
+  "bytes": 136729
+ },
+ "masto02": {
+  "src": "figuras/masto02.jpg",
+  "w": 1200,
+  "h": 900,
+  "fonte": "Chintamani, Rohan Khandelwal, Megha Tandon, K Yashwant, Pranjal Kulshreshtha, Tu · CC BY-SA 2.0 · Wikimedia Commons",
+  "titulo": "File:Lumpectomy 02.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Lumpectomy_02.jpg",
+  "bytes": 173233
+ },
+ "masto03": {
+  "src": "figuras/masto03.jpg",
+  "w": 1400,
+  "h": 933,
+  "fonte": "Nephron · CC BY-SA 3.0 · Wikimedia Commons",
+  "titulo": "File:Phyllodes tumour - very low mag.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Phyllodes_tumour_-_very_low_mag.jpg",
+  "bytes": 479706
+ },
+ "masto04": {
+  "src": "figuras/masto04.jpg",
+  "w": 1400,
+  "h": 933,
+  "fonte": "Linda Bartlett (photographer) · Public domain · Wikimedia Commons",
+  "titulo": "File:Surgical breast biopsy.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Surgical_breast_biopsy.jpg",
+  "bytes": 314074
+ },
+ "masto05": {
+  "src": "figuras/masto05.jpg",
+  "w": 1400,
+  "h": 1399,
+  "fonte": "Ed Uthman · CC BY 2.0 · Wikimedia Commons",
+  "titulo": "File:Breast Ductal Carcinoma in Situ With Calcifications (5436471236).jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Breast_Ductal_Carcinoma_in_Situ_With_Calcifications_(5436471236).jpg",
+  "bytes": 552221
+ },
+ "masto06": {
+  "src": "figuras/masto06.jpg",
+  "w": 792,
+  "h": 592,
+  "fonte": "Nevit Dilmen · CC BY-SA 3.0 · Wikimedia Commons",
+  "titulo": "File:Ultrasound 12070I6 intraductal papilloma nevit.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Ultrasound_12070I6_intraductal_papilloma_nevit.jpg",
+  "bytes": 57849
+ },
+ "masto07": {
+  "src": "figuras/masto07.jpg",
+  "w": 1400,
+  "h": 1050,
+  "fonte": "Arturoborrero · CC BY-SA 4.0 · Wikimedia Commons",
+  "titulo": "File:Mama con drenaje.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mama_con_drenaje.jpg",
+  "bytes": 141461
+ },
+ "masto08": {
+  "src": "figuras/masto08.jpg",
+  "w": 964,
+  "h": 847,
+  "fonte": "Dr.onco · CC BY-SA 4.0 · Wikimedia Commons",
+  "titulo": "File:Core needle.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Core_needle.jpg",
+  "bytes": 29726
+ },
+ "masto09": {
+  "src": "figuras/masto09.jpg",
+  "w": 650,
+  "h": 560,
+  "fonte": "Nevit Dilmen · CC BY-SA 3.0 · Wikimedia Commons",
+  "titulo": "File:Breast ultrasound 110302093640 0942031.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Breast_ultrasound_110302093640_0942031.jpg",
+  "bytes": 57903
+ },
+ "masto10": {
+  "src": "figuras/masto10.jpg",
+  "w": 1400,
+  "h": 1047,
+  "fonte": "Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest: Non · CC0 · Wikimedia Commons",
+  "titulo": "File:Histopathology of intraductal papilloma.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Histopathology_of_intraductal_papilloma.jpg",
+  "bytes": 360793
+ },
+ "masto11": {
+  "src": "figuras/masto11.jpg",
+  "w": 1400,
+  "h": 933,
+  "fonte": "Nephron · CC BY-SA 3.0 · Wikimedia Commons",
+  "titulo": "File:Squamous metaplasia of the lactiferous ducts - very low mag.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Squamous_metaplasia_of_the_lactiferous_ducts_-_very_low_mag.jpg",
+  "bytes": 534573
+ },
+ "masto12": {
+  "src": "figuras/masto12.jpg",
+  "w": 1400,
+  "h": 1281,
+  "fonte": "Bill Branson (photogr�apher) · Public domain · Wikimedia Commons",
+  "titulo": "File:Tamoxifen cancer drug.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Tamoxifen_cancer_drug.jpg",
+  "bytes": 215400
+ },
+ "masto13": {
+  "src": "figuras/masto13.jpg",
+  "w": 1400,
+  "h": 933,
+  "fonte": "Unknown photographer · Public domain · Wikimedia Commons",
+  "titulo": "File:Mri of breast cancer.jpg",
+  "pagina": "https://commons.wikimedia.org/wiki/File:Mri_of_breast_cancer.jpg",
+  "bytes": 196847
  }
 }
