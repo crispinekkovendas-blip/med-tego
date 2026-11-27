@@ -30,6 +30,11 @@ PREFIXOS = {"anti", "auto", "contra", "extra", "infra", "intra", "semi", "sub", 
 NAO_SAO_COMPOSTOS = {"pré-via", "pré-vias", "pré-vio", "pré-vios", "inter-rogar", "inter-rogatório", "inter-romper",
                      "inter-rompida", "inter-rompido", "inter-rupção", "super-visão", "sub-stância", "sub-stituir",
                      "sem-pre"}
+# compostos que a quebra separa e nenhuma regra de prefixo reconhece (TEGO 2023)
+SAO_COMPOSTOS = {"pênis-vagina", "licença-maternidade", "licença-paternidade", "mãe-bebê", "mãe-filho", "feto-fetal", "útero-placentária"}
+# clíticos depois do verbo: "Encontra-se", "trata-se", "queixa-se"
+CLITICOS = {"se", "lhe", "lhes", "la", "lo", "las", "los", "me", "te"}
+
 
 def juntar_hifens(texto):
     texto = texto.replace("\xad\n", "").replace("\xad", "")
@@ -43,7 +48,9 @@ def juntar_hifens(texto):
         a, b = m.group(1), m.group(2)
         al = a.lower()
         composto = (a + "-" + b).lower()
-        mantem = composto not in NAO_SAO_COMPOSTOS and (al in SEMPRE_HIFEN or (al in PREFIXOS and (b[0].lower() == "h" or (b[0].lower() == al[-1] and al[-1] in "aeiou") or (al == "sub" and b[0].lower() in "br"))))
+        # prefixo diante de maiúscula (anti-Ro, anti-HIV), composto conhecido ou clítico: fica o hífen
+        mantem = composto not in NAO_SAO_COMPOSTOS and (composto in SAO_COMPOSTOS or b.lower() in CLITICOS
+                                                       or (al in PREFIXOS and b[:1].isupper()) or al in SEMPRE_HIFEN or (al in PREFIXOS and (b[0].lower() == "h" or (b[0].lower() == al[-1] and al[-1] in "aeiou") or (al == "sub" and b[0].lower() in "br"))))
         saida = a + "-" + b if mantem else a + b
         decisoes.append(f"{a}-/{b} → {saida}" + (" (mantido)" if mantem else ""))
         return saida

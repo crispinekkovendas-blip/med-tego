@@ -953,7 +953,7 @@ window.BANCO = {
   fonte: "tego2025o",
   edicao: 2025,
   numero: 46,
-  enunciado: "Puérpera de 19 anos de idade apresenta quadro de hemorragia pós-parto. No momento, queixase de sudorese e mal-estar. Ao exame, hipocorada 2+\\4+, frequência cardíaca de 134 bpm, PA = 78 x 58 mmHg. Resultado de hemograma coletado logo após o nascimento indica hemoglobina de 9,8 g/dL. Qual é a classificação da gravidade do choque?",
+  enunciado: "Puérpera de 19 anos de idade apresenta quadro de hemorragia pós-parto. No momento, queixa-se de sudorese e mal-estar. Ao exame, hipocorada 2+\\4+, frequência cardíaca de 134 bpm, PA = 78 x 58 mmHg. Resultado de hemograma coletado logo após o nascimento indica hemoglobina de 9,8 g/dL. Qual é a classificação da gravidade do choque?",
   alternativas: [
     "Leve.",
     "Grave.",

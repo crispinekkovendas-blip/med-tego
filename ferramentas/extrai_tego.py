@@ -84,7 +84,7 @@ def itens_da_pagina(page, leiaute):
         saida.append(it)
     return saida
 
-def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca):
+def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca, nao_rotulos=()):
     """Devolve (texto bruto já no estilo "NN.<TAB>…"/"(A)<TAB>…" com marcadores de imagem,
     {arquivo: (w, h)}, [(questão, linha que virou rótulo)])."""
     import fitz
@@ -94,6 +94,8 @@ def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca):
         if velho.startswith(fonte + "-"): os.remove(os.path.join(PASTA_BANCA, velho))
     linhas, tamanhos, rotulos, por_questao = [], {}, [], {}
     atual = None          # número oficial da questão corrente (já deslocado), ou None fora da faixa
+    ultimo = faixa[0] - 1  # último número impresso aceito: no guia, só o seguinte da sequência abre questão
+                           # (um "2-0" de fio de sutura no início da linha não é a questão 2 — Obstetrícia 2023 nº 38)
     acabou = False
     for pno in range(paginas[0] - 1, min(paginas[1], doc.page_count)):
         if acabou: break
@@ -106,7 +108,7 @@ def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca):
             r = fitz.Rect(it[3]["bbox"])
             caixa = fitz.Rect(r.x0 - 60, r.y0 - 20, r.x1 + 60, r.y1 + 30)
             # uma linha de alternativa ("A -", "A)") ou de número de questão nunca é rótulo, mesmo curta e colada à imagem
-            indices = [j for j, t in enumerate(itens) if t[0] == "texto" and j not in consumidos and eh_rotulo(t[3]) and not (NUM_GUIA.match(t[3].strip()) or ALT_CADERNO.match(t[3].strip()) or ALT_GUIA.match(t[3].strip())) and caixa.contains(fitz.Point((t[4].x0 + t[4].x1) / 2, (t[4].y0 + t[4].y1) / 2))]
+            indices = [j for j, t in enumerate(itens) if t[0] == "texto" and j not in consumidos and eh_rotulo(t[3]) and t[3].strip() not in nao_rotulos and not (NUM_GUIA.match(t[3].strip()) or ALT_CADERNO.match(t[3].strip()) or ALT_GUIA.match(t[3].strip())) and caixa.contains(fitz.Point((t[4].x0 + t[4].x1) / 2, (t[4].y0 + t[4].y1) / 2))]
             for j in indices: r |= itens[j][4]
             consumidos.update(indices)
             regioes[i] = (r, bool(indices))
@@ -126,9 +128,10 @@ def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca):
                     if m and atual is not None: linhas.append("(" + m.group(1) + ")\t" + limpo[m.end():]); continue
                 else:
                     m = NUM_GUIA.match(limpo)
+                    if m and int(m.group(1)) != ultimo + 1: m = None
                     if m and it[2] < 100 or m and it[2] > 350 and len(limpo) > len(m.group(0)):
                         # "31-" sozinho numa linha (a imagem vem antes do enunciado) também abre a questão
-                        n = int(m.group(1))
+                        n = int(m.group(1)); ultimo = n
                         atual = n - desloca if faixa[0] <= n <= faixa[1] else None
                         if atual is not None: linhas.append(f"{atual:02d}.\t" + limpo[m.end():])
                         continue
@@ -171,10 +174,11 @@ def main():
     ap.add_argument("--paginas", default=None, help="páginas a ler, ex.: 5-45 (padrão: todas)")
     ap.add_argument("--faixa", default=None, help="números a aceitar, ex.: 61-120 (padrão: 1-60)")
     ap.add_argument("--desloca", type=int, default=0, help="subtraído do número impresso (61–120 → 1–60)")
+    ap.add_argument("--nao-rotulos", default="", help="textos (separados por vírgula) que nunca viram rótulo de imagem, ex.: A,POP-Q")
     ap.add_argument("--saida", required=True)
     a = ap.parse_args()
     paginas = faixa_de(a.paginas, (1, 9999)); faixa = faixa_de(a.faixa, (1, 60))
-    bruto, tamanhos, rotulos = texto_e_imagens(a.pdf, a.fonte, a.leiaute, paginas, faixa, a.desloca)
+    bruto, tamanhos, rotulos = texto_e_imagens(a.pdf, a.fonte, a.leiaute, paginas, faixa, a.desloca, set(x for x in a.nao_rotulos.split(",") if x))
     with open(a.saida + "-rotulos.txt", "w", encoding="utf-8", newline="\n") as f: f.write("".join(f"{n}\t{s}\n" for n, s in rotulos))
     texto, decisoes = juntar_hifens(bruto)
     with open(a.saida + ".txt", "w", encoding="utf-8", newline="\n") as f: f.write(re.sub(r"(?m)^\[IMAGEM:[^\]]+\]\n", "", texto))

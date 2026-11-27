@@ -32,9 +32,10 @@ FONTES_PDF = {
     "tego2022o-caderno.pdf": ("1ec5818236de6c2c34aa6896361120a4", 1460186),
     "tego2022-gabarito-definitivo-medgrupo.pdf": ("7b339eaa0e7060630767c8c4e9bebab6", 3390881),
     "tego2025-guia-estrategia.pdf": ("26b740d840b5f07e983b2f458170632c", 14774300),
+    "tego2024-guia-estrategia.pdf": ("52151f79ddafe0aa95cdf7fbc4b4218f", 13372294),   # a prova de 2023
     "tego2026-edital.pdf": ("205be382c44f3a67d4a510675e7b54d3", 574469),
 }
-FONTES_TEGO = ("tego2025g", "tego2025o", "tego2022g", "tego2022o")
+FONTES_TEGO = ("tego2025g", "tego2025o", "tego2023g", "tego2023o", "tego2022g", "tego2022o")
 
 @teste
 def test_fontes_tego_baixadas():
@@ -187,7 +188,7 @@ def test_parse_fundatec_recursos():
     assert recursos(txt2) == {20: {"veredito": "MANTIDA", "letra": "D"}, 21: {"veredito": "ALTERA", "letra": "B"}}
     assert sem_veredito(txt2) == [22]
 
-# --- gabarito_tego.py: as quatro provas, 60 letras cada, nenhuma anulada ---------
+# --- gabarito_tego.py: as seis provas, 60 letras cada, nenhuma anulada ----------
 @teste
 def test_gabaritos_tego():
     for f in FONTES_TEGO:
@@ -198,6 +199,8 @@ def test_gabaritos_tego():
     g = gabarito_lido("tego2022o-gabarito.txt"); assert g[1] == "B" and g[2] == "D"
     g = gabarito_lido("tego2025g-gabarito.txt"); assert g[1] == "C" and g[60] == "A"
     g = gabarito_lido("tego2025o-gabarito.txt"); assert g[1] == "C" and g[2] == "A" and g[60] == "D"
+    g = gabarito_lido("tego2023g-gabarito.txt"); assert g[1] == "A" and g[2] == "C" and g[60] == "C"
+    g = gabarito_lido("tego2023o-gabarito.txt"); assert g[1] == "C" and g[2] == "A" and g[60] == "A"
 
 @teste
 def test_gabarito_tego_pares():
@@ -223,13 +226,20 @@ def test_extracao_tego():
             assert normalizar(q["enunciado"]) in cad and all(normalizar(a) in cad for a in q["alternativas"]), f"{fonte} {q['numero']} infiel ao texto"
         areas = {q["numero"]: q["area"] for q in qs}
         assert all(a in ("obst", "gine", "onco", "repro", "masto", "fora") for a in areas.values()), fonte + ": área fora de meta.areas"
-    # fora do banco só as três com alternativas em imagem
+    # fora do banco só as nove com alternativas em imagem (2023: miomas FIGO 6 e 1, mioma pediculado, DIU, postagens, portais)
     fora = {f: sorted(q["numero"] for q in json.loads(ler(f + "-questoes.json")) if "erro" in q) for f in FONTES_TEGO}
-    assert fora == {"tego2025g": [45], "tego2025o": [], "tego2022g": [54, 55], "tego2022o": []}, fora
+    assert fora == {"tego2025g": [45], "tego2025o": [], "tego2023g": [1, 11, 18, 27, 57, 59], "tego2023o": [], "tego2022g": [54, 55], "tego2022o": []}, fora
     assert all(q["area"] == "fora" for f in FONTES_TEGO for q in json.loads(ler(f + "-questoes.json")) if "erro" in q)
     # a Obstetrícia de 2025 vem numerada 61–120 no guia e aqui 1–60; a 1 é a gemelar, a 60 a última do guia
     por = {q["numero"]: q for q in json.loads(ler("tego2025o-questoes.json"))}
     assert por[1]["enunciado"].startswith("Secundigesta, 37 semanas") and por[60]["enunciado"].startswith("Gestante com 28 semanas")
+    # a prova de 2023 vem no Guia 2024 com as duas provas numeradas 1–60; a Ginecologia 46 recupera o "A" e o "POP-Q" da frase
+    por = {q["numero"]: q for q in json.loads(ler("tego2023g-questoes.json"))}
+    assert por[1]["enunciado"].startswith("Mulher de 37 anos, nuligesta") and "A descrição do estadiamento pelo POP-Q corresponde a:" in por[46]["enunciado"]
+    assert "pênis-vagina" in por[55]["enunciado"]
+    por = {q["numero"]: q for q in json.loads(ler("tego2023o-questoes.json"))}
+    assert por[1]["enunciado"].startswith("Gestante 24 semanas") and len(por[38]["alternativas"]) == 4 and por[60]["enunciado"].startswith("Primigesta a termo é internada")
+    assert "licença-maternidade" in por[20]["enunciado"] and "Encontra-se" in por[39]["enunciado"] and "anti-Ro" in por[42]["alternativas"][0]
     # o guia tem páginas de duas colunas: a 32 continua na coluna da direita e fecha com 4 alternativas
     por = {q["numero"]: q for q in json.loads(ler("tego2025g-questoes.json"))}
     assert por[32]["alternativas"][3].startswith("mastalgia") and por[33]["enunciado"].startswith("Mulher de 72 anos")

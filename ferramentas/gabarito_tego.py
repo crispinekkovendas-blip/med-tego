@@ -6,12 +6,16 @@ Dois leiautes de quadro, ambos lidos como pares número/letra em linhas sucessiv
 
   --leiaute caderno   o caderno oficial (2022): "GABARITO DA PROVA" / "Questão Gabarito" / 1 / C / 2 / A …
   --leiaute guia      o Guia da Aprovação TEGO 2026 (prova de 2025): "QUESTÕES RESPOSTAS" / 1 / C / 2 / C …,
-                      numerado 1–120 (Ginecologia 1–60, Obstetrícia 61–120): --faixa 61-120 --desloca 60
+                      numerado 1–120 (Ginecologia 1–60, Obstetrícia 61–120): --faixa 61-120 --desloca 60.
+                      No Guia 2024 (prova de 2023) as duas provas vêm numeradas 1–60; como cada quadro lê
+                      6000 caracteres adiante, o 1º já traz a Ginecologia inteira e o 3º a Obstetrícia inteira:
+                      --quadros 1-1 e --quadros 3-3
 
 Se um segundo PDF com o mesmo quadro é dado em --confere, os dois têm de bater letra por letra.
 
     python ferramentas/gabarito_tego.py --pdf ferramentas/cadernos/tego2022g-caderno.pdf --leiaute caderno --confere ferramentas/cadernos/tego2022-gabarito-definitivo-medgrupo.pdf --qual 1 --saida ferramentas/cadernos/tego2022g
     python ferramentas/gabarito_tego.py --pdf ferramentas/cadernos/tego2025-guia-estrategia.pdf --leiaute guia --faixa 61-120 --desloca 60 --saida ferramentas/cadernos/tego2025o
+    python ferramentas/gabarito_tego.py --pdf ferramentas/cadernos/tego2024-guia-estrategia.pdf --leiaute guia --quadros 3-3 --saida ferramentas/cadernos/tego2023o
 """
 import argparse, json, re, sys
 
@@ -42,8 +46,9 @@ def quadros(texto, leiaute):
         if len(d) >= 30: saida.append(d)
     return saida
 
-def letras(pdf, leiaute, qual, faixa, desloca):
+def letras(pdf, leiaute, qual, faixa, desloca, so_quadros=None):
     qs = quadros(texto_do_pdf(pdf), leiaute)
+    if so_quadros: qs = qs[so_quadros[0] - 1:so_quadros[1]]
     if not qs: raise SystemExit(f"nenhum quadro de gabarito em {pdf}")
     if leiaute == "caderno":
         d = qs[qual - 1]
@@ -64,10 +69,12 @@ def main():
     ap.add_argument("--desloca", type=int, default=0)
     ap.add_argument("--confere", default=None, help="segundo PDF com o mesmo quadro; tem de bater")
     ap.add_argument("--confere-qual", type=int, default=1)
+    ap.add_argument("--quadros", default=None, help="no guia, quais quadros juntar, ex.: 3-4 (padrão: todos)")
     ap.add_argument("--saida", required=True)
     a = ap.parse_args()
     faixa = tuple(int(x) for x in a.faixa.split("-"))
-    d = letras(a.pdf, a.leiaute, a.qual, faixa, a.desloca)
+    so = tuple(int(x) for x in a.quadros.split("-")) if a.quadros else None
+    d = letras(a.pdf, a.leiaute, a.qual, faixa, a.desloca, so)
     if a.confere:
         d2 = letras(a.confere, a.leiaute, a.confere_qual, faixa, a.desloca)
         difs = {n: (d[n], d2.get(n)) for n in d if d2.get(n) != d[n]}
