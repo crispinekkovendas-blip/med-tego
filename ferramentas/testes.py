@@ -387,7 +387,7 @@ def test_questoes_json_lista_uma_linha_por_questao():
     cod, saida = roda_node("ferramentas/questoes_json.js")
     assert cod == 0, saida[-300:]
     qs = json.loads(saida)
-    assert len(qs) >= 2 and qs[0]["id"] == "obst01" and all(re.fullmatch(r"(obst|gine|onco|repro|masto)\d\d", q["id"]) for q in qs)
+    assert len(qs) >= 2 and qs[0]["id"] == "obst01" and all(re.fullmatch(r"(obst|gine|onco|repro|masto)\d{2,3}", q["id"]) for q in qs)
     assert all(set(q) == {"id", "area", "fonte", "numero", "tema", "termo"} for q in qs)
     # termo = primeiro <dt> da mini-aula, sem tags
     assert all(q["termo"] and "<" not in q["termo"] for q in qs), [q["id"] for q in qs if not q["termo"]][:5]
