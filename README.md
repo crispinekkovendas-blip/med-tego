@@ -18,20 +18,36 @@ marca-texto e post-its em OpenDyslexic, uma apostila por área).
 | Caderno para imprimir | https://tego-febrasgo.vercel.app/caderno/ |
 | Vídeos — página de revisão (para o cliente) | https://tego-febrasgo.vercel.app/videos/ (os links curtos dos QR codes: `/v/<id>/q`, `/m`, `/mais`, `/flash`, `/mapa`) |
 | Deploy | Pelo GitHub Actions (`.github/workflows/conferir.yml`, a cada push na `main` ou à mão, desde 2026-11-12): o job `conferir` roda o harness, os testes, o README e os controles; o job `apostilas` imprime os PDFs com `pdf.py` (Chrome do runner) e publica com `vercel deploy --prod` usando o segredo `VERCEL_TOKEN` do repositório — sem o segredo, só guarda os PDFs no artefato `apostilas`. Projeto `tego`, domínio `tego-febrasgo.vercel.app` (`tego.vercel.app` já era de outra conta); git em `main`, remoto privado `crispinekkovendas-blip/med-tego`. `vercel.json` desliga o deploy automático do GitHub, porque um build a partir do git não teria os PDFs: o deploy é sempre pela CLI, no Actions ou local (`python ferramentas/pdf.py` e `npx vercel deploy --prod --yes` em `med/tego/`) |
-| PDFs prontos | https://tego-febrasgo.vercel.app/pdf/caderno-obst.pdf, `caderno-gine.pdf`, `caderno-repro.pdf`, `caderno-onco.pdf` e `caderno-masto.pdf`: uma apostila por área, paginada, com o índice dizendo a página de cada ficha — links no painel do caderno |
+| PDFs prontos | https://tego-febrasgo.vercel.app/pdf/caderno-obst.pdf (volume 1, obst01–obst50) e `caderno-obst-2.pdf` (volume 2, obst51–obst110), `caderno-gine.pdf`, `caderno-repro.pdf`, `caderno-onco.pdf` e `caderno-masto.pdf`: uma apostila por área (a Obstetrícia, com mais de 100 questões, em dois volumes), paginada, com o índice dizendo a página de cada ficha — links no painel do caderno |
 
-## Números (2026-11-27, sessão 5: as cinco áreas completas com o que as duas edições rendem)
+## Números (2026-11-27, sessão 6: a terceira edição, TEGO 2023, inteira nas cinco áreas)
 
-| Área | TEGO Ginecologia 2025 | TEGO Obstetrícia 2025 | TEGO Ginecologia 2022 | TEGO Obstetrícia 2022 | Total |
-|---|---|---|---|---|---|
-| Obstetrícia | 0 | 50 | 0 | 0 | 50 |
-| Ginecologia | 29 | 0 | 21 | 0 | 50 |
-| Reprodução | 19 | 1 | 19 | 1 | 40 |
-| Oncologia | 5 | 1 | 9 | 0 | 15 |
-| Mastologia | 6 | 2 | 5 | 0 | 13 |
-| **Total** | **59** | **54** | **54** | **1** | **168** |
+| Área | TEGO Ginecologia 2025 | TEGO Obstetrícia 2025 | TEGO Ginecologia 2022 | TEGO Obstetrícia 2022 | TEGO Ginecologia 2023 | TEGO Obstetrícia 2023 | Total |
+|---|---|---|---|---|---|---|---|
+| Obstetrícia | 0 | 50 | 0 | 0 | 1 | 59 | 110 |
+| Ginecologia | 29 | 0 | 21 | 0 | 25 | 0 | 75 |
+| Reprodução | 19 | 1 | 19 | 1 | 18 | 0 | 58 |
+| Oncologia | 5 | 1 | 9 | 0 | 4 | 0 | 19 |
+| Mastologia | 6 | 2 | 5 | 0 | 6 | 1 | 20 |
+| **Total** | **59** | **54** | **54** | **1** | **54** | **60** | **282** |
 
-Hoje o banco tem **168 questões** — as apostilas de **Obstetrícia** (as 50 da
+Hoje o banco tem **282 questões**. A **terceira edição** entrou em 2026-11-27 (sessão 6):
+o Guia da Aprovação TEGO 2024 do Estratégia MED, apesar do nome, reproduz a
+prova do **TEGO 2023** inteira (Ginecologia e Obstetrícia, 60 + 60), e todas as
+suas questões aproveitáveis estão no banco — 114, porque seis da Ginecologia
+2023 têm alternativas em imagem (nº 1, 11, 18, 27, 57, 59). Por área: a
+Obstetrícia 2023 inteira (59 obstétricas, mais a nº 3, de mama, em Mastologia)
+e a nº 36 da Ginecologia 2023 (aborto legal) viraram `obst51`–`obst110`; a
+Ginecologia 2023 rendeu 25 de Ginecologia (`gine51`–`gine75`), 18 de Reprodução
+(`repro41`–`repro58`), 4 de Oncologia (`onco16`–`onco19`) e 6 de Mastologia
+(`masto14`–`masto19`, com a Obstetrícia 2023 nº 3 em `masto20`). As fontes de
+2023 ficam **depois** das de 2022 em `meta.fontes`, de propósito: os ids seguem
+essa ordem, e inserir 2023 antes de 2022 renumeraria as questões já publicadas.
+A Obstetrícia, com mais de 100 questões, sai em **dois volumes** impressos
+(`caderno-obst.pdf` = obst01–obst50; `caderno-obst-2.pdf` = obst51–obst110;
+`?volume=1|2` no caderno); as outras áreas saem numa apostila só.
+
+As duas primeiras edições (sessões 1 a 5): as apostilas de **Obstetrícia** (as 50 da
 prova de Obstetrícia do TEGO 2025; a prova tem 56 obstétricas, e seis que
 repetiam tema ficaram de fora), de **Ginecologia** (as 29 ginecológicas de
 2025 e 21 das 25 de 2022), de **Reprodução** (as 40 que as quatro provas
@@ -49,13 +65,14 @@ mini-aulas. Ids `obst01–obst50`, `gine01–…`, `onco01–…`, `repro01–�
 grupo pelo número da questão na prova. A lista e o motivo de cada escolha
 ficam em `ferramentas/selecao.md`.
 
-**O que as duas edições rendem por área** (classificação à mão de todas as
-240 questões, em `cadernos/<fonte>-areas.json`): Obstetrícia 115, Ginecologia
-54, Reprodução 40, Oncologia 15, Mastologia 13 — fora as três com
-alternativas em imagem. Só Obstetrícia chega a 50 com 2022 e 2025; as outras
-quatro apostilas saem com o que as duas edições têm e crescem quando entrar
-uma terceira fonte (o Guia da Aprovação TEGO 2024 do Estratégia MED, atrás de
-um formulário, ou os cadernos de 2023 a 2026 da área do candidato).
+**O que as três edições rendem por área** (classificação à mão de todas as
+360 questões, em `cadernos/<fonte>-areas.json`): Obstetrícia 175, Ginecologia
+79, Reprodução 58, Oncologia 19, Mastologia 20 — fora as nove com
+alternativas em imagem. Com 2022, 2025 e 2023, o banco passou de 250: a
+Obstetrícia tem 110 das 175 (a reserva da Obstetrícia 2022 continua de fora)
+e as outras quatro áreas têm tudo o que as três edições rendem. As edições
+de 2024 e 2026 existem só na área do candidato (eduCAT, login de quem fez a
+prova) e entram quando um caderno delas chegar.
 
 Hoje: **0 vídeos da questão** e **0 da matéria** escolhidos, de 26 canais
 (`conferir_readme.js` confere esta frase) — a camada de vídeos ainda não foi

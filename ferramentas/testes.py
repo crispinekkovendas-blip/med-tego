@@ -237,6 +237,11 @@ def test_extracao_tego():
     por = {q["numero"]: q for q in json.loads(ler("tego2023g-questoes.json"))}
     assert por[1]["enunciado"].startswith("Mulher de 37 anos, nuligesta") and "A descrição do estadiamento pelo POP-Q corresponde a:" in por[46]["enunciado"]
     assert "pênis-vagina" in por[55]["enunciado"]
+    # rodapé do guia: só o número da página e a linha "Estratégia MED | Guia…" saem; a última linha de uma alternativa
+    # também cai abaixo de 830 pt e era perdida (Ginecologia 2023 nº 6 D; Obstetrícia 2025 nº 2 D)
+    assert por[6]["alternativas"][3].endswith("8 horas por 5 dias.")
+    por25 = {q["numero"]: q for q in json.loads(ler("tego2025o-questoes.json"))}
+    assert por25[2]["alternativas"][3].endswith("sulfadiazina e ácido folínico.")
     por = {q["numero"]: q for q in json.loads(ler("tego2023o-questoes.json"))}
     assert por[1]["enunciado"].startswith("Gestante 24 semanas") and len(por[38]["alternativas"]) == 4 and por[60]["enunciado"].startswith("Primigesta a termo é internada")
     assert "licença-maternidade" in por[20]["enunciado"] and "Encontra-se" in por[39]["enunciado"] and "anti-Ro" in por[42]["alternativas"][0]

@@ -1506,4 +1506,761 @@ module.exports = {
 </ol>
 `,
 
+/* --- Terceira edição (sessão 6, 2026-11-27): Ginecologia 2023 → repro41–repro58 ------------------------- */
+"tego2023g#8": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a síndrome dos ovários policísticos como doença metabólica.</li>
+<li>Rastrear e tratar a resistência à insulina e a síndrome metabólica na SOP.</li>
+<li>Adaptar a contracepção ao risco cardiovascular da paciente.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Critérios de Rotterdam</dt>
+<dd>Dois de três: oligoanovulação, hiperandrogenismo clínico ou laboratorial, ovários policísticos ao ultrassom (ou AMH elevado), excluídas outras causas.</dd>
+<dt>Síndrome metabólica</dt>
+<dd>Três de cinco: cintura acima de 88 cm, triglicerídeos acima de 150, HDL abaixo de 50, pressão de 130 x 85 ou mais, glicemia de jejum de 100 ou mais.</dd>
+<dt>Metformina</dt>
+<dd>Sensibilizador de insulina; indicada na SOP com IMC acima de 25, intolerância à glicose ou diabetes; melhora peso, ciclo e metabolismo.</dd>
+<dt>Acantose nigricans</dt>
+<dd>Hiperpigmentação aveludada do pescoço e das axilas; marcador clínico de resistência à insulina.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A síndrome dos ovários policísticos é a endocrinopatia mais comum da mulher em idade fértil, e a sua face metabólica importa tanto quanto a reprodutiva: a <strong>resistência à insulina</strong>, presente em 50 a 70% das pacientes, independente do peso e agravada por ele, alimenta o hiperandrogenismo ovariano e eleva o risco de <strong>intolerância à glicose</strong>, diabetes tipo 2 (quatro vezes mais), dislipidemia, hipertensão, esteatose hepática e apneia do sono.</p>
+<p>O tratamento começa pelo <strong>estilo de vida</strong>: perda de 5 a 10% do peso restaura a ovulação em muitas mulheres e melhora todos os parâmetros. A <strong>metformina</strong> é indicada na SOP com IMC acima de 25, intolerância à glicose ou diabetes, e como adjuvante do estilo de vida, com efeitos modestos sobre o peso e o ciclo e nenhum sobre o hirsutismo; os agonistas do GLP-1 são opção na obesidade.</p>
+<p>A paciente que ganhou 10 kg, com acantose, cintura de 104 cm, pressão limítrofe, HDL baixo e glicemia de 2 horas de 150 mg/dL tem síndrome metabólica com intolerância à glicose, e o que ela precisa é de metformina e de um contraceptivo sem estrogênio, não de mais antiandrogênio. A proteção endometrial, por progestagênio cíclico ou contínuo, é obrigatória na anovulação crônica, pelo risco de hiperplasia.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>SOP com cintura larga, acantose e TOTG alterado é doença metabólica: metformina e troca do estrogênio por progestagênio isolado. Espironolactona é para pelos, e pelos controlados não pedem mais nada.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>SOP: Rotterdam; resistência à insulina em 50 a 70%; rastrear TOTG, lipídios, pressão, cintura ao diagnóstico e a cada 1 a 3 anos.</li>
+<li>Estilo de vida com perda de 5 a 10% do peso é a base.</li>
+<li>Metformina: IMC acima de 25, intolerância à glicose, diabetes; não trata hirsutismo.</li>
+<li>Combinado é primeira linha, mas obesidade grau II, hipertensão e fatores múltiplos pedem progestagênio isolado.</li>
+<li>Espironolactona para hirsutismo persistente; proteção endometrial sempre na anovulação.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais exames metabólicos se pedem ao diagnóstico da SOP? <details><summary>Resposta</summary>TOTG de 75 g ou HbA1c, perfil lipídico, pressão arterial e circunferência da cintura.</details></li>
+<li>Quando a metformina é indicada na SOP? <details><summary>Resposta</summary>Com IMC acima de 25, intolerância à glicose ou diabetes, como adjuvante do estilo de vida.</details></li>
+<li>Por que trocar o combinado por progestagênio isolado na SOP com síndrome metabólica? <details><summary>Resposta</summary>Porque a obesidade, a pressão elevada e os fatores cardiovasculares múltiplos elevam o risco do estrogênio, e o progestagênio mantém a contracepção e a proteção endometrial.</details></li>
+</ol>
+`,
+
+"tego2023g#15": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Investigar o hirsutismo e separar a SOP das causas adrenais e tumorais.</li>
+<li>Interpretar a 17-hidroxiprogesterona e indicar o teste do ACTH.</li>
+<li>Conhecer a hiperplasia adrenal congênita não clássica e o seu tratamento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Hirsutismo</dt>
+<dd>Pelos terminais em padrão masculino; escore de Ferriman-Gallwey de 8 ou mais (4 a 6 em algumas populações); SOP em 70 a 80%.</dd>
+<dt>Hiperplasia adrenal congênita não clássica</dt>
+<dd>Deficiência parcial da 21-hidroxilase, autossômica recessiva; hirsutismo, acne e irregularidade na adolescente ou adulta; 1 a 5% dos hirsutismos.</dd>
+<dt>17-hidroxiprogesterona</dt>
+<dd>Precursor que se acumula no bloqueio da 21-hidroxilase; basal pela manhã na fase folicular: abaixo de 200 ng/dL afasta, acima de 1.000 confirma.</dd>
+<dt>Teste de estímulo com ACTH</dt>
+<dd>Cosintropina 250 µg venosa com 17-OHP aos 60 minutos; acima de 1.000 ng/dL confirma a forma não clássica.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O hirsutismo é o sinal clínico mais sensível do excesso de androgênios na mulher e exige uma pergunta inicial: é lento, desde a puberdade, com ciclos irregulares, ou é <strong>rápido e recente</strong>, com virilização (clitoromegalia, engrossamento da voz, alopecia androgenética)? O segundo padrão pede investigação de tumor ovariano ou adrenal e de síndrome de Cushing, com testosterona total, DHEA-S e imagem.</p>
+<p>A avaliação laboratorial inclui testosterona total e livre, DHEA-S, prolactina, TSH e, na fase folicular precoce e pela manhã, a <strong>17-hidroxiprogesterona</strong>, que se acumula quando a 21-hidroxilase está parcialmente bloqueada e os precursores são desviados para os androgênios.</p>
+<p>O <strong>tratamento</strong> da forma não clássica na mulher adulta é dirigido ao sintoma: contraceptivo combinado e antiandrogênio (espironolactona) para o hirsutismo e a acne, como na SOP, e <strong>glicocorticoide</strong> (hidrocortisona, prednisona em dose baixa, dexametasona) apenas na infertilidade por anovulação, na adolescente com crescimento comprometido ou quando o combinado não basta; os corticoides não são rotina e têm efeitos adversos a longo prazo. O teste de supressão com dexametasona é da investigação do Cushing, e o diagnóstico precisa estar fechado antes de qualquer prescrição que mascare a doença.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>17-OHP de 350 ng/dL numa mulher hirsuta é zona cinzenta: faça o teste do ACTH antes de dar pílula ou corticoide. Abaixo de 200 afasta, acima de 1.000 confirma, e o ACTH decide o meio.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Hirsutismo rápido com virilização: tumor ou Cushing; lento desde a puberdade: SOP e seus mimetizadores.</li>
+<li>Investigar: testosterona, DHEA-S, prolactina, TSH, 17-OHP basal na fase folicular pela manhã.</li>
+<li>17-OHP abaixo de 200 afasta; 200 a 1.000 pede teste do ACTH; acima de 1.000 confirma a forma não clássica.</li>
+<li>Teste do ACTH: cosintropina 250 µg, 17-OHP aos 60 min acima de 1.000 ng/dL.</li>
+<li>Tratamento: combinado e antiandrogênio para os sintomas; glicocorticoide só na infertilidade ou falha; genotipagem para aconselhamento.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que fazer diante de uma 17-hidroxiprogesterona basal de 350 ng/dL? <details><summary>Resposta</summary>Realizar o teste de estímulo com ACTH, porque o valor está na zona cinzenta entre 200 e 1.000.</details></li>
+<li>Qual enzima está deficiente na hiperplasia adrenal congênita não clássica? <details><summary>Resposta</summary>A 21-hidroxilase, de forma parcial.</details></li>
+<li>O glicocorticoide é o tratamento de rotina da forma não clássica na adulta? <details><summary>Resposta</summary>Não; o tratamento dos sintomas é o combinado com antiandrogênio, e o corticoide fica para a infertilidade ou a falha.</details></li>
+</ol>
+`,
+
+"tego2023g#20": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Usar os critérios médicos de elegibilidade da OMS para prescrever contracepção.</li>
+<li>Classificar as doenças venosas superficiais e profundas nos critérios.</li>
+<li>Reconhecer as condições que realmente contraindicam o estrogênio.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Categorias da OMS</dt>
+<dd>1: sem restrição; 2: vantagens superam riscos; 3: riscos superam vantagens, evitar; 4: risco inaceitável, contraindicado.</dd>
+<dt>Varizes</dt>
+<dd>Doença venosa superficial sem trombose: categoria 1 para todos os métodos, inclusive os combinados.</dd>
+<dt>Tromboflebite superficial</dt>
+<dd>Trombose de veia superficial: categoria 2 para os combinados, 1 para os demais.</dd>
+<dt>Tromboembolismo venoso</dt>
+<dd>Trombose venosa profunda ou embolia pulmonar, atual ou prévia: categoria 4 para os combinados, 2 para os progestagênios e o DIU.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Os <strong>critérios médicos de elegibilidade</strong> da OMS, na quinta edição de 2015, e a sua versão americana (CDC, 2016) são o instrumento que transforma a condição clínica da mulher em uma recomendação para cada método, em quatro categorias. A regra prática é: categorias 1 e 2, pode usar; 3 e 4, não usar, salvo ausência de opção e acompanhamento (3).</p>
+<p>A <strong>doença venosa</strong> é um capítulo de armadilhas. As <strong>varizes</strong>, por mais extensas que sejam, e a história familiar de varizes são <strong>categoria 1</strong> para todos os métodos: não há relação entre varizes e tromboembolismo. A <strong>tromboflebite superficial</strong> eleva os combinados à categoria 2.</p>
+<p>Outras categorias 3 e 4 dos combinados que a prova cobra: idade acima de 35 anos com tabagismo (3 com menos de 15 cigarros, 4 com mais), hipertensão (3 a partir de 140 x 90, 4 a partir de 160 x 100 ou com doença vascular), enxaqueca com aura (4), diabetes com doença vascular (3 a 4), câncer de mama atual (4), cirrose descompensada e tumores hepáticos (4), lúpus com antifosfolípide positivo (4), puerpério com aleitamento antes de 6 semanas (4) e sem aleitamento antes de 21 dias (4), e a interação com rifampicina, anticonvulsivantes indutores e lamotrigina (3).</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Varizes não são trombose: categoria 1 para tudo, inclusive adesivo e anel. O que fecha a porta ao estrogênio é a trombose venosa profunda, a embolia, a trombofilia, a enxaqueca com aura, o tabagismo após os 35 e a hipertensão.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Categorias 1 e 2 usam; 3 e 4 não usam (3 só sem opção).</li>
+<li>Varizes: categoria 1 para todos; tromboflebite superficial: 2 para combinados; TEV: 4 para combinados, 2 para progestagênios e DIU.</li>
+<li>Pílula, injetável mensal, adesivo e anel compartilham as categorias do estrogênio.</li>
+<li>Categorias 4 dos combinados: TEV, enxaqueca com aura, tabagismo acima de 35 anos com mais de 15 cigarros, hipertensão grave, câncer de mama, lúpus com antifosfolípide, puerpério precoce.</li>
+<li>Interações: rifampicina, indutores enzimáticos e lamotrigina são categoria 3 para combinados.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a categoria dos métodos combinados na mulher com varizes de membros inferiores? <details><summary>Resposta</summary>Categoria 1, sem restrição, para pílula, injetável mensal, adesivo e anel.</details></li>
+<li>Qual condição venosa eleva os combinados à categoria 2? <details><summary>Resposta</summary>A tromboflebite superficial.</details></li>
+<li>Que métodos são indicados na mulher com trombose venosa profunda prévia? <details><summary>Resposta</summary>Os de progestagênio isolado e os dispositivos intrauterinos, categoria 2; os combinados são categoria 4.</details></li>
+</ol>
+`,
+
+"tego2023g#23": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever as fases do ciclo menstrual e o eixo hipotálamo-hipófise-ovário.</li>
+<li>Reconhecer o perfil de cada hormônio no gráfico do ciclo.</li>
+<li>Explicar o papel das inibinas e da seleção do folículo dominante.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Inibina B</dt>
+<dd>Produzida pela granulosa dos folículos antrais em recrutamento; pico na fase folicular inicial e média; inibe o FSH.</dd>
+<dt>Inibina A</dt>
+<dd>Produzida pelo folículo dominante e pelo corpo lúteo; pico na fase lútea.</dd>
+<dt>Pico de LH</dt>
+<dd>Desencadeado pelo retrocontrole positivo do estradiol alto por 36 a 48 horas; ovulação 34 a 36 horas depois do início do pico.</dd>
+<dt>Janela de seleção</dt>
+<dd>Queda do FSH na fase folicular média, pela inibina B e pelo estradiol, que deixa crescer só o folículo mais sensível ao FSH.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O ciclo menstrual é uma conversa entre o hipotálamo, que pulsa GnRH, a hipófise, que responde com FSH e LH, e o ovário, que devolve estradiol, progesterona e inibinas. Na <strong>fase folicular inicial</strong>, com estradiol e inibina A baixos após a luteólise, o <strong>FSH</strong> sobe e recruta uma coorte de folículos antrais; a granulosa desses folículos produz <strong>inibina B</strong>, que sobe cedo e atinge o pico na <strong>fase folicular média</strong>, e estradiol, que começa a subir.</p>
+<p>Na <strong>fase folicular tardia</strong>, o dominante produz <strong>estradiol</strong> em quantidade crescente, com pico pré-ovulatório, e <strong>inibina A</strong>, que começa a subir; quando o estradiol passa de 200 pg/mL por mais de 36 a 48 horas, o retrocontrole vira positivo e dispara o <strong>pico de LH</strong>, com um pico menor de FSH; a <strong>ovulação</strong> ocorre 34 a 36 horas depois do início do pico. A inibina B tem um pequeno pico no dia do LH e cai em seguida, porque a granulosa luteiniza.</p>
+<p>No gráfico que as provas usam, cada curva tem um desenho: FSH alto no início, queda no meio da fase folicular, pico pequeno com o LH; LH baixo com pico agudo no meio do ciclo; estradiol subindo exponencialmente até o pico pré-ovulatório e um segundo pico lúteo menor; progesterona só na fase lútea; inibina B com pico folicular inicial e médio; inibina A com pico lúteo. Reconhecer a curva da inibina B é saber que ela é o freio do FSH no início do ciclo, e por isso um marcador da reserva ovariana, junto com o hormônio antimülleriano e a contagem de folículos antrais.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No gráfico do ciclo, a curva que sobe cedo, faz pico no meio da fase folicular e cai antes da ovulação é a inibina B; a que sobe depois da ovulação é a inibina A. Trocar as duas é o erro clássico.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Folicular inicial: FSH alto recruta a coorte; granulosa produz inibina B e estradiol.</li>
+<li>Folicular média: inibina B e estradiol baixam o FSH; janela de seleção do dominante.</li>
+<li>Folicular tardia: estradiol alto por 36 a 48 h dispara o pico de LH; ovulação 34 a 36 h depois.</li>
+<li>Lútea: progesterona, estradiol e inibina A pelo corpo lúteo; luteólise em 14 dias sem hCG.</li>
+<li>Inibina B é marcador de reserva ovariana; inibina A é lútea.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual hormônio tem o pico na fase folicular média e inibe o FSH? <details><summary>Resposta</summary>A inibina B, produzida pela granulosa dos folículos antrais.</details></li>
+<li>O que desencadeia o pico de LH? <details><summary>Resposta</summary>O retrocontrole positivo do estradiol mantido acima de 200 pg/mL por 36 a 48 horas.</details></li>
+<li>Qual é o perfil da inibina A no ciclo? <details><summary>Resposta</summary>Sobe no fim da fase folicular e atinge o pico na fase lútea, secretada pelo corpo lúteo.</details></li>
+</ol>
+`,
+
+"tego2023g#25": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer as normas da Resolução CFM 2.320/2022 para a reprodução assistida.</li>
+<li>Aplicar as regras da gestação de substituição.</li>
+<li>Lembrar os limites de idade, de embriões transferidos e de doação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Resolução CFM nº 2.320/2022</dt>
+<dd>Norma ética vigente da reprodução assistida no Brasil, que substituiu a 2.294/2021; o CFM a atualiza a cada poucos anos.</dd>
+<dt>Gestação de substituição</dt>
+<dd>Cessão temporária do útero por parente consanguínea até o quarto grau de um dos parceiros, com ao menos um filho vivo, sem fins lucrativos.</dd>
+<dt>Autorização do CRM</dt>
+<dd>Via para os casos que não atendem ao parentesco; o Conselho Regional avalia e pode autorizar.</dd>
+<dt>Número de embriões</dt>
+<dd>Até 2 até os 37 anos e até 3 a partir dos 38; com embriões euploides, 2 em qualquer idade.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A reprodução assistida no Brasil não tem lei específica; é regulada por resoluções do Conselho Federal de Medicina, e a vigente é a <strong>Resolução nº 2.320/2022</strong>.</p>
+<p>A <strong>gestação de substituição</strong>, o "útero de substituição", é permitida quando há problema médico que impeça ou contraindique a gestação, em união homoafetiva e na pessoa solteira. A cedente temporária do útero deve ter <strong>parentesco consanguíneo até o quarto grau</strong> com um dos parceiros (mãe, filha, avó, irmã, tia, sobrinha, prima), <strong>ao menos um filho vivo</strong>, idade compatível e condições clínicas, e a cessão não pode ter caráter <strong>lucrativo ou comercial</strong>. Os <strong>demais casos</strong>, sem parente que atenda aos requisitos, <strong>ficam sujeitos à autorização do Conselho Regional de Medicina</strong>.</p>
+<p>Outros pontos cobrados: a doação compartilhada de oócitos; a reprodução assistida post mortem só com autorização prévia por escrito; o diagnóstico genético pré-implantacional para doenças graves; a gestação compartilhada no casal de mulheres, em que o embrião de uma é gestado pela outra, sem ser considerada gestação de substituição. Como as resoluções mudam, a prova sempre pergunta pela vigente e pelos números que ela trouxe.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Útero de substituição: parente de sangue até o quarto grau, com um filho vivo, sem dinheiro; se não houver parente, o CRM pode autorizar. Primeiro e segundo graus só, consanguinidade obrigatória para homoafetivos e dispensa do filho vivo são as pegadinhas.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>CFM 2.320/2022: toda pessoa capaz; mulher até 50 anos para gestar; 2 embriões até 37 anos, 3 a partir de 38 (2 se euploides).</li>
+<li>Doação de gametas anônima e gratuita; doadoras até 37, doadores até 45; sem seleção de sexo.</li>
+<li>Gestação de substituição: parentesco consanguíneo até o 4º grau, um filho vivo, sem lucro; demais casos com autorização do CRM.</li>
+<li>Consentimento de todos, registro da criança pelos contratantes, anuência do cônjuge da cedente.</li>
+<li>Gestação compartilhada no casal de mulheres não é substituição; post mortem só com autorização prévia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Até que grau de parentesco a cedente temporária do útero pode ser aceita sem autorização do CRM? <details><summary>Resposta</summary>Até o quarto grau de parentesco consanguíneo com um dos parceiros.</details></li>
+<li>O que acontece quando não há parente que atenda aos requisitos? <details><summary>Resposta</summary>O caso fica sujeito à autorização do Conselho Regional de Medicina.</details></li>
+<li>Quantos embriões podem ser transferidos numa mulher de 40 anos? <details><summary>Resposta</summary>Até 3, ou até 2 se forem euploides.</details></li>
+</ol>
+`,
+
+"tego2023g#26": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir amenorreia primária e puberdade tardia pelos marcos do desenvolvimento.</li>
+<li>Investigar a adolescente sem menarca pelo exame e pelas gonadotrofinas.</li>
+<li>Reconhecer o atraso puberal funcional da atleta e a conduta expectante.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Amenorreia primária</dt>
+<dd>Ausência de menarca aos 15 anos com caracteres sexuais, ou 3 anos após a telarca, ou aos 13 anos sem nenhum caractere sexual.</dd>
+<dt>Puberdade tardia</dt>
+<dd>Ausência de telarca aos 13 anos; constitucional (familiar) ou por hipogonadismo hipo ou hipergonadotrófico.</dd>
+<dt>Amenorreia hipotalâmica funcional</dt>
+<dd>Supressão do GnRH por déficit energético, exercício excessivo ou estresse; FSH e LH baixos ou normais-baixos, estradiol baixo.</dd>
+<dt>Sequência puberal</dt>
+<dd>Telarca (8 a 13 anos), pubarca, estirão e menarca 2 a 3 anos após a telarca, no Tanner M4.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A puberdade feminina segue uma ordem: <strong>telarca</strong> entre 8 e 13 anos, pubarca, estirão de crescimento e <strong>menarca</strong> 2 a 3 anos depois da telarca, em geral no estádio M4 de Tanner. Por isso a definição de <strong>amenorreia primária</strong> olha para os marcos, não só para a idade: ausência de menarca aos 15 anos <strong>com</strong> caracteres sexuais desenvolvidos, ou <strong>3 anos após a telarca</strong>, ou aos 13 anos sem nenhum caractere sexual (puberdade tardia).</p>
+<p>A <strong>investigação</strong> da amenorreia primária segue o exame e o FSH. Com mamas presentes e útero ausente: insensibilidade androgênica ou agenesia mülleriana (cariótipo decide).</p>
+<p>A conduta nesse cenário é <strong>expectante</strong>: orientação nutricional para corrigir o déficit energético, redução da carga de treino, avaliação da massa óssea se a amenorreia se prolongar, e reavaliação em <strong>6 meses</strong>, com a expectativa de que a menarca venha espontaneamente. A terapia hormonal não é indicada antes de corrigir a causa: não melhora a massa óssea como a recuperação do peso e mascara a evolução.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Quinze anos sem menstruar, mas com os seios crescendo há um ano e hormônios normais, não é doença: é puberdade em andamento, atrasada pelo treino e pela magreza. Comer melhor, treinar menos e reavaliar em seis meses. Hormônio só quando o eixo está parado ou o ovário falhou.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Amenorreia primária: sem menarca aos 15 com caracteres, ou 3 anos após a telarca, ou aos 13 sem caracteres.</li>
+<li>Investigar por mamas, útero e FSH: alto (ovário), baixo (hipotálamo-hipófise), normal (trato de saída, SOP).</li>
+<li>Atleta magra com puberdade em curso e gonadotrofinas normais: atraso funcional por déficit energético.</li>
+<li>Conduta: nutrição, menos treino, reavaliar em 6 meses; sem hormônio antes de corrigir a causa.</li>
+<li>Hipogonadismo verdadeiro e insuficiência ovariana: indução puberal com estrogênio e depois progestagênio.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Uma adolescente de 15 anos com telarca há um ano e sem menarca tem amenorreia primária? <details><summary>Resposta</summary>Não; a menarca é esperada até 3 anos após a telarca, e a puberdade está em curso.</details></li>
+<li>Qual é a conduta na puberdade atrasada da atleta magra com gonadotrofinas normais? <details><summary>Resposta</summary>Expectante, com orientação nutricional, redução do treino e reavaliação em 6 meses.</details></li>
+<li>Que valor de FSH diferencia a causa ovariana da central na amenorreia primária? <details><summary>Resposta</summary>FSH elevado indica insuficiência ovariana; FSH baixo ou normal-baixo indica causa hipotalâmica ou hipofisária.</details></li>
+</ol>
+`,
+
+"tego2023g#28": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o hipogonadismo hipogonadotrófico congênito e a síndrome de Kallmann.</li>
+<li>Classificar a anovulação pela OMS e escolher o indutor para cada grupo.</li>
+<li>Entender por que a hMG ou o GnRH pulsátil são necessários no grupo I.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Síndrome de Kallmann</dt>
+<dd>Hipogonadismo hipogonadotrófico congênito com anosmia ou hiposmia, por falha da migração dos neurônios de GnRH e olfatórios; agenesia dos bulbos olfatórios à ressonância.</dd>
+<dt>Anovulação grupo I da OMS</dt>
+<dd>Hipogonadismo hipogonadotrófico: FSH e LH baixos, estradiol baixo, sem sangramento ao teste da progesterona; 5 a 10% das anovulações.</dd>
+<dt>Anovulação grupo II</dt>
+<dd>Normogonadotrófica, com estrogênio presente; a SOP é o protótipo; responde a letrozol e clomifeno.</dd>
+<dt>hMG</dt>
+<dd>Gonadotrofina menopáusica humana, com FSH e LH; indutor do grupo I, porque repõe as duas gonadotrofinas.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A OMS classifica a anovulação em três grupos pelo nível de gonadotrofinas e de estrogênio. O <strong>grupo I</strong>, hipogonadismo hipogonadotrófico, é o eixo que não funciona: FSH e LH baixos, estradiol baixo, amenorreia sem sangramento ao teste da progesterona; as causas são a amenorreia hipotalâmica funcional, as lesões hipofisárias e as formas congênitas, como a <strong>síndrome de Kallmann</strong>, em que os neurônios de GnRH não migram da placa olfatória ao hipotálamo e a mulher nasce sem GnRH e sem olfato.</p>
+<p>A escolha do <strong>indutor de ovulação</strong> depende do grupo. No <strong>grupo II</strong>, o <strong>letrozol</strong> (primeira linha na SOP) e o <strong>clomifeno</strong> funcionam porque bloqueiam o retrocontrole negativo do estrogênio sobre um eixo íntegro, que responde elevando o FSH endógeno; a metformina ajuda na resistência à insulina, e as gonadotrofinas em dose baixa são a segunda linha.</p>
+<p>Na Kallmann, o diagnóstico vem da anosmia, da amenorreia primária com caracteres sexuais ausentes ou incompletos e da ressonância com agenesia dos bulbos olfatórios; os genes (ANOS1, FGFR1 e outros) orientam o aconselhamento, e a reposição de estrogênio e progestagênio induz a puberdade e protege o osso até o desejo de gestar. A paciente que usava contraceptivo desde os 18 porque "nunca menstruou" tinha o diagnóstico escondido pelo sangramento artificial.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Anosmia e amenorreia primária é Kallmann, grupo I da OMS: o eixo não existe, clomifeno e letrozol são inúteis, e a indução precisa de LH, hMG ou GnRH pulsátil. FSH puro sem LH não ovula essa paciente.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Grupo I (hipogonadotrófico): FSH, LH e estradiol baixos; Kallmann é a forma congênita com anosmia.</li>
+<li>Grupo II (SOP): letrozol, clomifeno, metformina, gonadotrofinas em dose baixa.</li>
+<li>Grupo III (insuficiência ovariana): ovodoação.</li>
+<li>Grupo I: hMG (FSH e LH) ou FSH com LH recombinante, ou GnRH pulsátil; clomifeno e letrozol não funcionam.</li>
+<li>Kallmann: ressonância com agenesia dos bulbos olfatórios; reposição hormonal até o desejo de gestar.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Por que o clomifeno não induz a ovulação na síndrome de Kallmann? <details><summary>Resposta</summary>Porque age bloqueando o retrocontrole do estrogênio sobre um eixo que precisa estar íntegro, e na Kallmann não há GnRH endógeno.</details></li>
+<li>Qual é o indutor de escolha no hipogonadismo hipogonadotrófico e por quê? <details><summary>Resposta</summary>A hMG, que contém FSH e LH, porque o LH é indispensável à produção de androgênios pela teca e ao estradiol.</details></li>
+<li>Qual é o achado de imagem da síndrome de Kallmann? <details><summary>Resposta</summary>A agenesia ou hipoplasia dos bulbos e tratos olfatórios à ressonância magnética.</details></li>
+</ol>
+`,
+
+"tego2023g#29": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Aplicar os critérios de elegibilidade no diabetes com e sem doença vascular.</li>
+<li>Comparar os métodos hormonais pelo impacto metabólico e cardiovascular.</li>
+<li>Escolher o método na mulher com múltiplas comorbidades.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Diabetes sem doença vascular</dt>
+<dd>Combinados categoria 2; progestagênios, implante e DIU categoria 1 a 2.</dd>
+<dt>Diabetes com doença vascular</dt>
+<dd>Nefropatia, retinopatia, neuropatia ou doença arterial, ou mais de 20 anos de doença: combinados 3 a 4, DMPA 3, implante e pílula de progestagênio 2, DIU 1 a 2.</dd>
+<dt>Acetato de medroxiprogesterona de depósito (DMPA)</dt>
+<dd>Injetável trimestral; efeito desfavorável sobre lipídios e hipoestrogenismo; categoria 3 nas condições vasculares.</dd>
+<dt>Implante de etonogestrel</dt>
+<dd>Progestagênio subdérmico de 3 anos; efeito metabólico mínimo; categoria 2 no diabetes com vasculopatia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A contracepção da diabética é um exercício de ler a tabela da OMS com a doença em dois estágios. No <strong>diabetes sem doença vascular</strong>, tipo 1 ou 2, os métodos combinados são <strong>categoria 2</strong>: o efeito do estrogênio sobre a glicemia e os lipídios é pequeno nas doses atuais, e o risco cardiovascular absoluto é baixo na jovem controlada; os métodos de progestagênio, o implante e os dispositivos intrauterinos são categoria 1 ou 2. O diabetes gestacional prévio é categoria 1 para tudo.</p>
+<p>No <strong>diabetes com doença vascular</strong> (nefropatia, retinopatia, neuropatia, doença arterial) ou com <strong>mais de 20 anos de duração</strong>, a leitura muda: os <strong>combinados</strong>, pílula, injetável mensal, adesivo e anel, passam a <strong>categoria 3 ou 4</strong>, porque o estrogênio soma risco de trombose arterial e venosa à vasculopatia já instalada; o <strong>DMPA</strong> é <strong>categoria 3</strong>, pelo efeito sobre o HDL e os triglicerídeos e pelo hipoestrogenismo prolongado; a <strong>pílula de progestagênio</strong> e o <strong>implante de etonogestrel</strong> são <strong>categoria 2</strong>, com efeito metabólico mínimo; o <strong>DIU de cobre</strong> é categoria 1 e o <strong>sistema de levonorgestrel</strong> categoria 2.</p>
+<p>O mesmo raciocínio serve para a hipertensa, a mulher com múltiplos fatores de risco cardiovascular e a cardiopata: o estrogênio sai, o DMPA é usado com cautela, e os métodos de longa duração sem estrogênio (implante e dispositivos intrauterinos) ganham.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Diabética com doença vascular: estrogênio categoria 3 a 4, injeção trimestral categoria 3, implante e pílula de progestagênio categoria 2, DIU categoria 1 a 2. Recusou o DIU, a resposta é o implante.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Diabetes sem vasculopatia: combinados 2; progestagênios, implante e DIU 1 a 2.</li>
+<li>Com vasculopatia ou mais de 20 anos: combinados 3 a 4; DMPA 3; implante e pílula de progestagênio 2; DIU de cobre 1, SIU-LNG 2.</li>
+<li>Pílula, injetável mensal, adesivo e anel têm a mesma categoria do estrogênio.</li>
+<li>Primeira escolha: dispositivos intrauterinos; recusa: implante de etonogestrel.</li>
+<li>Contracepção eficaz é parte do cuidado da diabética pelo risco da gestação não planejada.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a categoria dos métodos combinados no diabetes com doença vascular? <details><summary>Resposta</summary>Categoria 3 ou 4, contraindicados.</details></li>
+<li>Por que o injetável trimestral é categoria 3 nessa paciente? <details><summary>Resposta</summary>Pelo efeito desfavorável sobre os lipídios e pelo hipoestrogenismo prolongado, que agravam o risco vascular.</details></li>
+<li>Qual método é indicado à diabética com vasculopatia que recusa o DIU? <details><summary>Resposta</summary>O implante de etonogestrel, categoria 2, de longa duração e sem estrogênio.</details></li>
+</ol>
+`,
+
+"tego2023g#30": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Explicar como o contraceptivo combinado reduz os androgênios.</li>
+<li>Escolher o combinado para acne e hirsutismo e saber o que os progestagênios isolados fazem.</li>
+<li>Posicionar os antiandrogênios e o tratamento tópico.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>SHBG</dt>
+<dd>Globulina ligadora dos hormônios sexuais, produzida pelo fígado; o etinilestradiol a eleva e reduz a testosterona livre.</dd>
+<dt>Etinilestradiol</dt>
+<dd>Estrogênio sintético de alta potência hepática; eleva a SHBG duas a quatro vezes, mais que o estradiol natural.</dd>
+<dt>Progestagênios antiandrogênicos</dt>
+<dd>Ciproterona, drospirenona, dienogeste, clormadinona: bloqueiam o receptor androgênico e somam efeito, mas não são indispensáveis.</dd>
+<dt>Hiperandrogenismo idiopático</dt>
+<dd>Acne, oleosidade e hirsutismo leve com androgênios normais e ciclos regulares; sensibilidade periférica à 5-alfa-redutase.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Os sintomas androgênicos na mulher, acne, oleosidade, hirsutismo e alopecia, dependem tanto do nível de androgênios quanto da sensibilidade do folículo piloso e da glândula sebácea, e por isso aparecem com exames normais no <strong>hiperandrogenismo idiopático</strong>.</p>
+<p>Daí a resposta da prova: qualquer combinado com <strong>etinilestradiol</strong> melhora a acne e a oleosidade, mesmo com um progestagênio de perfil androgênico como o <strong>levonorgestrel</strong>, cujo efeito sobre a SHBG é parcialmente neutralizado, mas não anulado. Os combinados com progestagênio <strong>antiandrogênico</strong>, ciproterona, drospirenona, dienogeste e clormadinona, somam o bloqueio do receptor e são preferidos no hirsutismo moderado, com a ressalva do risco trombótico maior da ciproterona e da drospirenona.</p>
+<p>O efeito leva 3 a 6 meses na acne e 6 a 12 no hirsutismo, cujo pelo já formado precisa de depilação ou laser. Quando o combinado não basta, soma-se a <strong>espironolactona</strong> (50 a 200 mg), antiandrogênio que exige contracepção pela feminização do feto masculino; o tratamento tópico da acne (retinoides, peróxido de benzoíla) e, nos casos graves, a isotretinoína com contracepção dupla completam. Na SOP, o mesmo combinado trata a irregularidade e protege o endométrio.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Acne com hormônios normais: pílula combinada, e o que trabalha é o etinilestradiol, que sobe a SHBG. Métodos só de progestagênio não ajudam, e o estradiol natural ajuda menos. Espironolactona é o segundo passo.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Combinado: suprime LH, reduz androgênios adrenais e eleva a SHBG pelo etinilestradiol (principal).</li>
+<li>Qualquer combinado com etinilestradiol melhora acne e oleosidade; antiandrogênicos somam efeito.</li>
+<li>Valerato de estradiol eleva pouco a SHBG; progestagênios isolados não elevam e podem piorar.</li>
+<li>Efeito em 3 a 6 meses (acne) e 6 a 12 (hirsutismo); laser para o pelo já formado.</li>
+<li>Espironolactona com contracepção na falha; tópicos e isotretinoína na acne.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o principal mecanismo antiandrogênico do contraceptivo combinado? <details><summary>Resposta</summary>A elevação da SHBG pelo etinilestradiol, que reduz a testosterona livre.</details></li>
+<li>Por que o sistema intrauterino de levonorgestrel não trata a acne? <details><summary>Resposta</summary>Porque não contém estrogênio, não eleva a SHBG e pode até piorar a acne.</details></li>
+<li>Quando a espironolactona entra no tratamento do hirsutismo? <details><summary>Resposta</summary>Quando o combinado não basta após 6 meses, sempre com contracepção associada.</details></li>
+</ol>
+`,
+
+"tego2023g#31": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Aplicar os critérios de elegibilidade no lúpus eritematoso sistêmico.</li>
+<li>Pesar o anticorpo antifosfolípide e a trombocitopenia na escolha do método.</li>
+<li>Reconhecer o papel do combinado no controle do sangramento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Lúpus com antifosfolípide positivo</dt>
+<dd>Combinados categoria 4; DMPA 3; implante, pílula de progestagênio e SIU-LNG 3; DIU de cobre 1.</dd>
+<dt>Lúpus com antifosfolípide negativo</dt>
+<dd>Combinados categoria 2 (ensaios SELENA e Sánchez-Guerrero sem aumento de atividade); demais métodos 1 a 2.</dd>
+<dt>Trombocitopenia grave no lúpus</dt>
+<dd>DIU de cobre 3 (início), DMPA 3, combinados 2, implante e pílula de progestagênio 2, SIU-LNG 2.</dd>
+<dt>Imunossupressão</dt>
+<dd>Lúpus em imunossupressor: DIU de cobre e de levonorgestrel categoria 2 (1 se sem imunossupressão).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O lúpus eritematoso sistêmico, doença de mulheres jovens, exige contracepção eficaz, porque a gestação em atividade de doença, com nefrite ou com anticorpos antifosfolípides, é de alto risco, e porque vários imunossupressores são teratogênicos.</p>
+<p>Com <strong>antifosfolípide positivo</strong> (anticoagulante lúpico, anticardiolipina, anti-beta-2-glicoproteína), os combinados são <strong>categoria 4</strong>, e até os progestagênios são categoria 3, pela possibilidade de trombose; o DIU de cobre é a escolha, categoria 1. Com <strong>antifosfolípide negativo</strong>, os combinados são <strong>categoria 2</strong>, aceitáveis no lúpus estável sem nefrite grave nem hipertensão, e os demais métodos são 1 ou 2.</p>
+<p>Na prática, a lúpica com antifosfolípide negativo, sem nefrite grave e com plaquetas baixas é uma das poucas situações em que o combinado é preferido ao DIU de cobre; a lúpica com antifosfolípide positivo é o contrário, DIU de cobre e nunca estrogênio. O sistema intrauterino de levonorgestrel, que reduz o fluxo, é opção na plaquetopenia com antifosfolípide negativo. O planejamento da gestação exige doença inativa por 6 meses, troca dos teratogênicos (micofenolato, ciclofosfamida, metotrexato) e hidroxicloroquina mantida.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No lúpus, primeiro olhe o antifosfolípide: positivo, estrogênio categoria 4 e DIU de cobre; negativo, combinado categoria 2. Depois olhe as plaquetas: muito baixas, DIU de cobre e DMPA viram categoria 3, e o combinado, que reduz o fluxo, vira a melhor resposta.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Combinado não reativa o lúpus estável; o risco é trombose com antifosfolípide positivo.</li>
+<li>Antifosfolípide positivo: combinados 4, progestagênios 3, DIU de cobre 1.</li>
+<li>Antifosfolípide negativo: combinados 2, demais 1 a 2.</li>
+<li>Trombocitopenia grave: DIU de cobre 3 (início), DMPA 3; combinado 2 e reduz o fluxo; SIU-LNG 2.</li>
+<li>Imunossupressão: dispositivos intrauterinos categoria 2; gestação planejada com doença inativa e drogas compatíveis.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a categoria do combinado na lúpica com antifosfolípide negativo? <details><summary>Resposta</summary>Categoria 2, aceitável no lúpus estável.</details></li>
+<li>Por que o DIU de cobre e o DMPA são categoria 3 na trombocitopenia grave? <details><summary>Resposta</summary>Porque aumentam o sangramento menstrual, e o DMPA não pode ser retirado.</details></li>
+<li>Qual é o método de escolha na lúpica com anticorpos antifosfolípides positivos? <details><summary>Resposta</summary>O DIU de cobre, categoria 1; o estrogênio é categoria 4.</details></li>
+</ol>
+`,
+
+"tego2023g#32": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer as interações medicamentosas relevantes dos contraceptivos hormonais.</li>
+<li>Entender a interação em duas direções: a droga que reduz o contraceptivo e o contraceptivo que reduz a droga.</li>
+<li>Escolher o método na mulher em uso de indutores enzimáticos e de lamotrigina.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Indutores enzimáticos</dt>
+<dd>Rifampicina, rifabutina, fenitoína, carbamazepina, fenobarbital, topiramato acima de 200 mg, efavirenz, erva-de-são-joão: aceleram o metabolismo dos esteroides.</dd>
+<dt>Lamotrigina</dt>
+<dd>Antiepiléptico cuja glicuronidação é induzida pelo etinilestradiol; os combinados reduzem os seus níveis em até 50%: categoria 3.</dd>
+<dt>Injetável trimestral e indutores</dt>
+<dd>DMPA é categoria 1 com indutores enzimáticos, por sua dose alta e via parenteral; injetável mensal é 2.</dd>
+<dt>Dispositivos intrauterinos</dt>
+<dd>DIU de cobre e de levonorgestrel: categoria 1 com qualquer indutor, por ação local.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As interações dos contraceptivos hormonais passam pelo fígado.</p>
+<p>A <strong>lamotrigina</strong> é o caso inverso e o mais cobrado: ela não reduz o contraceptivo, é o <strong>contraceptivo que reduz a lamotrigina</strong>. O etinilestradiol induz a glicuronidação da droga, e os níveis caem até a metade durante os 21 dias de uso, com risco de crises convulsivas, e sobem na pausa, com risco de toxicidade (tontura, diplopia, ataxia).</p>
+<p>A conduta na mulher em indutor enzimático é preferir o DIU de cobre, o sistema de levonorgestrel ou o DMPA; se a pílula combinada for a única opção aceita, usar dose de 50 µg de etinilestradiol, regime contínuo ou com pausa curta, e preservativo, sabendo que a proteção é incerta. Na usuária de rifampicina por tuberculose, o DMPA e os dispositivos resolvem o período do tratamento. A contracepção de emergência também sofre: o levonorgestrel tem dose dobrada com indutores, e o DIU de cobre é a melhor opção.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Com lamotrigina, não é a pílula que falha, é a epilepsia que descontrola: combinados e injetável mensal categoria 3. Com rifampicina, a pílula falha, mas o injetável trimestral e os DIUs seguem firmes. Cetoconazol e zidovudina não atrapalham nada.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Indutores (rifampicina, anticonvulsivantes clássicos, efavirenz): combinados orais, adesivo, anel, pílula de progestagênio e implante categoria 3; injetável mensal 2; DMPA 1; DIUs 1.</li>
+<li>Antibióticos comuns não reduzem a pílula; cetoconazol e zidovudina sem interação relevante.</li>
+<li>Lamotrigina: o etinilestradiol reduz a lamotrigina; combinados e injetável mensal categoria 3; progestagênios e DIUs 1.</li>
+<li>Em indutores: preferir DIU, SIU-LNG ou DMPA; se pílula, 50 µg, contínuo e preservativo.</li>
+<li>Emergência com indutores: levonorgestrel em dose dobrada ou DIU de cobre.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Por que o injetável mensal é categoria 3 na usuária de lamotrigina? <details><summary>Resposta</summary>Porque o etinilestradiol induz o metabolismo da lamotrigina, reduz os seus níveis e aumenta o risco de crises.</details></li>
+<li>Qual contraceptivo hormonal mantém a eficácia com a rifampicina? <details><summary>Resposta</summary>O acetato de medroxiprogesterona de depósito (categoria 1), além dos dispositivos intrauterinos.</details></li>
+<li>A doxiciclina reduz a eficácia da pílula combinada? <details><summary>Resposta</summary>Não; os antibióticos não indutores não interferem com a pílula.</details></li>
+</ol>
+`,
+
+"tego2023g#33": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Atender a pessoa trans com respeito ao nome social e à identidade.</li>
+<li>Conhecer o Processo Transexualizador do SUS e as idades para hormonização e cirurgias.</li>
+<li>Rastrear e cuidar conforme os órgãos presentes e a hormonização em uso.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Nome social</dt>
+<dd>Nome pelo qual a pessoa trans se identifica; seu uso é obrigatório no SUS (Carta dos Direitos dos Usuários, Decreto 8.727/2016), independentemente do documento.</dd>
+<dt>Processo Transexualizador</dt>
+<dd>Portaria nº 2.803/2013: acolhimento, hormonização e cirurgias no SUS; hormonização a partir dos 18 anos (16 com consentimento pelo CFM) e cirurgias a partir dos 21.</dd>
+<dt>Hormonização do homem trans</dt>
+<dd>Testosterona (cipionato, undecilato ou gel): amenorreia, voz grave, pelos, clitoromegalia; atrofia vaginal e cervical.</dd>
+<dt>Rastreamento pelos órgãos presentes</dt>
+<dd>Citologia se há colo, mamografia se há tecido mamário, densitometria conforme a hormonização; a regra de toda pessoa trans.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O atendimento ginecológico ao <strong>homem trans</strong>, pessoa designada mulher ao nascer que se identifica como homem, começa pelo acolhimento: <strong>nome social</strong> na recepção e no prontuário, pronome masculino, perguntas sobre o corpo com a linguagem que ele usa, e um exame que respeita o desconforto e explica cada passo.</p>
+<p>A <strong>testosterona</strong> produz amenorreia em meses, voz grave, pelos, redistribuição de gordura, clitoromegalia e, no trato genital, <strong>atrofia</strong> do epitélio vaginal e cervical, que torna a citologia mais desconfortável e mais frequentemente insatisfatória ou com atipias por atrofia, que o laboratório precisa saber interpretar.</p>
+<p>O <strong>rastreamento</strong> segue a regra de ouro: cuida-se do que existe. Quem tem colo faz <strong>citologia</strong> nos intervalos habituais, com autocoleta de teste de HPV como opção quando o especular é intolerável, porque o HPV se transmite por qualquer contato genital, com ou sem penetração peniana; quem tem tecido mamário, mesmo após mastectomia subcutânea, faz exame clínico e <strong>mamografia</strong> na idade indicada; a densitometria é indicada se houve gonadectomia ou interrupção da hormonização; o rastreio de IST, HIV e hepatites segue o risco.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Homem trans no consultório: chame pelo nome social, mantenha os rastreamentos dos órgãos que ele tem, lembre que a testosterona não evita gravidez e que no SUS a hormonização é aos 18 e as cirurgias aos 21. Dispensar a citologia "porque não tem relação pênis-vagina" é erro.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Nome social obrigatório; acolhimento e exame com consentimento e explicação.</li>
+<li>SUS: hormonização a partir dos 18 (16 com consentimento, CFM); cirurgias a partir dos 21; sem laudo obrigatório para hormonizar.</li>
+<li>Testosterona: amenorreia, atrofia genital, não contraceptiva; contracepção sem estrogênio.</li>
+<li>Rastreamento pelos órgãos presentes: citologia ou autocoleta de HPV se há colo; mamografia se há mama; densitometria conforme a hormonização.</li>
+<li>Monitorar hemograma, lipídios e fígado; IST e HIV conforme o risco.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O homem trans sem relação pênis-vagina precisa de rastreamento do colo? <details><summary>Resposta</summary>Sim, se tem colo; o HPV se transmite por qualquer contato genital, e a autocoleta é opção ao especular.</details></li>
+<li>A partir de que idade o SUS realiza as cirurgias de afirmação de gênero? <details><summary>Resposta</summary>A partir dos 21 anos, pela Portaria nº 2.803/2013; a hormonização é a partir dos 18.</details></li>
+<li>A testosterona protege o homem trans da gravidez? <details><summary>Resposta</summary>Não; ele precisa de contracepção, com métodos sem estrogênio.</details></li>
+</ol>
+`,
+
+"tego2023g#34": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a insuficiência ovariana prematura pelos critérios da ESHRE.</li>
+<li>Investigar as causas genéticas, autoimunes e iatrogênicas.</li>
+<li>Tratar com reposição hormonal até a idade da menopausa e orientar a fertilidade.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Insuficiência ovariana prematura</dt>
+<dd>Amenorreia ou oligomenorreia por 4 meses com FSH acima de 25 UI/L em duas dosagens com 4 semanas de intervalo, antes dos 40 anos; 1% das mulheres.</dd>
+<dt>Cariótipo</dt>
+<dd>Primeiro exame genético: identifica a síndrome de Turner e seus mosaicos e o material do cromossomo Y, que indica gonadectomia.</dd>
+<dt>Pré-mutação do FMR1</dt>
+<dd>55 a 200 repetições CGG no gene da síndrome do X frágil; causa 2 a 5% das insuficiências esporádicas e até 15% das familiares.</dd>
+<dt>Autoimunidade</dt>
+<dd>Anticorpos anti-21-hidroxilase (adrenal) e antitireoidianos; a ooforite autoimune se associa à doença de Addison.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A insuficiência ovariana prematura é o esgotamento ou a disfunção dos folículos antes dos 40 anos, com hipoestrogenismo e gonadotrofinas elevadas. O diagnóstico, pela ESHRE, exige <strong>oligo ou amenorreia por ao menos 4 meses</strong> e <strong>FSH acima de 25 UI/L em duas dosagens</strong> separadas por 4 semanas; o estradiol baixo e o hormônio antimülleriano indetectável apoiam, mas não definem.</p>
+<p>A <strong>investigação etiológica</strong> encontra causa em menos da metade dos casos, mas muda condutas. A <strong>genética</strong> vem primeiro: o <strong>cariótipo</strong>, com contagem ampliada de células para detectar mosaicos, identifica a síndrome de Turner (45,X e variantes) e as disgenesias com <strong>material do cromossomo Y</strong>, cuja presença impõe a gonadectomia pelo risco de gonadoblastoma; e a pesquisa da <strong>pré-mutação do FMR1</strong>, indicada em toda insuficiência ovariana antes dos 40, pelo risco de filhos com síndrome do X frágil e de familiares afetadas.</p>
+<p>O <strong>tratamento</strong> é a reposição de estrogênio em dose plena, com progestagênio nas mulheres com útero, mantida <strong>até a idade média da menopausa</strong>, para proteger o osso, o coração e a cognição, com monitorização; o combinado é opção na jovem que prefere, embora proteja menos o osso.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>FSH de 52 aos 27 anos é insuficiência ovariana, e a primeira pergunta é genética: cariótipo (Turner e cromossomo Y) e FMR1. Depois, autoimunidade da adrenal e da tireoide, e reposição hormonal até os 50.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Diagnóstico: amenorreia 4 meses + FSH acima de 25 em duas dosagens, antes dos 40 anos.</li>
+<li>Genética: cariótipo (Turner, material Y com gonadectomia) e pré-mutação do FMR1.</li>
+<li>Autoimunidade: anti-21-hidroxilase e anti-TPO com TSH; antiovarianos não validados.</li>
+<li>Reposição hormonal em dose plena até a idade da menopausa; densitometria.</li>
+<li>Fertilidade: ovodoação; gestação espontânea em 5%; preservação quando o risco é previsto.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais são os critérios diagnósticos da insuficiência ovariana prematura? <details><summary>Resposta</summary>Oligo ou amenorreia por 4 meses e FSH acima de 25 UI/L em duas dosagens com 4 semanas de intervalo, antes dos 40 anos.</details></li>
+<li>Por que o cariótipo é essencial na mulher jovem com insuficiência ovariana? <details><summary>Resposta</summary>Para identificar a síndrome de Turner e o material do cromossomo Y, cuja presença indica gonadectomia pelo risco de gonadoblastoma.</details></li>
+<li>Até quando se mantém a reposição hormonal na insuficiência ovariana prematura? <details><summary>Resposta</summary>Até a idade média da menopausa, em torno dos 50 anos.</details></li>
+</ol>
+`,
+
+"tego2023g#35": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer os mecanismos e o uso correto da pílula de progestagênio isolado.</li>
+<li>Orientar sobre o sangramento irregular e saber quando investigar.</li>
+<li>Posicionar a pílula de progestagênio entre os métodos sem estrogênio.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Pílula de progestagênio isolado</dt>
+<dd>Desogestrel 75 µg (anovulatória, janela de 12 horas) ou noretisterona e levonorgestrel em dose baixa (muco cervical, janela de 3 horas); drospirenona 4 mg (janela de 24 horas); uso contínuo.</dd>
+<dt>Sangramento irregular</dt>
+<dd>Efeito adverso mais comum dos progestagênios: spotting, sangramento prolongado ou amenorreia, por atrofia e fragilidade vascular do endométrio; melhora com o tempo.</dd>
+<dt>Janela de tomada</dt>
+<dd>Atraso tolerado sem perda de eficácia: 3 horas para as pílulas tradicionais, 12 para o desogestrel, 24 para a drospirenona.</dd>
+<dt>Indicações preferenciais</dt>
+<dd>Lactação, contraindicação ao estrogênio (trombose, enxaqueca com aura, hipertensão, tabagismo após 35 anos, história familiar de trombofilia).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A pílula de progestagênio isolado é o método oral da mulher que não pode ou não quer estrogênio: lactantes, mulheres com trombose prévia ou trombofilia, enxaqueca com aura, hipertensão, tabagistas após os 35 anos.</p>
+<p>O <strong>sangramento irregular</strong> é a principal causa de abandono: um terço das usuárias tem spotting ou sangramento prolongado, um terço fica em amenorreia e um terço mantém padrão regular, com melhora após 3 a 6 meses. O mecanismo é a atrofia do endométrio sob progestagênio contínuo, com vasos frágeis e angiogênese desordenada; não indica falha, não indica doença e não exige exame na mulher sem outros sintomas.</p>
+<p>Quando o sangramento persiste e incomoda, um curso curto de anti-inflamatório (5 a 7 dias), de ácido tranexâmico ou de estrogênio em dose baixa por 1 a 2 semanas pode interromper o episódio; a troca para o combinado só cabe se o estrogênio for permitido, o que não é o caso da mulher que escolheu o progestagênio por trombofilia familiar ou outra contraindicação; e a troca para o implante ou o sistema intrauterino não elimina o problema, que é de classe.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Sangramento irregular na pílula de progestagênio é esperado: tranquilize, reforce o horário fixo e só investigue se o padrão mudar ou houver sintomas. Trocar para estrogênio em quem tem trombofilia na família não é resposta, e rifampicina nunca é tratamento.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Pílula de progestagênio: uso contínuo; desogestrel anovulatório (janela 12 h); tradicionais pelo muco (janela 3 h); drospirenona (24 h).</li>
+<li>Indicações: lactação e contraindicações ao estrogênio.</li>
+<li>Sangramento irregular em um terço, amenorreia em um terço; melhora em 3 a 6 meses; não é falha.</li>
+<li>Conduta: orientar, reassegurar, horário fixo; investigar só se o padrão mudar ou houver sintomas.</li>
+<li>Persistente: AINE, tranexâmico ou estrogênio breve se permitido; indutores enzimáticos reduzem a eficácia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta diante de sangramento irregular na usuária de pílula de progestagênio sem outros sintomas? <details><summary>Resposta</summary>Reassegurar, reforçar a tomada diária no mesmo horário e manter o método.</details></li>
+<li>Qual é a janela de tomada da pílula de desogestrel 75 µg? <details><summary>Resposta</summary>12 horas.</details></li>
+<li>Quando o sangramento irregular na pílula de progestagênio deve ser investigado? <details><summary>Resposta</summary>Quando surge após meses de padrão estável, é pós-coital, vem com dor ou há fatores de risco para infecção ou neoplasia.</details></li>
+</ol>
+`,
+
+"tego2023g#39": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer as janelas de inserção do DIU no pós-parto e as suas categorias.</li>
+<li>Orientar sobre expulsão, perfuração, lactação e eficácia.</li>
+<li>Situar o DIU entre os métodos do puerpério.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Inserção pós-placentária</dt>
+<dd>Nos primeiros 10 minutos após a dequitação, no parto vaginal ou na cesariana; categoria 1; expulsão de 10 a 20%.</dd>
+<dt>Inserção tardia do puerpério</dt>
+<dd>A partir de 4 semanas do parto, sem esperar a menstruação, afastada a gestação; categoria 1; expulsão de 2 a 5%.</dd>
+<dt>Janela de 48 horas a 4 semanas</dt>
+<dd>Categoria 3: útero em involução, maior expulsão e perfuração; evitar.</dd>
+<dt>Infecção puerperal</dt>
+<dd>Categoria 4 para a inserção de qualquer DIU, até o tratamento completo.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A contracepção no puerpério tem uma janela curta e importante: a ovulação pode voltar em 4 semanas na mulher que não amamenta, e o intervalo interpartal menor que 18 meses aumenta a prematuridade e o baixo peso. O <strong>DIU</strong>, de cobre ou de levonorgestrel, é um dos melhores métodos para esse período, por ser de longa duração, reversível, sem hormônio sistêmico (ou com hormônio local) e compatível com a lactação, e as suas <strong>janelas de inserção</strong> são classificadas pela OMS.</p>
+<p>A inserção <strong>pós-placentária</strong>, nos <strong>primeiros 10 minutos</strong> após a saída da placenta, no parto vaginal (com pinça longa ou manualmente) ou na <strong>cesariana</strong> (pela histerotomia, antes de fechá-la), é <strong>categoria 1</strong>: segura, com a desvantagem da <strong>expulsão</strong> mais frequente (10 a 20% no parto vaginal, menos na cesariana), que exige orientação e revisão em 4 a 6 semanas. Entre <strong>48 horas e 4 semanas</strong>, a inserção é <strong>categoria 3</strong>: o útero em involução, amolecido, expulsa e perfura mais.</p>
+<p>Os mitos que a prova testa: o DIU de cobre <strong>não interfere na lactação</strong> nem na ocitocina, e o de levonorgestrel também é compatível com o aleitamento; o DIU inserido na cesariana <strong>não aumenta</strong> a contratilidade uterina nem a deiscência da histerorrafia, e é prática recomendada; a eficácia e os efeitos adversos do DIU pós-placentário são os do DIU de intervalo, com fios que podem não aparecer no colo até a involução.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>DIU no pós-parto tem duas portas abertas, os primeiros 10 minutos e depois de 4 semanas, e uma fechada, entre 48 horas e 4 semanas. O DIU não seca leite nem rompe cesariana, e não espera a menstruação voltar.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Pós-placentária (até 10 minutos, vaginal ou cesariana): categoria 1; expulsão 10 a 20%, revisão em 4 a 6 semanas.</li>
+<li>48 horas a 4 semanas: categoria 3; infecção puerperal: categoria 4.</li>
+<li>A partir de 4 semanas: categoria 1, sem esperar a menstruação, afastada a gestação.</li>
+<li>Sem efeito na lactação, na ocitocina ou na cicatriz da cesariana; eficácia igual à do intervalo.</li>
+<li>Puerpério: implante a qualquer momento; progestagênios a partir de 6 semanas na lactante; combinados só após 6 semanas (lactante) ou 3 a 6 (não lactante).</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais são as duas janelas de categoria 1 para a inserção do DIU no pós-parto? <details><summary>Resposta</summary>Os primeiros 10 minutos após a dequitação (pós-placentária) e a partir de 4 semanas do parto.</details></li>
+<li>Por que a inserção entre 48 horas e 4 semanas é categoria 3? <details><summary>Resposta</summary>Pelo útero em involução, com maior risco de expulsão e de perfuração.</details></li>
+<li>O DIU de cobre interfere na lactação? <details><summary>Resposta</summary>Não; não altera o leite nem a ocitocina.</details></li>
+</ol>
+`,
+
+"tego2023g#41": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar a insensibilidade androgênica da agenesia mülleriana na amenorreia primária com útero ausente.</li>
+<li>Explicar a fisiopatologia da síndrome de insensibilidade completa aos androgênios.</li>
+<li>Planejar a gonadectomia, a reposição hormonal e a reprodução.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Síndrome de insensibilidade completa aos androgênios</dt>
+<dd>46,XY com testículos e mutação do receptor androgênico (ligada ao X): fenótipo feminino, mamas, sem pelos, vagina curta, sem útero; testosterona masculina, LH alto.</dd>
+<dt>Agenesia mülleriana (Rokitansky)</dt>
+<dd>46,XX com ovários normais, pelos normais, vagina curta ou ausente, sem útero; anomalias renais e vertebrais associadas.</dd>
+<dt>Gonadectomia</dt>
+<dd>Retirada dos testículos intra-abdominais ou inguinais após a puberdade, pelo risco de gonadoblastoma e seminoma (2 a 5% na vida adulta).</dd>
+<dt>Gestação de substituição com ovodoação</dt>
+<dd>Via reprodutiva da insensibilidade androgênica: sem útero e sem oócitos próprios, embrião de óvulo doado gestado por outra mulher.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A amenorreia primária com <strong>mamas desenvolvidas e útero ausente</strong> tem dois diagnósticos, e o <strong>pelo</strong> os separa. Na <strong>agenesia mülleriana</strong> (síndrome de Mayer-Rokitansky-Küster-Hauser), a mulher é 46,XX, tem ovários normais que produzem estrogênio e androgênios, pelos pubianos e axilares <strong>normais</strong>, vagina curta ou ausente e útero ausente ou rudimentar, por falha dos ductos de Müller; associa-se a anomalias renais (30%) e vertebrais.</p>
+<p>O cuidado da insensibilidade androgênica tem etapas. A revelação do diagnóstico, com apoio psicológico, respeita a identidade feminina, que é a regra.</p>
+<p>A <strong>reprodução</strong> distingue as duas síndromes de novo. Na Rokitansky, os ovários são normais: a mulher pode ter filhos genéticos por fertilização in vitro com os próprios óvulos e <strong>gestação de substituição</strong>, ou, em centros de pesquisa, por transplante uterino. Na insensibilidade androgênica, não há oócitos: a via é a <strong>gestação de substituição com ovodoação</strong>, e o transplante uterino não resolveria a ausência de gametas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Mamas sem pelos e sem útero é insensibilidade androgênica (XY, testículos); pelos normais sem útero é Rokitansky (XX, ovários). A primeira precisa de gonadectomia, estrogênio e ovodoação com útero de substituição; a segunda tem óvulos próprios.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Útero ausente com mamas: Rokitansky (46,XX, pelos normais, ovários) ou insensibilidade androgênica (46,XY, sem pelos, testículos).</li>
+<li>Insensibilidade: receptor AR mutado, testosterona masculina, LH alto, antimülleriano suprime os ductos de Müller.</li>
+<li>Gonadectomia após a puberdade; estrogênio sem progestagênio; dilatadores para a vagina.</li>
+<li>Reprodução: Rokitansky com óvulos próprios e útero de substituição; insensibilidade com ovodoação e útero de substituição.</li>
+<li>Rokitansky: investigar rins e coluna; insensibilidade: aconselhamento das portadoras ligadas ao X.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que achado clínico distingue a insensibilidade androgênica da agenesia mülleriana? <details><summary>Resposta</summary>A ausência ou escassez de pelos pubianos e axilares na insensibilidade androgênica, com pelos normais na Rokitansky.</details></li>
+<li>Por que as gônadas da insensibilidade androgênica são retiradas e quando? <details><summary>Resposta</summary>Pelo risco de gonadoblastoma e seminoma; após a puberdade, para que o estradiol gonadal desenvolva as mamas.</details></li>
+<li>Qual é a via reprodutiva da mulher com insensibilidade androgênica? <details><summary>Resposta</summary>A gestação de substituição com ovodoação, porque não há útero nem oócitos próprios.</details></li>
+</ol>
+`,
+
+"tego2023g#49": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a síndrome geniturinária da menopausa e as suas manifestações.</li>
+<li>Tratar com estrogênio vaginal e conhecer as opções.</li>
+<li>Diferenciar as indicações da terapia local e da sistêmica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Síndrome geniturinária da menopausa</dt>
+<dd>Atrofia vulvovaginal e do trato urinário baixo por hipoestrogenismo: secura, ardor, dispareunia, disúria, urgência e infecções urinárias de repetição; 50% das mulheres na pós-menopausa.</dd>
+<dt>Estrogênio vaginal</dt>
+<dd>Estriol ou estradiol em creme, óvulo ou anel, em dose baixa: diário por 2 semanas e depois 2 vezes por semana, por tempo indefinido; absorção mínima, sem progestagênio.</dd>
+<dt>Janela de oportunidade</dt>
+<dd>Terapia hormonal sistêmica iniciada antes dos 60 anos ou até 10 anos da menopausa; depois disso, o risco cardiovascular supera o benefício.</dd>
+<dt>Opções não hormonais</dt>
+<dd>Hidratantes e lubrificantes vaginais, laser (evidência limitada), ospemifeno e prasterona (DHEA vaginal).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O epitélio da vagina, da vulva, da uretra e do trigono vesical depende do estrogênio. Com a menopausa, o epitélio afina, perde glicogênio e pregas, o pH sobe acima de 5, os lactobacilos somem e dão lugar a enterobactérias, e o resultado é a <strong>síndrome geniturinária da menopausa</strong>: secura, ardor, prurido, <strong>dispareunia</strong> com sangramento pós-coito, e, no trato urinário, disúria, urgência e <strong>infecções urinárias de repetição</strong>.</p>
+<p>O tratamento de primeira linha da síndrome sintomática é o <strong>estrogênio vaginal</strong> em dose baixa, estriol ou estradiol, em creme, óvulo ou anel: aplicação diária por 2 semanas e depois <strong>duas vezes por semana</strong>, por tempo indefinido, porque a suspensão traz os sintomas de volta.</p>
+<p>A <strong>terapia hormonal sistêmica</strong>, oral ou transdérmica, trata os sintomas vasomotores e a atrofia ao mesmo tempo, mas tem indicação própria: sintomas vasomotores ou prevenção de osteoporose em mulher com menos de 60 anos e menos de 10 anos de menopausa, a janela de oportunidade.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Secura, dispareunia e cistites de repetição 13 anos depois da menopausa, sem fogachos: estrogênio vaginal, diário por duas semanas e depois duas vezes por semana, sem progesterona. Hormônio sistêmico ficou para trás na janela de oportunidade.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Síndrome geniturinária: atrofia progressiva de vagina, vulva e uretra; dispareunia, disúria, urgência, infecções recorrentes.</li>
+<li>Estrogênio vaginal em dose baixa: 2 semanas diário, depois 2 vezes por semana, indefinido; sem progestagênio.</li>
+<li>Reduz as infecções urinárias recorrentes pela metade; hidratantes e lubrificantes como adjuvantes.</li>
+<li>Sistêmica só na janela de oportunidade (antes dos 60 anos ou 10 anos de menopausa) e com sintomas vasomotores.</li>
+<li>Opções: ospemifeno, prasterona; laser sem evidência de longo prazo.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o tratamento de primeira linha da síndrome geniturinária da menopausa sintomática? <details><summary>Resposta</summary>O estrogênio vaginal em dose baixa, diário por 2 semanas e depois duas vezes por semana.</details></li>
+<li>O estrogênio vaginal exige progestagênio para proteger o endométrio? <details><summary>Resposta</summary>Não; a absorção sistêmica é mínima e o endométrio não é estimulado.</details></li>
+<li>Por que a terapia hormonal sistêmica não é indicada na mulher de 64 anos sem fogachos? <details><summary>Resposta</summary>Porque ela está fora da janela de oportunidade e tem apenas sintomas locais, mais bem tratados pela via vaginal.</details></li>
+</ol>
+`,
+
+"tego2023g#52": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Indicar a terapia hormonal da menopausa e conhecer a janela de oportunidade.</li>
+<li>Escolher a via do estrogênio e o tipo de progestagênio conforme o risco.</li>
+<li>Reconhecer as contraindicações e o seguimento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Terapia hormonal da menopausa</dt>
+<dd>Estrogênio, com progestagênio na mulher com útero, para sintomas vasomotores, síndrome geniturinária e prevenção de osteoporose, na menor dose eficaz.</dd>
+<dt>Via transdérmica</dt>
+<dd>Estradiol em gel ou adesivo: evita a primeira passagem hepática, não eleva triglicerídeos, fatores de coagulação nem proteína C reativa; sem aumento de trombose nos estudos observacionais.</dd>
+<dt>Progesterona micronizada</dt>
+<dd>Progestagênio natural, oral ou vaginal: neutro sobre lipídios, pressão e coagulação; menor risco de câncer de mama que os sintéticos.</dd>
+<dt>Contraindicações</dt>
+<dd>Câncer de mama ou de endométrio, tromboembolismo prévio, doença coronariana ou AVC, sangramento sem diagnóstico, hepatopatia ativa.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A terapia hormonal da menopausa voltou a ter o seu lugar depois da reanálise do WHI: na mulher com <strong>menos de 60 anos ou menos de 10 anos de menopausa</strong>, com sintomas vasomotores moderados a intensos, os benefícios (alívio dos fogachos, proteção óssea, melhora da atrofia, do sono e do humor) superam os riscos, e a decisão é individualizada pelo perfil de risco. Fora dessa janela, o início da terapia aumenta os eventos cardiovasculares, e a indicação se restringe à via local para a atrofia.</p>
+<p>Na mulher com indicação mas com <strong>fatores de risco</strong>, hipertensão, dislipidemia, sobrepeso, diabetes, tabagismo, enxaqueca ou risco de trombose, a <strong>via e o progestagênio</strong> fazem a diferença.</p>
+<p>A prescrição usa a menor dose eficaz, por tempo guiado pelos sintomas e pelo risco, sem limite arbitrário, com reavaliação anual; a tibolona e o estrogênio conjugado com bazedoxifeno são opções. O <strong>seguimento</strong> inclui mamografia anual, pressão, perfil metabólico e investigação de qualquer sangramento inesperado. A mulher sem útero usa estrogênio isolado; a com histerectomia por endometriose pode precisar do progestagênio por algum tempo.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Hipertensa, dislipidêmica e com sobrepeso, mas com fogachos e dentro da janela: a terapia continua, trocando o comprimido pelo gel ou adesivo e a noretisterona pela progesterona natural. Suspender é tirar o benefício; manter oral é manter o risco.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Indicação: sintomas vasomotores (e atrofia, osso) na mulher com menos de 60 anos ou 10 anos de menopausa.</li>
+<li>Contraindicações: câncer de mama ou endométrio, TEV, coronariopatia, AVC, sangramento sem diagnóstico, hepatopatia.</li>
+<li>Fatores de risco cardiovascular ou trombótico: via transdérmica (sem primeira passagem hepática).</li>
+<li>Progestagênio: progesterona micronizada ou didrogesterona; evitar noretisterona e medroxiprogesterona.</li>
+<li>Menor dose eficaz, reavaliação anual, mamografia, investigação de sangramento; útero ausente: estrogênio isolado.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Por que a via transdérmica é preferida na hipertensa dislipidêmica? <details><summary>Resposta</summary>Porque evita a primeira passagem hepática, não eleva triglicerídeos nem fatores de coagulação e não aumenta a trombose.</details></li>
+<li>Qual progestagênio tem o perfil metabólico mais favorável na terapia hormonal? <details><summary>Resposta</summary>A progesterona micronizada (ou a didrogesterona), neutra sobre lipídios, pressão e coagulação.</details></li>
+<li>O que define a janela de oportunidade da terapia hormonal? <details><summary>Resposta</summary>Início antes dos 60 anos ou até 10 anos após a menopausa.</details></li>
+</ol>
+`,
+
 };

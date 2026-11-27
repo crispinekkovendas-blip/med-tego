@@ -29,7 +29,8 @@ const exige = (c, m) => { n++; if (!c) erro(m); };
 
 /* quantas questões cada área deve ter: 1 no esboço; a tarefa de conteúdo de
    cada área sobe para o número final dela */
-const ESPERADO = { obst: 50, gine: 50, repro: 40, onco: 15, masto: 13 };
+const ESPERADO = { obst: 110, gine: 75, repro: 58, onco: 19, masto: 20 };   /* 2025 + 2022 + 2023 (tudo o que as três edições rendem) */
+const DUAS_APOSTILAS = 100;   /* área com mais de 100 questões sai em dois PDFs (vol. 1 = 01–50, vol. 2 = 51 em diante), como no SUS-SP */
 /* "Sobre a matéria": opcional enquanto a primeira área está sendo escrita;
    vira obrigatória (true) a partir da primeira área completa */
 const EXIGE_MATERIA = true;
@@ -657,7 +658,9 @@ const todos = (el, sel) => el.querySelectorAll(sel);
        Completo — nada de URL crua nem vírgula (filhos aninhados em h() pedem flat(Infinity)) */
     const pdfs = app.querySelector(".pdfs");
     const linksPdf = pdfs ? todos(pdfs, "a") : [];
-    exige(!!pdfs && linksPdf.length === AREAS.length && AREAS.every((a, i) => linksPdf[i].textContent === a.nome && linksPdf[i].attrs.href === `../pdf/caderno-${a.id}.pdf`) && !/Completo|completo/.test(pdfs.textContent), 'a linha "PDF pronto" do painel não traz um link com o nome de cada área mais o Completo');
+    /* um link por área e, na área com mais de DUAS_APOSTILAS questões, um segundo link "(vol. 2)" para caderno-<area>-2.pdf */
+    const linksEsperados = AREAS.flatMap(a => Q.filter(q => q.area === a.id).length > DUAS_APOSTILAS ? [[a.nome, `../pdf/caderno-${a.id}.pdf`], [a.nome + " (vol. 2)", `../pdf/caderno-${a.id}-2.pdf`]] : [[a.nome, `../pdf/caderno-${a.id}.pdf`]]);
+    exige(!!pdfs && linksPdf.length === linksEsperados.length && linksEsperados.every(([t, href], i) => linksPdf[i].textContent === t && linksPdf[i].attrs.href === href) && !/Completo|completo/.test(pdfs.textContent), 'a linha "PDF pronto" do painel não traz um link com o nome de cada área mais o Completo');
     exige(!!pdfs && !/\.pdf|http|object/.test(pdfs.textContent), 'a linha "PDF pronto" do painel vaza texto cru (URL ou objeto): filhos aninhados sem flat(Infinity)');
     exige(!!todos(app, "a").find(a => a.attrs.href === "../videos/" && a.textContent.includes("revisão")), "o painel do caderno não tem o link para a página de revisão dos vídeos");
     const seqAreas = qs.map(f => IDS_AREA.indexOf((Q.find(x => x.id === f.attrs["data-id"]) || {}).area));

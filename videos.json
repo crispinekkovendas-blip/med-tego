@@ -399,6 +399,486 @@
   "m": null,
   "busca": "RCF precoce com diástole zero na umbilical — vigilância e parto com 34"
  },
+ "obst51": {
+  "fonte": "tego2023g",
+  "numero": 36,
+  "tema": "Aborto legal na adolescente — laudo da idade gestacional, sem BO",
+  "q": null,
+  "m": null,
+  "busca": "Aborto legal na adolescente — laudo da idade gestacional, sem BO"
+ },
+ "obst52": {
+  "fonte": "tego2023o",
+  "numero": 1,
+  "tema": "Herpes na gestação — aciclovir, supressão às 36 semanas, via de parto",
+  "q": null,
+  "m": null,
+  "busca": "Herpes na gestação — aciclovir, supressão às 36 semanas, via de parto"
+ },
+ "obst53": {
+  "fonte": "tego2023o",
+  "numero": 2,
+  "tema": "Hipogalactia por mamadas espaçadas — tirar a fórmula e amamentar mais",
+  "q": null,
+  "m": null,
+  "busca": "Hipogalactia por mamadas espaçadas — tirar a fórmula e amamentar mais"
+ },
+ "obst54": {
+  "fonte": "tego2023o",
+  "numero": 4,
+  "tema": "Ingurgitamento mamário — manter o peito, ordenha e sutiã firme",
+  "q": null,
+  "m": null,
+  "busca": "Ingurgitamento mamário — manter o peito, ordenha e sutiã firme"
+ },
+ "obst55": {
+  "fonte": "tego2023o",
+  "numero": 5,
+  "tema": "Febre e hiperemia da ferida em 24 h — estreptococo beta-hemolítico",
+  "q": null,
+  "m": null,
+  "busca": "Febre e hiperemia da ferida em 24 h — estreptococo beta-hemolítico"
+ },
+ "obst56": {
+  "fonte": "tego2023o",
+  "numero": 6,
+  "tema": "Rastreio do DMG — jejum abaixo de 92 e TOTG de 75 g entre 24 e 28",
+  "q": null,
+  "m": null,
+  "busca": "Rastreio do DMG — jejum abaixo de 92 e TOTG de 75 g entre 24 e 28"
+ },
+ "obst57": {
+  "fonte": "tego2023o",
+  "numero": 7,
+  "tema": "dTpa em toda gestação a partir das 20 semanas, mesmo já vacinada",
+  "q": null,
+  "m": null,
+  "busca": "dTpa em toda gestação a partir das 20 semanas, mesmo já vacinada"
+ },
+ "obst58": {
+  "fonte": "tego2023o",
+  "numero": 8,
+  "tema": "Mola hidatiforme na ultrassonografia — aspiração a vácuo com ocitocina",
+  "q": null,
+  "m": null,
+  "busca": "Mola hidatiforme na ultrassonografia — aspiração a vácuo com ocitocina"
+ },
+ "obst59": {
+  "fonte": "tego2023o",
+  "numero": 9,
+  "tema": "Morte obstétrica após 42 dias do parto — óbito materno tardio",
+  "q": null,
+  "m": null,
+  "busca": "Morte obstétrica após 42 dias do parto — óbito materno tardio"
+ },
+ "obst60": {
+  "fonte": "tego2023o",
+  "numero": 10,
+  "tema": "DMG com jejum e pós-café altos — NPH ao deitar e regular antes do café",
+  "q": null,
+  "m": null,
+  "busca": "DMG com jejum e pós-café altos — NPH ao deitar e regular antes do café"
+ },
+ "obst61": {
+  "fonte": "tego2023o",
+  "numero": 11,
+  "tema": "Epilepsia e gestação — levetiracetam é primeira linha, folato 4 a 5 mg",
+  "q": null,
+  "m": null,
+  "busca": "Epilepsia e gestação — levetiracetam é primeira linha, folato 4 a 5 mg"
+ },
+ "obst62": {
+  "fonte": "tego2023o",
+  "numero": 12,
+  "tema": "Covid-19 leve a termo — sintomáticos e observação, sem induzir parto",
+  "q": null,
+  "m": null,
+  "busca": "Covid-19 leve a termo — sintomáticos e observação, sem induzir parto"
+ },
+ "obst63": {
+  "fonte": "tego2023o",
+  "numero": 13,
+  "tema": "Embrião de 9 mm sem batimento — gestação inviável, conduta expectante",
+  "q": null,
+  "m": null,
+  "busca": "Embrião de 9 mm sem batimento — gestação inviável, conduta expectante"
+ },
+ "obst64": {
+  "fonte": "tego2023o",
+  "numero": 14,
+  "tema": "Trocas no espaço interviloso — oxigênio ao feto, gás carbônico à mãe",
+  "q": null,
+  "m": null,
+  "busca": "Trocas no espaço interviloso — oxigênio ao feto, gás carbônico à mãe"
+ },
+ "obst65": {
+  "fonte": "tego2023o",
+  "numero": 15,
+  "tema": "Pico da cerebral média abaixo de 1,5 MoM — Doppler semanal",
+  "q": null,
+  "m": null,
+  "busca": "Pico da cerebral média abaixo de 1,5 MoM — Doppler semanal"
+ },
+ "obst66": {
+  "fonte": "tego2023o",
+  "numero": 16,
+  "tema": "Constipação com sulfato ferroso — ferro em dias alternados e lactulose",
+  "q": null,
+  "m": null,
+  "busca": "Constipação com sulfato ferroso — ferro em dias alternados e lactulose"
+ },
+ "obst67": {
+  "fonte": "tego2023o",
+  "numero": 17,
+  "tema": "Objeção de consciência não vale no abortamento em curso com hemorragia",
+  "q": null,
+  "m": null,
+  "busca": "Objeção de consciência não vale no abortamento em curso com hemorragia"
+ },
+ "obst68": {
+  "fonte": "tego2023o",
+  "numero": 18,
+  "tema": "Ectópica com metotrexato — hCG cai menos de 15%, segunda dose",
+  "q": null,
+  "m": null,
+  "busca": "Ectópica com metotrexato — hCG cai menos de 15%, segunda dose"
+ },
+ "obst69": {
+  "fonte": "tego2023o",
+  "numero": 19,
+  "tema": "Placenta — glicose facilitada, aminoácido ativo, lipídio simples",
+  "q": null,
+  "m": null,
+  "busca": "Placenta — glicose facilitada, aminoácido ativo, lipídio simples"
+ },
+ "obst70": {
+  "fonte": "tego2023o",
+  "numero": 20,
+  "tema": "Natimorto de 24 semanas — licença de 120 dias e estabilidade",
+  "q": null,
+  "m": null,
+  "busca": "Natimorto de 24 semanas — licença de 120 dias e estabilidade"
+ },
+ "obst71": {
+  "fonte": "tego2023o",
+  "numero": 21,
+  "tema": "Índice de choque 1,6 na hemorragia pós-parto — transfundir",
+  "q": null,
+  "m": null,
+  "busca": "Índice de choque 1,6 na hemorragia pós-parto — transfundir"
+ },
+ "obst72": {
+  "fonte": "tego2023o",
+  "numero": 22,
+  "tema": "Bacteriúria recorrente na gestação — tratar e manter profilaxia até 37",
+  "q": null,
+  "m": null,
+  "busca": "Bacteriúria recorrente na gestação — tratar e manter profilaxia até 37"
+ },
+ "obst73": {
+  "fonte": "tego2023o",
+  "numero": 23,
+  "tema": "Placenta percreta na histerectomia — nem tração nem uterotônico",
+  "q": null,
+  "m": null,
+  "busca": "Placenta percreta na histerectomia — nem tração nem uterotônico"
+ },
+ "obst74": {
+  "fonte": "tego2023o",
+  "numero": 24,
+  "tema": "Atonia na pré-eclâmpsia — só a metilergometrina é contraindicada",
+  "q": null,
+  "m": null,
+  "busca": "Atonia na pré-eclâmpsia — só a metilergometrina é contraindicada"
+ },
+ "obst75": {
+  "fonte": "tego2023o",
+  "numero": 25,
+  "tema": "Cetoacidose na gestante — soro, potássio e insulina em bomba",
+  "q": null,
+  "m": null,
+  "busca": "Cetoacidose na gestante — soro, potássio e insulina em bomba"
+ },
+ "obst76": {
+  "fonte": "tego2023o",
+  "numero": 26,
+  "tema": "Descolamento com óbito fetal — amniotomia e parto vaginal",
+  "q": null,
+  "m": null,
+  "busca": "Descolamento com óbito fetal — amniotomia e parto vaginal"
+ },
+ "obst77": {
+  "fonte": "tego2023o",
+  "numero": 27,
+  "tema": "Corioamnionite na rotura pré-termo — antibiótico, sulfato e parto",
+  "q": null,
+  "m": null,
+  "busca": "Corioamnionite na rotura pré-termo — antibiótico, sulfato e parto"
+ },
+ "obst78": {
+  "fonte": "tego2023o",
+  "numero": 28,
+  "tema": "Marfan com aorta de 30 mm — gestação segue, cesárea no termo",
+  "q": null,
+  "m": null,
+  "busca": "Marfan com aorta de 30 mm — gestação segue, cesárea no termo"
+ },
+ "obst79": {
+  "fonte": "tego2023o",
+  "numero": 29,
+  "tema": "Trombofilia de baixo risco sem história — sem profilaxia no puerpério",
+  "q": null,
+  "m": null,
+  "busca": "Trombofilia de baixo risco sem história — sem profilaxia no puerpério"
+ },
+ "obst80": {
+  "fonte": "tego2023o",
+  "numero": 30,
+  "tema": "Ler a metanálise — só óbito fetal e morte materna têm IC sem o 1",
+  "q": null,
+  "m": null,
+  "busca": "Ler a metanálise — só óbito fetal e morte materna têm IC sem o 1"
+ },
+ "obst81": {
+  "fonte": "tego2023o",
+  "numero": 31,
+  "tema": "Espinha bífida no ultrassom — falha de fusão do neuróporo caudal",
+  "q": null,
+  "m": null,
+  "busca": "Espinha bífida no ultrassom — falha de fusão do neuróporo caudal"
+ },
+ "obst82": {
+  "fonte": "tego2023o",
+  "numero": 32,
+  "tema": "Hepatite B com 100 mil UI/mL — sem tenofovir, imunoglobulina e vacina",
+  "q": null,
+  "m": null,
+  "busca": "Hepatite B com 100 mil UI/mL — sem tenofovir, imunoglobulina e vacina"
+ },
+ "obst83": {
+  "fonte": "tego2023o",
+  "numero": 33,
+  "tema": "Bishop 5 com cesárea prévia — balão cervical, sem misoprostol",
+  "q": null,
+  "m": null,
+  "busca": "Bishop 5 com cesárea prévia — balão cervical, sem misoprostol"
+ },
+ "obst84": {
+  "fonte": "tego2023o",
+  "numero": 34,
+  "tema": "Eclâmpsia que repete após o ataque — mais 2 g de sulfato e manutenção",
+  "q": null,
+  "m": null,
+  "busca": "Eclâmpsia que repete após o ataque — mais 2 g de sulfato e manutenção"
+ },
+ "obst85": {
+  "fonte": "tego2023o",
+  "numero": 35,
+  "tema": "Iminência de eclâmpsia sob sulfato — avaliar o colo e induzir já",
+  "q": null,
+  "m": null,
+  "busca": "Iminência de eclâmpsia sob sulfato — avaliar o colo e induzir já"
+ },
+ "obst86": {
+  "fonte": "tego2023o",
+  "numero": 36,
+  "tema": "HbA2 de 4% — traço talassêmico, pré-natal habitual e aconselhamento",
+  "q": null,
+  "m": null,
+  "busca": "HbA2 de 4% — traço talassêmico, pré-natal habitual e aconselhamento"
+ },
+ "obst87": {
+  "fonte": "tego2023o",
+  "numero": 37,
+  "tema": "Picos da cerebral média discordantes na monocoriônica — TAPS",
+  "q": null,
+  "m": null,
+  "busca": "Picos da cerebral média discordantes na monocoriônica — TAPS"
+ },
+ "obst88": {
+  "fonte": "tego2023o",
+  "numero": 38,
+  "tema": "Laceração de 4º grau — overlapping no esfíncter externo",
+  "q": null,
+  "m": null,
+  "busca": "Laceração de 4º grau — overlapping no esfíncter externo"
+ },
+ "obst89": {
+  "fonte": "tego2023o",
+  "numero": 39,
+  "tema": "Desacelerações na cardiotocografia — decúbito lateral e volume",
+  "q": null,
+  "m": null,
+  "busca": "Desacelerações na cardiotocografia — decúbito lateral e volume"
+ },
+ "obst90": {
+  "fonte": "tego2023o",
+  "numero": 40,
+  "tema": "Bradicardia no expulsivo com cabeça em +3 — fórcipe de Simpson",
+  "q": null,
+  "m": null,
+  "busca": "Bradicardia no expulsivo com cabeça em +3 — fórcipe de Simpson"
+ },
+ "obst91": {
+  "fonte": "tego2023o",
+  "numero": 41,
+  "tema": "Bolsa rota a termo e colo desfavorável — misoprostol, asma não impede",
+  "q": null,
+  "m": null,
+  "busca": "Bolsa rota a termo e colo desfavorável — misoprostol, asma não impede"
+ },
+ "obst92": {
+  "fonte": "tego2023o",
+  "numero": 42,
+  "tema": "Artrite reumatoide e desejo de gestar — trocar o metotrexato antes",
+  "q": null,
+  "m": null,
+  "busca": "Artrite reumatoide e desejo de gestar — trocar o metotrexato antes"
+ },
+ "obst93": {
+  "fonte": "tego2023o",
+  "numero": 43,
+  "tema": "Oligoâmnio acentuado às 21 semanas — rins policísticos bilaterais",
+  "q": null,
+  "m": null,
+  "busca": "Oligoâmnio acentuado às 21 semanas — rins policísticos bilaterais"
+ },
+ "obst94": {
+  "fonte": "tego2023o",
+  "numero": 44,
+  "tema": "RCF precoce com ducto venoso e STV normais — vigiar a cada 1 a 3 dias",
+  "q": null,
+  "m": null,
+  "busca": "RCF precoce com ducto venoso e STV normais — vigiar a cada 1 a 3 dias"
+ },
+ "obst95": {
+  "fonte": "tego2023o",
+  "numero": 45,
+  "tema": "Teste rápido de sífilis reagente na gestante — tratar na hora",
+  "q": null,
+  "m": null,
+  "busca": "Teste rápido de sífilis reagente na gestante — tratar na hora"
+ },
+ "obst96": {
+  "fonte": "tego2023o",
+  "numero": 46,
+  "tema": "Pélvico em quatro apoios com braços retidos — rotação de Løvset",
+  "q": null,
+  "m": null,
+  "busca": "Pélvico em quatro apoios com braços retidos — rotação de Løvset"
+ },
+ "obst97": {
+  "fonte": "tego2023o",
+  "numero": 47,
+  "tema": "VDRL que oscila de 1/8 para 1/16 depois do tratamento — só seguir",
+  "q": null,
+  "m": null,
+  "busca": "VDRL que oscila de 1/8 para 1/16 depois do tratamento — só seguir"
+ },
+ "obst98": {
+  "fonte": "tego2023o",
+  "numero": 48,
+  "tema": "HIV descoberto no pré-natal — tenofovir, lamivudina e dolutegravir já",
+  "q": null,
+  "m": null,
+  "busca": "HIV descoberto no pré-natal — tenofovir, lamivudina e dolutegravir já"
+ },
+ "obst99": {
+  "fonte": "tego2023o",
+  "numero": 49,
+  "tema": "Cesárea da obesa em trabalho de parto — cefazolina 2 g e azitromicina",
+  "q": null,
+  "m": null,
+  "busca": "Cesárea da obesa em trabalho de parto — cefazolina 2 g e azitromicina"
+ },
+ "obst100": {
+  "fonte": "tego2023o",
+  "numero": 50,
+  "tema": "HELLP com 36 semanas — induzir o parto com vigilância intensiva",
+  "q": null,
+  "m": null,
+  "busca": "HELLP com 36 semanas — induzir o parto com vigilância intensiva"
+ },
+ "obst101": {
+  "fonte": "tego2023o",
+  "numero": 51,
+  "tema": "Pré-eclâmpsia grave prévia — aspirina 100 a 150 mg desde as 12 semanas",
+  "q": null,
+  "m": null,
+  "busca": "Pré-eclâmpsia grave prévia — aspirina 100 a 150 mg desde as 12 semanas"
+ },
+ "obst102": {
+  "fonte": "tego2023o",
+  "numero": 52,
+  "tema": "Ocitocina 5 UI em 500 mL — começar a 12 mL/h e subir 12 mL/h",
+  "q": null,
+  "m": null,
+  "busca": "Ocitocina 5 UI em 500 mL — começar a 12 mL/h e subir 12 mL/h"
+ },
+ "obst103": {
+  "fonte": "tego2023o",
+  "numero": 53,
+  "tema": "Toxoplasmose na 18ª semana — avidez não muda, tríplice e amniocentese",
+  "q": null,
+  "m": null,
+  "busca": "Toxoplasmose na 18ª semana — avidez não muda, tríplice e amniocentese"
+ },
+ "obst104": {
+  "fonte": "tego2023o",
+  "numero": 54,
+  "tema": "Pico sistólico da cerebral média — o Doppler da anemia e da hidropisia",
+  "q": null,
+  "m": null,
+  "busca": "Pico sistólico da cerebral média — o Doppler da anemia e da hidropisia"
+ },
+ "obst105": {
+  "fonte": "tego2023o",
+  "numero": 55,
+  "tema": "Distocia de ombro em quatro apoios — fletir o joelho do lado do dorso",
+  "q": null,
+  "m": null,
+  "busca": "Distocia de ombro em quatro apoios — fletir o joelho do lado do dorso"
+ },
+ "obst106": {
+  "fonte": "tego2023o",
+  "numero": 56,
+  "tema": "Versão cefálica externa — complicações em menos de 10% dos casos",
+  "q": null,
+  "m": null,
+  "busca": "Versão cefálica externa — complicações em menos de 10% dos casos"
+ },
+ "obst107": {
+  "fonte": "tego2023o",
+  "numero": 57,
+  "tema": "TN discordante na monocoriônica — média das medidas e amniocentese",
+  "q": null,
+  "m": null,
+  "busca": "TN discordante na monocoriônica — média das medidas e amniocentese"
+ },
+ "obst108": {
+  "fonte": "tego2023o",
+  "numero": 58,
+  "tema": "Cardiotocografia não reativa por 40 minutos — perfil biofísico fetal",
+  "q": null,
+  "m": null,
+  "busca": "Cardiotocografia não reativa por 40 minutos — perfil biofísico fetal"
+ },
+ "obst109": {
+  "fonte": "tego2023o",
+  "numero": 59,
+  "tema": "Fisiopatologia da pré-eclâmpsia — sFlt-1 alto e disfunção endotelial",
+  "q": null,
+  "m": null,
+  "busca": "Fisiopatologia da pré-eclâmpsia — sFlt-1 alto e disfunção endotelial"
+ },
+ "obst110": {
+  "fonte": "tego2023o",
+  "numero": 60,
+  "tema": "Corioamnionite a termo com colo imaturo — antibiótico e misoprostol",
+  "q": null,
+  "m": null,
+  "busca": "Corioamnionite a termo com colo imaturo — antibiótico e misoprostol"
+ },
  "gine01": {
   "fonte": "tego2025g",
   "numero": 1,
@@ -799,6 +1279,206 @@
   "m": null,
   "busca": "Imagem da paciente em aula — autorização específica"
  },
+ "gine51": {
+  "fonte": "tego2023g",
+  "numero": 6,
+  "tema": "SUA agudo com trombose prévia — ácido tranexâmico, sem estrogênio",
+  "q": null,
+  "m": null,
+  "busca": "SUA agudo com trombose prévia — ácido tranexâmico, sem estrogênio"
+ },
+ "gine52": {
+  "fonte": "tego2023g",
+  "numero": 7,
+  "tema": "Endometrioma com dor crônica — cistectomia com exérese da cápsula",
+  "q": null,
+  "m": null,
+  "busca": "Endometrioma com dor crônica — cistectomia com exérese da cápsula"
+ },
+ "gine53": {
+  "fonte": "tego2023g",
+  "numero": 9,
+  "tema": "Mioma submucoso na infértil com anemia — miomectomia histeroscópica",
+  "q": null,
+  "m": null,
+  "busca": "Mioma submucoso na infértil com anemia — miomectomia histeroscópica"
+ },
+ "gine54": {
+  "fonte": "tego2023g",
+  "numero": 12,
+  "tema": "Hemorragia desde a menarca com choque — doença de von Willebrand",
+  "q": null,
+  "m": null,
+  "busca": "Hemorragia desde a menarca com choque — doença de von Willebrand"
+ },
+ "gine55": {
+  "fonte": "tego2023g",
+  "numero": 13,
+  "tema": "Febre e choque no 3º dia da ressecção de sigmoide — tomografia",
+  "q": null,
+  "m": null,
+  "busca": "Febre e choque no 3º dia da ressecção de sigmoide — tomografia"
+ },
+ "gine56": {
+  "fonte": "tego2023g",
+  "numero": 14,
+  "tema": "Endométrio espesso aos 48 sem lesão focal — progesterona cíclica",
+  "q": null,
+  "m": null,
+  "busca": "Endométrio espesso aos 48 sem lesão focal — progesterona cíclica"
+ },
+ "gine57": {
+  "fonte": "tego2023g",
+  "numero": 19,
+  "tema": "Sangramento escasso aos 50 com endométrio de 4 mm — atrofia",
+  "q": null,
+  "m": null,
+  "busca": "Sangramento escasso aos 50 com endométrio de 4 mm — atrofia"
+ },
+ "gine58": {
+  "fonte": "tego2023g",
+  "numero": 21,
+  "tema": "Jovem com HIV sem queixas — rastrear clamídia",
+  "q": null,
+  "m": null,
+  "busca": "Jovem com HIV sem queixas — rastrear clamídia"
+ },
+ "gine59": {
+  "fonte": "tego2023g",
+  "numero": 22,
+  "tema": "Corrimento homogêneo com células-guia — vaginose bacteriana por 7 dias",
+  "q": null,
+  "m": null,
+  "busca": "Corrimento homogêneo com células-guia — vaginose bacteriana por 7 dias"
+ },
+ "gine60": {
+  "fonte": "tego2023g",
+  "numero": 24,
+  "tema": "Candidíase recorrente — fluconazol em três doses e depois semanal",
+  "q": null,
+  "m": null,
+  "busca": "Candidíase recorrente — fluconazol em três doses e depois semanal"
+ },
+ "gine61": {
+  "fonte": "tego2023g",
+  "numero": 37,
+  "tema": "Ardor pré-menstrual com lactobacilos em excesso — vaginose citolítica",
+  "q": null,
+  "m": null,
+  "busca": "Ardor pré-menstrual com lactobacilos em excesso — vaginose citolítica"
+ },
+ "gine62": {
+  "fonte": "tego2023g",
+  "numero": 38,
+  "tema": "Prurido vulvar na idosa — líquen escleroso e a arquitetura vulvar",
+  "q": null,
+  "m": null,
+  "busca": "Prurido vulvar na idosa — líquen escleroso e a arquitetura vulvar"
+ },
+ "gine63": {
+  "fonte": "tego2023g",
+  "numero": 40,
+  "tema": "Úlceras vulvares dolorosas com febre — primoinfecção herpética",
+  "q": null,
+  "m": null,
+  "busca": "Úlceras vulvares dolorosas com febre — primoinfecção herpética"
+ },
+ "gine64": {
+  "fonte": "tego2023g",
+  "numero": 43,
+  "tema": "Prolapso de cúpula com perda aos esforços — sacrocolpofixação e Burch",
+  "q": null,
+  "m": null,
+  "busca": "Prolapso de cúpula com perda aos esforços — sacrocolpofixação e Burch"
+ },
+ "gine65": {
+  "fonte": "tego2023g",
+  "numero": 44,
+  "tema": "Suspensão do ápice na histerectomia vaginal — culdoplastia de McCall",
+  "q": null,
+  "m": null,
+  "busca": "Suspensão do ápice na histerectomia vaginal — culdoplastia de McCall"
+ },
+ "gine66": {
+  "fonte": "tego2023g",
+  "numero": 45,
+  "tema": "Bexiga hiperativa refratária — toxina botulínica intravesical",
+  "q": null,
+  "m": null,
+  "busca": "Bexiga hiperativa refratária — toxina botulínica intravesical"
+ },
+ "gine67": {
+  "fonte": "tego2023g",
+  "numero": 46,
+  "tema": "Prolapso posterior além do hímen no POP-Q — Ap e Bp positivos",
+  "q": null,
+  "m": null,
+  "busca": "Prolapso posterior além do hímen no POP-Q — Ap e Bp positivos"
+ },
+ "gine68": {
+  "fonte": "tego2023g",
+  "numero": 47,
+  "tema": "Dor aguda com ovário aumentado na adolescente — torção, cirurgia agora",
+  "q": null,
+  "m": null,
+  "busca": "Dor aguda com ovário aumentado na adolescente — torção, cirurgia agora"
+ },
+ "gine69": {
+  "fonte": "tego2023g",
+  "numero": 48,
+  "tema": "Cisto na parede lateral da vagina — cisto de Gartner",
+  "q": null,
+  "m": null,
+  "busca": "Cisto na parede lateral da vagina — cisto de Gartner"
+ },
+ "gine70": {
+  "fonte": "tego2023g",
+  "numero": 51,
+  "tema": "Profilaxia de TEV na obesa que recusa injeção — compressão pneumática",
+  "q": null,
+  "m": null,
+  "busca": "Profilaxia de TEV na obesa que recusa injeção — compressão pneumática"
+ },
+ "gine71": {
+  "fonte": "tego2023g",
+  "numero": 53,
+  "tema": "Dor pélvica com Lasègue positivo — causa musculoesquelética",
+  "q": null,
+  "m": null,
+  "busca": "Dor pélvica com Lasègue positivo — causa musculoesquelética"
+ },
+ "gine72": {
+  "fonte": "tego2023g",
+  "numero": 54,
+  "tema": "DIP com secreção purulenta — ceftriaxona, doxiciclina e metronidazol",
+  "q": null,
+  "m": null,
+  "busca": "DIP com secreção purulenta — ceftriaxona, doxiciclina e metronidazol"
+ },
+ "gine73": {
+  "fonte": "tego2023g",
+  "numero": 55,
+  "tema": "Dor que impede a penetração — vaginismo, fisioterapia e dilatadores",
+  "q": null,
+  "m": null,
+  "busca": "Dor que impede a penetração — vaginismo, fisioterapia e dilatadores"
+ },
+ "gine74": {
+  "fonte": "tego2023g",
+  "numero": 56,
+  "tema": "Cistite de repetição na jovem — antibiótico pós-coito",
+  "q": null,
+  "m": null,
+  "busca": "Cistite de repetição na jovem — antibiótico pós-coito"
+ },
+ "gine75": {
+  "fonte": "tego2023g",
+  "numero": 58,
+  "tema": "Jejum no ERAS — sólidos até 6 horas, líquidos claros até 2 horas",
+  "q": null,
+  "m": null,
+  "busca": "Jejum no ERAS — sólidos até 6 horas, líquidos claros até 2 horas"
+ },
  "repro01": {
   "fonte": "tego2025g",
   "numero": 3,
@@ -1119,6 +1799,150 @@
   "m": null,
   "busca": "Laqueadura sem consentimento na laparotomia — não é ética"
  },
+ "repro41": {
+  "fonte": "tego2023g",
+  "numero": 8,
+  "tema": "SOP com síndrome metabólica — progestagênio isolado e metformina",
+  "q": null,
+  "m": null,
+  "busca": "SOP com síndrome metabólica — progestagênio isolado e metformina"
+ },
+ "repro42": {
+  "fonte": "tego2023g",
+  "numero": 15,
+  "tema": "17-OH-progesterona de 350 — teste do ACTH para a forma não clássica",
+  "q": null,
+  "m": null,
+  "busca": "17-OH-progesterona de 350 — teste do ACTH para a forma não clássica"
+ },
+ "repro43": {
+  "fonte": "tego2023g",
+  "numero": 20,
+  "tema": "Varizes nos critérios da OMS — categoria 1 para todos os métodos",
+  "q": null,
+  "m": null,
+  "busca": "Varizes nos critérios da OMS — categoria 1 para todos os métodos"
+ },
+ "repro44": {
+  "fonte": "tego2023g",
+  "numero": 23,
+  "tema": "O hormônio da fase folicular inicial no gráfico do ciclo — inibina B",
+  "q": null,
+  "m": null,
+  "busca": "O hormônio da fase folicular inicial no gráfico do ciclo — inibina B"
+ },
+ "repro45": {
+  "fonte": "tego2023g",
+  "numero": 25,
+  "tema": "Útero de substituição na CFM 2.320 — parentesco ou autorização do CRM",
+  "q": null,
+  "m": null,
+  "busca": "Útero de substituição na CFM 2.320 — parentesco ou autorização do CRM"
+ },
+ "repro46": {
+  "fonte": "tego2023g",
+  "numero": 26,
+  "tema": "Sem menarca aos 15 com telarca recente e eixo normal — esperar",
+  "q": null,
+  "m": null,
+  "busca": "Sem menarca aos 15 com telarca recente e eixo normal — esperar"
+ },
+ "repro47": {
+  "fonte": "tego2023g",
+  "numero": 28,
+  "tema": "Síndrome de Kallmann e desejo de gestar — hMG, que tem LH",
+  "q": null,
+  "m": null,
+  "busca": "Síndrome de Kallmann e desejo de gestar — hMG, que tem LH"
+ },
+ "repro48": {
+  "fonte": "tego2023g",
+  "numero": 29,
+  "tema": "Diabetes com doença vascular — implante de etonogestrel, categoria 2",
+  "q": null,
+  "m": null,
+  "busca": "Diabetes com doença vascular — implante de etonogestrel, categoria 2"
+ },
+ "repro49": {
+  "fonte": "tego2023g",
+  "numero": 30,
+  "tema": "Acne com androgênios normais — combinado com etinilestradiol",
+  "q": null,
+  "m": null,
+  "busca": "Acne com androgênios normais — combinado com etinilestradiol"
+ },
+ "repro50": {
+  "fonte": "tego2023g",
+  "numero": 31,
+  "tema": "Lúpus com 40 mil plaquetas e antifosfolípide negativo — combinado",
+  "q": null,
+  "m": null,
+  "busca": "Lúpus com 40 mil plaquetas e antifosfolípide negativo — combinado"
+ },
+ "repro51": {
+  "fonte": "tego2023g",
+  "numero": 32,
+  "tema": "Injetável mensal e lamotrigina — categoria 3 pela interação",
+  "q": null,
+  "m": null,
+  "busca": "Injetável mensal e lamotrigina — categoria 3 pela interação"
+ },
+ "repro52": {
+  "fonte": "tego2023g",
+  "numero": 33,
+  "tema": "Homem trans no consultório — nome social e rastreio pelo que existe",
+  "q": null,
+  "m": null,
+  "busca": "Homem trans no consultório — nome social e rastreio pelo que existe"
+ },
+ "repro53": {
+  "fonte": "tego2023g",
+  "numero": 34,
+  "tema": "FSH de 52 aos 27 anos — insuficiência ovariana, cariótipo",
+  "q": null,
+  "m": null,
+  "busca": "FSH de 52 aos 27 anos — insuficiência ovariana, cariótipo"
+ },
+ "repro54": {
+  "fonte": "tego2023g",
+  "numero": 35,
+  "tema": "Sangramento irregular na pílula de progestagênio — reassegurar",
+  "q": null,
+  "m": null,
+  "busca": "Sangramento irregular na pílula de progestagênio — reassegurar"
+ },
+ "repro55": {
+  "fonte": "tego2023g",
+  "numero": 39,
+  "tema": "DIU de cobre no pós-parto — pós-placentário ou depois de 4 semanas",
+  "q": null,
+  "m": null,
+  "busca": "DIU de cobre no pós-parto — pós-placentário ou depois de 4 semanas"
+ },
+ "repro56": {
+  "fonte": "tego2023g",
+  "numero": 41,
+  "tema": "Mamas sem pelos e sem útero — insensibilidade androgênica, ovodoação",
+  "q": null,
+  "m": null,
+  "busca": "Mamas sem pelos e sem útero — insensibilidade androgênica, ovodoação"
+ },
+ "repro57": {
+  "fonte": "tego2023g",
+  "numero": 49,
+  "tema": "Cistites e atrofia na pós-menopausa — estrogênio vaginal",
+  "q": null,
+  "m": null,
+  "busca": "Cistites e atrofia na pós-menopausa — estrogênio vaginal"
+ },
+ "repro58": {
+  "fonte": "tego2023g",
+  "numero": 52,
+  "tema": "TH na hipertensa dislipidêmica — transdérmica e progesterona natural",
+  "q": null,
+  "m": null,
+  "busca": "TH na hipertensa dislipidêmica — transdérmica e progesterona natural"
+ },
  "onco01": {
   "fonte": "tego2025g",
   "numero": 9,
@@ -1239,6 +2063,38 @@
   "m": null,
   "busca": "Disgerminoma aos 12 anos — ooforectomia unilateral e linfadenectomia"
  },
+ "onco16": {
+  "fonte": "tego2023g",
+  "numero": 17,
+  "tema": "Sangramento na pós-menopausa com endométrio de 5 mm — biópsia",
+  "q": null,
+  "m": null,
+  "busca": "Sangramento na pós-menopausa com endométrio de 5 mm — biópsia"
+ },
+ "onco17": {
+  "fonte": "tego2023g",
+  "numero": 42,
+  "tema": "Adenocarcinoma in situ com margens comprometidas — nova conização",
+  "q": null,
+  "m": null,
+  "busca": "Adenocarcinoma in situ com margens comprometidas — nova conização"
+ },
+ "onco18": {
+  "fonte": "tego2023g",
+  "numero": 50,
+  "tema": "Tumor borderline na congelação — estadiamento sem linfadenectomia",
+  "q": null,
+  "m": null,
+  "busca": "Tumor borderline na congelação — estadiamento sem linfadenectomia"
+ },
+ "onco19": {
+  "fonte": "tego2023g",
+  "numero": 60,
+  "tema": "Vacina do HPV na transplantada de 30 anos — três doses",
+  "q": null,
+  "m": null,
+  "busca": "Vacina do HPV na transplantada de 30 anos — três doses"
+ },
  "masto01": {
   "fonte": "tego2025g",
   "numero": 6,
@@ -1342,5 +2198,61 @@
   "q": null,
   "m": null,
   "busca": "Jovem de família BRCA1 com prótese — ressonância magnética anual"
+ },
+ "masto14": {
+  "fonte": "tego2023g",
+  "numero": 2,
+  "tema": "Calcificações provavelmente benignas — BI-RADS 3 e controle em 6 meses",
+  "q": null,
+  "m": null,
+  "busca": "Calcificações provavelmente benignas — BI-RADS 3 e controle em 6 meses"
+ },
+ "masto15": {
+  "fonte": "tego2023g",
+  "numero": 3,
+  "tema": "Carcinoma in situ com margem livre — radioterapia, sem sentinela",
+  "q": null,
+  "m": null,
+  "busca": "Carcinoma in situ com margem livre — radioterapia, sem sentinela"
+ },
+ "masto16": {
+  "fonte": "tego2023g",
+  "numero": 4,
+  "tema": "Família de Li-Fraumeni — ressonância anual das mamas desde já",
+  "q": null,
+  "m": null,
+  "busca": "Família de Li-Fraumeni — ressonância anual das mamas desde já"
+ },
+ "masto17": {
+  "fonte": "tego2023g",
+  "numero": 5,
+  "tema": "Calcificações pleomórficas finas — BI-RADS 4C e estereotaxia",
+  "q": null,
+  "m": null,
+  "busca": "Calcificações pleomórficas finas — BI-RADS 4C e estereotaxia"
+ },
+ "masto18": {
+  "fonte": "tego2023g",
+  "numero": 10,
+  "tema": "Fibroadenoma na jovem grávida — conduta expectante",
+  "q": null,
+  "m": null,
+  "busca": "Fibroadenoma na jovem grávida — conduta expectante"
+ },
+ "masto19": {
+  "fonte": "tego2023g",
+  "numero": 16,
+  "tema": "Portadora de TP53 aos 25 anos — ressonância e mamografia anuais",
+  "q": null,
+  "m": null,
+  "busca": "Portadora de TP53 aos 25 anos — ressonância e mamografia anuais"
+ },
+ "masto20": {
+  "fonte": "tego2023o",
+  "numero": 3,
+  "tema": "Abscesso mamário puerperal de 4 cm — punção guiada e esvaziar a mama",
+  "q": null,
+  "m": null,
+  "busca": "Abscesso mamário puerperal de 4 cm — punção guiada e esvaziar a mama"
  }
 }

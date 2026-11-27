@@ -1941,4 +1941,1056 @@ module.exports = {
 <li>O uso de um caso em aula precisa de aprovação de comitê de ética?<details><summary>Resposta</summary>Não; comitê de ética e Plataforma Brasil valem para pesquisa com seres humanos.</details></li>
 </ol>
 `,
+
+/* --- Terceira edição (sessão 6, 2026-11-27): Ginecologia 2023 → gine51–gine75 --------------------------- */
+"tego2023g#6": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conduzir o sangramento uterino anormal agudo na mulher estável e na instável.</li>
+<li>Escolher o tratamento hormonal ou não hormonal conforme as contraindicações.</li>
+<li>Planejar a investigação e o controle crônico depois da fase aguda.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Sangramento uterino anormal agudo</dt>
+<dd>Episódio de sangramento intenso que exige intervenção imediata para evitar perda adicional; sobre um padrão crônico ou não.</dd>
+<dt>Estrogênio em dose alta</dt>
+<dd>Estrogênio conjugado venoso ou estradiol oral em doses repetidas: estabiliza o endométrio e para o sangramento em horas; contraindicado com trombose.</dd>
+<dt>Ácido tranexâmico</dt>
+<dd>Antifibrinolítico, 1 g de 8 em 8 horas por até 5 dias; reduz o sangramento em 40 a 50%, sem hormônio.</dd>
+<dt>Classificação PALM-COEIN</dt>
+<dd>Causas estruturais (pólipo, adenomiose, leiomioma, malignidade) e não estruturais (coagulopatia, ovulatória, endometrial, iatrogênica, não classificada).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O sangramento uterino anormal agudo exige primeiro a avaliação <strong>hemodinâmica</strong>: a mulher hipotensa e taquicárdica recebe acesso venoso, volume, hemograma, coagulograma, tipagem e, se necessário, transfusão, e a gestação é sempre afastada. A anamnese busca o padrão (anovulação da adolescência e da transição menopausal, coagulopatia desde a menarca, uso de anticoagulantes), e o exame e a ultrassonografia procuram causa estrutural, pólipo, mioma, adenomiose, lesão de colo. A classificação PALM-COEIN organiza o diagnóstico.</p>
+<p>O tratamento da fase aguda, na paciente que não precisa de cirurgia, é medicamentoso, e as opções são escolhidas pelas <strong>contraindicações</strong>.</p>
+<p>Passada a fase aguda, a <strong>investigação</strong> inclui biópsia endometrial acima dos 45 anos ou nas mais jovens com fatores de risco, e a pesquisa de coagulopatia na adolescente. O <strong>controle crônico</strong> escolhe entre o sistema intrauterino de levonorgestrel, o mais eficaz, o progestagênio cíclico ou contínuo, o combinado quando permitido, o ácido tranexâmico nos dias de fluxo, e o tratamento da causa estrutural.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No sangramento agudo, pergunte se o estrogênio é permitido antes de escolher. Com trombose prévia, as opções são o progestagênio em dose alta e o ácido tranexâmico; o sistema intrauterino é para depois, não para a emergência.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Estabilizar, afastar gestação, hemograma, coagulograma, ultrassom; classificar pelo PALM-COEIN.</li>
+<li>Estrogênio em dose alta ou combinado em doses repetidas: eficazes, se o estrogênio for permitido.</li>
+<li>Trombose prévia e outras categorias 4: progestagênio em dose alta ou ácido tranexâmico 1 g 8/8 h por 5 dias.</li>
+<li>Falha ou instabilidade: curetagem com histeroscopia, balão, embolização, histerectomia.</li>
+<li>Depois: biópsia endometrial acima de 45 anos; controle crônico com SIU-LNG, progestagênio ou tranexâmico.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o tratamento do sangramento agudo na mulher com tromboembolismo prévio? <details><summary>Resposta</summary>Ácido tranexâmico ou progestagênio em dose alta; o estrogênio é contraindicado.</details></li>
+<li>Qual é a dose do ácido tranexâmico no sangramento uterino? <details><summary>Resposta</summary>1 g de 8 em 8 horas por até 5 dias.</details></li>
+<li>Por que o sistema intrauterino de levonorgestrel não é a resposta para a hemorragia aguda? <details><summary>Resposta</summary>Porque não controla o sangramento agudo e não é inserido na emergência; é a melhor opção para o controle crônico.</details></li>
+</ol>
+`,
+
+"tego2023g#7": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o endometrioma pela ultrassonografia e pela laparoscopia.</li>
+<li>Indicar a cirurgia e escolher a técnica que menos recidiva e mais preserva o ovário.</li>
+<li>Integrar o tratamento cirúrgico ao desejo reprodutivo e ao clínico.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Endometrioma</dt>
+<dd>Cisto ovariano de endometriose, com sangue antigo "achocolatado"; ultrassom com conteúdo homogêneo em vidro fosco, sem fluxo interno.</dd>
+<dt>Cistectomia</dt>
+<dd>Exérese completa da cápsula do endometrioma por tração e contratração; menor recidiva de dor e de cisto.</dd>
+<dt>Drenagem e ablação</dt>
+<dd>Esvaziamento com coagulação da parede; poupa reserva, mas recidiva mais; opção na reserva comprometida.</dd>
+<dt>Hormônio antimülleriano</dt>
+<dd>Marcador da reserva ovariana; cai após a cistectomia, sobretudo bilateral; dosado antes e depois da cirurgia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O endometrioma é a forma ovariana da endometriose, presente em 20 a 40% das mulheres com a doença, quase sempre acompanhado de endometriose peritoneal ou profunda e de aderências, como a do útero pouco móvel.</p>
+<p>Nem todo endometrioma se opera. O tratamento <strong>clínico</strong>, com contraceptivo combinado contínuo, progestagênio (dienogeste) ou sistema intrauterino de levonorgestrel, controla a dor e reduz o crescimento, e é a primeira linha na mulher sintomática sem desejo imediato de gestar, com vigilância ultrassonográfica. A <strong>cirurgia</strong> é indicada na dor refratária, nos cistos acima de 4 cm (sobretudo se dificultam a punção da fertilização in vitro), na dúvida diagnóstica e, em casos selecionados, na infertilidade.</p>
+<p>Quando se opera, a <strong>técnica</strong> decide o resultado. A <strong>cistectomia laparoscópica</strong>, com abertura do cisto, lavagem e exérese completa da cápsula por tração e contratração, tem menos recidiva de dor e de endometrioma e maior taxa de gravidez espontânea do que a <strong>drenagem com ablação</strong> da parede (revisão Cochrane); o preço é a perda de parênquima ovariano, maior quando a cápsula é arrancada sem cuidado ou quando se coagula o hilo.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Endometrioma operado é cistectomia com a cápsula inteira, preservando o ovário; aspirar recidiva, ablar recidiva mais que a cistectomia, e ooforectomia na nuligesta jovem é inaceitável. Doses o antimülleriano e poupe o hilo.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Ultrassom: cisto em vidro fosco, sem papilas vascularizadas; diferencial com cisto hemorrágico e dermoide.</li>
+<li>Clínico primeiro na dor sem desejo imediato de gestar: combinado contínuo, dienogeste, SIU-LNG.</li>
+<li>Cirurgia: dor refratária, cisto acima de 4 cm, dúvida diagnóstica, infertilidade selecionada.</li>
+<li>Cistectomia com exérese da cápsula: menos recidiva e mais gravidez que drenagem e ablação; aspiração não.</li>
+<li>Proteger a reserva: antimülleriano, pouca energia, hilo poupado; supressão hormonal após a cirurgia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a técnica cirúrgica de escolha no endometrioma sintomático? <details><summary>Resposta</summary>A cistectomia laparoscópica com exérese completa da cápsula.</details></li>
+<li>Qual é o principal risco da cistectomia e como reduzi-lo? <details><summary>Resposta</summary>A perda de reserva ovariana; reduz-se com exérese cuidadosa, pouca energia, hilo poupado e hemostasia por sutura.</details></li>
+<li>Quando o tratamento clínico é preferido à cirurgia no endometrioma? <details><summary>Resposta</summary>Na mulher sintomática sem desejo imediato de gestar, com cisto menor que 4 cm e sem dúvida diagnóstica.</details></li>
+</ol>
+`,
+
+"tego2023g#9": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Classificar os miomas pelo sistema FIGO e reconhecer o submucoso.</li>
+<li>Indicar a miomectomia histeroscópica e conhecer os seus limites.</li>
+<li>Situar o mioma entre as causas de sangramento e de infertilidade.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Classificação FIGO dos miomas</dt>
+<dd>0 pediculado intracavitário; 1 submucoso com menos de 50% intramural; 2 com 50% ou mais; 3 a 5 intramurais; 6 e 7 subserosos; 8 outros.</dd>
+<dt>Mioma submucoso</dt>
+<dd>Tipos 0, 1 e 2: deformam a cavidade, causam sangramento intenso e reduzem a implantação; tratados por histeroscopia.</dd>
+<dt>Miomectomia histeroscópica</dt>
+<dd>Ressecção do mioma pelo canal cervical com ressectoscópio ou morcelador; ambulatorial, sem incisão, com rápida recuperação.</dd>
+<dt>Síndrome de intravasação</dt>
+<dd>Complicação da histeroscopia com absorção excessiva do meio de distensão; hiponatremia com glicina, sobrecarga com soro.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Os miomas são os tumores mais comuns do útero, presentes em até 70% das mulheres aos 50 anos, e a maioria é assintomática. O que determina os sintomas não é só o tamanho, é a <strong>localização</strong>, que a classificação FIGO organiza de 0 a 8: os <strong>submucosos</strong> (0, 1 e 2) projetam-se para a cavidade e são os que mais sangram, mesmo pequenos, porque aumentam a superfície endometrial, alteram a contratilidade e a vascularização; os intramurais (3 a 5) sangram quando grandes ou próximos da cavidade; os subserosos (6 e 7) dão sintomas de compressão.</p>
+<p>O mioma submucoso é também um fator corrigível de <strong>infertilidade</strong> e de abortamento, por deformar a cavidade e prejudicar a implantação; os intramurais sem contato com a cavidade têm efeito discutido, e os subserosos não interferem.</p>
+<p>As opções não substituem a histeroscopia nesse cenário. Os tratamentos hormonais, progestagênios, sistema intrauterino, combinados, análogos do GnRH, reduzem o sangramento, mas não retiram o mioma e impedem a concepção enquanto usados; o ácido tranexâmico alivia o fluxo. A embolização das artérias uterinas trata miomas intramurais volumosos em quem não deseja gestar, pela possível repercussão ovariana e endometrial. A miomectomia laparoscópica ou laparotômica é a cirurgia dos intramurais e subserosos sintomáticos, e a histerectomia, da mulher com prole completa.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Mioma que aparece na cavidade à histeroscopia é submucoso, e submucoso com sangramento e desejo de gestar é miomectomia histeroscópica; hormônio e embolização são respostas para outros miomas e outras mulheres.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>FIGO 0 a 2 submucosos, 3 a 5 intramurais, 6 e 7 subserosos; o submucoso sangra mesmo pequeno.</li>
+<li>Submucoso: sangramento (SUA-L), infertilidade e abortamento; histeroscopia define o tipo.</li>
+<li>Miomectomia histeroscópica: tratamento do submucoso; tipo 2 às vezes em dois tempos.</li>
+<li>Limites: tamanho acima de 4 a 5 cm, profundidade, miométrio residual fino; risco de perfuração e intravasação.</li>
+<li>Hormônios aliviam sem retirar e impedem gestar; embolização para intramurais sem desejo reprodutivo.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais tipos FIGO definem o mioma submucoso? <details><summary>Resposta</summary>Tipos 0 (pediculado intracavitário), 1 (menos de 50% intramural) e 2 (50% ou mais intramural).</details></li>
+<li>Qual é o tratamento do mioma submucoso na mulher com sangramento e desejo de gestar? <details><summary>Resposta</summary>A miomectomia histeroscópica.</details></li>
+<li>Por que a embolização não é indicada nessa paciente? <details><summary>Resposta</summary>Porque é reservada a miomas intramurais volumosos em mulheres sem desejo reprodutivo, pela possível repercussão ovariana e endometrial.</details></li>
+</ol>
+`,
+
+"tego2023g#12": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar o sangramento anovulatório da adolescência da coagulopatia.</li>
+<li>Investigar a doença de von Willebrand e as outras coagulopatias na menina que sangra.</li>
+<li>Tratar o sangramento agudo e crônico na adolescente com distúrbio de coagulação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Doença de von Willebrand</dt>
+<dd>Deficiência quantitativa ou qualitativa do fator de von Willebrand, que adere plaquetas ao endotélio e transporta o fator VIII; a coagulopatia hereditária mais comum.</dd>
+<dt>Sangramento menstrual intenso</dt>
+<dd>Perda acima de 80 mL por ciclo, ou que compromete a qualidade de vida; fluxo com coágulos, troca de absorvente a cada 1 a 2 horas, anemia.</dd>
+<dt>Imaturidade do eixo</dt>
+<dd>Anovulação dos dois primeiros anos após a menarca, com ciclos irregulares; causa mais comum de irregularidade, não de hemorragia com choque.</dd>
+<dt>Desmopressina</dt>
+<dd>Análogo da vasopressina que libera fator de von Willebrand e VIII; tratamento dos episódios no tipo 1 responsivo.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Nos dois primeiros anos após a menarca, a <strong>anovulação</strong> por imaturidade do eixo é a regra, e os ciclos irregulares e às vezes longos são esperados.</p>
+<p>A <strong>investigação</strong> da adolescente com sangramento menstrual intenso começa com hemograma, ferritina, coagulograma (TP, TTPa), e, na suspeita, o painel do von Willebrand: antígeno, atividade (cofator de ristocetina) e fator VIII, colhidos de preferência fora do uso de estrogênio, que eleva os níveis e pode mascarar a doença, e repetidos se duvidosos. A ultrassonografia afasta causas estruturais, raras nessa idade, e a gravidez é sempre excluída.</p>
+<p>O <strong>tratamento</strong> do episódio agudo segue a estabilização, com volume e transfusão se necessário, e o controle do sangramento com estrogênio em dose alta ou combinado em doses repetidas, ácido tranexâmico, e, na doença confirmada, <strong>desmopressina</strong> nasal ou venosa no tipo 1 responsivo, ou concentrado de fator de von Willebrand nos tipos graves.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Menarca há um mês e hemorragia com choque não é "eixo imaturo": é coagulopatia até prova em contrário, e a primeira a pensar é a doença de von Willebrand. Peça o painel antes do estrogênio, que mascara o resultado.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Anovulação da adolescência: ciclos irregulares; hemorragia com choque desde a menarca: coagulopatia.</li>
+<li>Von Willebrand é a coagulopatia mais comum; história de epistaxes, equimoses, sangramento em procedimentos.</li>
+<li>Investigar: hemograma, ferritina, TP, TTPa, antígeno e atividade do von Willebrand, fator VIII; colher fora do estrogênio.</li>
+<li>Agudo: estabilizar, estrogênio em dose alta ou combinado, ácido tranexâmico, desmopressina ou concentrado de fator.</li>
+<li>Crônico: combinado, tranexâmico, progestagênio ou SIU-LNG; ferro; hematologista.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a coagulopatia mais comum na adolescente com sangramento menstrual intenso? <details><summary>Resposta</summary>A doença de von Willebrand.</details></li>
+<li>Que exames compõem a investigação do von Willebrand e que cuidado se toma na coleta? <details><summary>Resposta</summary>Antígeno e atividade do fator de von Willebrand e fator VIII, colhidos de preferência fora do uso de estrogênio, que eleva os níveis.</details></li>
+<li>Qual é o tratamento específico dos episódios na doença de von Willebrand tipo 1? <details><summary>Resposta</summary>A desmopressina, nasal ou venosa, nos pacientes responsivos.</details></li>
+</ol>
+`,
+
+"tego2023g#13": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer as complicações da cirurgia da endometriose profunda com ressecção intestinal.</li>
+<li>Reconhecer a deiscência de anastomose e os seus diferenciais no pós-operatório.</li>
+<li>Escolher o exame de imagem e a conduta diante da suspeita.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Endometriose profunda intestinal</dt>
+<dd>Infiltração da parede do reto ou do sigmoide por mais de 5 mm; tratada por shaving, ressecção discoide ou ressecção segmentar com anastomose.</dd>
+<dt>Deiscência de anastomose</dt>
+<dd>Abertura da sutura intestinal, em 1 a 3% das ressecções segmentares; mais comum nas anastomoses baixas, entre o 3º e o 7º dia.</dd>
+<dt>Fístula retovaginal</dt>
+<dd>Comunicação entre reto e vagina após ressecção com abertura vaginal; saída de fezes ou gás pela vagina.</dd>
+<dt>Tomografia com contraste</dt>
+<dd>Exame de escolha na suspeita de deiscência: coleção peri-anastomótica, pneumoperitônio tardio, extravasamento de contraste retal.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A cirurgia da endometriose profunda com acometimento intestinal é uma das mais complexas da ginecologia e tem complicações próprias: deiscência de anastomose, <strong>fístula retovaginal</strong>, lesão e fístula ureteral, retenção urinária por lesão dos nervos hipogástricos, hemorragia e abscesso pélvico.</p>
+<p>A <strong>deiscência</strong> se manifesta entre o 3º e o 7º dia de pós-operatório, às vezes depois da alta, com dor abdominal que piora, <strong>febre</strong>, náuseas e vômitos, íleo, taquicardia, <strong>hipotensão</strong> e sinais de peritonite; a elevação da proteína C reativa a partir do 3º dia é um alerta precoce, e a leucocitose acompanha. Qualquer paciente com ressecção intestinal que volta com febre e dor tem deiscência até prova em contrário, e o atraso no diagnóstico é o que mata, pela sepse.</p>
+<p>A conduta começa pela reanimação e pelo <strong>antibiótico de amplo espectro</strong>, e o exame que confirma é a <strong>tomografia de abdome e pelve com contraste venoso e, se possível, retal</strong>: mostra a coleção junto à anastomose, o pneumoperitônio tardio, que depois do 5º dia já não é esperado no pós-operatório laparoscópico, e o extravasamento do contraste; a radiografia simples é insensível, porque o pneumoperitônio dos primeiros dias é normal, a ressonância é lenta para a paciente instável e a ultrassonografia transvaginal só vê coleções pélvicas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Ressecção de sigmoide, 3º dia, febre, dor e hipotensão: a palavra é deiscência, o exame é a tomografia com contraste, e o tratamento costuma ser reoperar com estoma. Radiografia simples engana nessa fase.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Complicações da endometriose intestinal: deiscência, fístula retovaginal, lesão ureteral, retenção urinária, abscesso.</li>
+<li>Deiscência: 3º a 7º dia, febre, dor, íleo, taquicardia, hipotensão, PCR em elevação.</li>
+<li>Reanimar, antibiótico de amplo espectro, tomografia com contraste venoso e retal.</li>
+<li>Radiografia insensível (pneumoperitônio esperado); ultrassom e ressonância não avaliam a anastomose.</li>
+<li>Peritonite: reoperação com lavagem e estoma; vazamento contido: drenagem e antibiótico.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a complicação mais temida da ressecção segmentar na endometriose e quando aparece? <details><summary>Resposta</summary>A deiscência de anastomose, entre o 3º e o 7º dia de pós-operatório.</details></li>
+<li>Qual exame confirma a suspeita de deiscência? <details><summary>Resposta</summary>A tomografia de abdome e pelve com contraste venoso e retal.</details></li>
+<li>Por que a radiografia simples de abdome não ajuda nos primeiros dias? <details><summary>Resposta</summary>Porque o pneumoperitônio residual da laparoscopia é esperado e não distingue a deiscência.</details></li>
+</ol>
+`,
+
+"tego2023g#14": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o sangramento anovulatório da transição menopausal.</li>
+<li>Ler a ultrassonografia do endométrio e separar as causas estruturais.</li>
+<li>Tratar com progestagênio cíclico e saber quando biopsiar.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Sangramento ovulatório disfuncional (SUA-O)</dt>
+<dd>Sangramento por anovulação, com estrogênio sem oposição; típico dos extremos da vida reprodutiva, da SOP e do hipotireoidismo.</dd>
+<dt>Transição menopausal</dt>
+<dd>Anos que antecedem a menopausa, com ciclos irregulares, anovulação intermitente e flutuação hormonal; a perimenopausa.</dd>
+<dt>Progestagênio cíclico</dt>
+<dd>Acetato de medroxiprogesterona 10 mg ou noretisterona por 10 a 14 dias ao mês: transforma e descama o endométrio de modo ordenado.</dd>
+<dt>Hiperplasia endometrial</dt>
+<dd>Proliferação excessiva pelo estrogênio sem oposição; sem atipia (risco baixo) ou com atipia (precursora do câncer).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na <strong>transição menopausal</strong>, a reserva folicular se esgota, os ciclos se tornam anovulatórios de forma intermitente, e o endométrio, estimulado pelo estrogênio sem a progesterona do corpo lúteo, prolifera e descama de forma irregular, prolongada e abundante. Esse é o <strong>sangramento anovulatório</strong>, classificado como SUA-O, a causa mais comum de sangramento anormal na mulher de 40 a 50 anos, e o diagnóstico é de exclusão: afastam-se gestação, causas estruturais e alterações da tireoide e da prolactina.</p>
+<p>A <strong>ultrassonografia transvaginal</strong> é o exame que separa as causas. O <strong>pólipo</strong> é uma lesão focal ecogênica com vaso nutridor; o <strong>mioma submucoso</strong>, uma massa hipoecoica com sombra que deforma a cavidade; a <strong>adenomiose</strong>, um miométrio heterogêneo, com cistos, assimetria das paredes e zona juncional mal definida; e a anovulação, um <strong>endométrio espessado de forma difusa e homogênea</strong>, com interface regular e cavidade livre. Na dúvida sobre lesão focal, a histerossonografia ou a histeroscopia resolve.</p>
+<p>O <strong>tratamento</strong> repõe o que falta. O <strong>progestagênio cíclico</strong>, por 10 a 14 dias ao mês, transforma o endométrio proliferado, provoca uma descamação ordenada e o protege; é a escolha na mulher sem contraindicação que não precisa de contracepção.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Perimenopausa, ciclos irregulares e endométrio espesso por igual, sem lesão focal: anovulação, progestagênio cíclico; e, acima dos 45 anos, biópsia para não deixar passar a hiperplasia. Pólipo e mioma são lesões focais, e a adenomiose mora no miométrio.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Transição menopausal: anovulação intermitente, estrogênio sem oposição, sangramento irregular e abundante (SUA-O).</li>
+<li>Ultrassom: espessamento difuso e homogêneo = anovulação; focal = pólipo ou mioma; miométrio heterogêneo = adenomiose.</li>
+<li>Biópsia endometrial acima de 45 anos ou com fatores de risco.</li>
+<li>Progestagênio cíclico 10 a 14 dias ao mês; opções: combinado, SIU-LNG, tranexâmico.</li>
+<li>Hiperplasia sem atipia: progestagênio; com atipia: histerectomia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o aspecto ultrassonográfico do endométrio na anovulação da perimenopausa? <details><summary>Resposta</summary>Espessamento difuso e homogêneo, sem lesão focal, com miométrio normal.</details></li>
+<li>Qual é o tratamento de primeira linha do sangramento anovulatório na mulher de 48 anos? <details><summary>Resposta</summary>O progestagênio cíclico, por 10 a 14 dias ao mês.</details></li>
+<li>Quando a biópsia endometrial é indicada no sangramento anovulatório? <details><summary>Resposta</summary>Acima dos 45 anos, ou nas mais jovens com obesidade, anovulação crônica ou falha do tratamento.</details></li>
+</ol>
+`,
+
+"tego2023g#19": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a atrofia endometrial como causa do sangramento na pós-menopausa.</li>
+<li>Aplicar o corte de 4 mm da espessura endometrial.</li>
+<li>Tratar a atrofia sintomática e saber quando investigar mais.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Atrofia endometrial</dt>
+<dd>Endométrio fino e inativo do hipoestrogenismo, com vasos frágeis que sangram ao atrito; causa mais comum do sangramento pós-menopausa.</dd>
+<dt>Eco endometrial</dt>
+<dd>Medida das duas camadas do endométrio no corte sagital; até 4 mm, homogêneo e regular, afasta câncer com alto valor preditivo negativo.</dd>
+<dt>Síndrome geniturinária da menopausa</dt>
+<dd>Atrofia vulvovaginal e uretral, com secura, dispareunia, sangramento pós-coito e sintomas urinários; tratada com estrogênio local.</dd>
+<dt>Sangramento recorrente</dt>
+<dd>Repetição do sangramento após uma avaliação negativa; indica biópsia mesmo com endométrio fino.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Depois da menopausa, o endométrio deixa de ser estimulado e se torna uma camada fina de glândulas inativas sobre um estroma denso, com vasos superficiais e frágeis: é a <strong>atrofia</strong>, que responde por 60 a 80% dos sangramentos pós-menopausa, em geral escassos, acíclicos, tipo borra de café, muitas vezes depois de atrito, como a relação sexual, e associados à atrofia vaginal, com mucosa pálida, sem pregas e com petéquias. A atrofia é o diagnóstico mais provável, mas nunca se assume sem antes afastar as lesões do colo e da vagina ao especular e medir o endométrio.</p>
+<p>A <strong>ultrassonografia transvaginal</strong> faz a triagem: o eco endometrial com espessura de <strong>até 4 mm</strong>, homogêneo, regular e sem líquido ou lesão focal, tem valor preditivo negativo para câncer de endométrio acima de 99%, e no primeiro episódio permite observar, com a atrofia como diagnóstico presumido; o eco de 4 mm ou menos corresponde, na histologia, ao endométrio atrófico ou inativo. O endométrio acima de 4 mm, heterogêneo ou não visualizado, exige biópsia. A mulher em terapia hormonal tem corte um pouco mais tolerante e sangramentos esperados no início do esquema contínuo.</p>
+<p>A atrofia sintomática é tratada com <strong>estrogênio vaginal</strong> em dose baixa, creme ou óvulo, que restaura o epitélio da vagina e do introito e reduz o sangramento pós-coito, a dispareunia e as infecções urinárias; lubrificantes e hidratantes ajudam.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Sangramento escasso aos 50 anos com endométrio de 3,8 mm é atrofia, e o tratamento é estrogênio vaginal; biópsia só se o sangramento voltar ou se o endométrio passar de 4 mm. Pólipo, mioma e hiperplasia têm outra imagem.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Atrofia: causa mais comum do sangramento pós-menopausa; escasso, acíclico, com atrofia vaginal.</li>
+<li>Endométrio até 4 mm, homogêneo e regular: valor preditivo negativo acima de 99%; observar no primeiro episódio.</li>
+<li>Acima de 4 mm, heterogêneo ou não visualizado: biópsia.</li>
+<li>Tratamento: estrogênio vaginal em dose baixa; lubrificantes.</li>
+<li>Sangramento recorrente: biópsia mesmo com endométrio fino (carcinoma seroso).</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a causa mais comum do sangramento na pós-menopausa? <details><summary>Resposta</summary>A atrofia endometrial e vaginal.</details></li>
+<li>Que espessura endometrial permite observar o primeiro episódio sem biópsia? <details><summary>Resposta</summary>Até 4 mm, com endométrio homogêneo e regular.</details></li>
+<li>Quando a atrofia presumida exige biópsia apesar do endométrio fino? <details><summary>Resposta</summary>Quando o sangramento recorre ou persiste, pela possibilidade de carcinoma seroso em endométrio atrófico.</details></li>
+</ol>
+`,
+
+"tego2023g#21": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer o rastreamento de IST recomendado à pessoa vivendo com HIV.</li>
+<li>Entender a epidemiologia e as consequências da clamídia não tratada.</li>
+<li>Organizar o cuidado ginecológico da mulher com HIV, incluindo o rastreio do colo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Chlamydia trachomatis</dt>
+<dd>Bactéria intracelular, a IST bacteriana mais prevalente; assintomática em até 70% das mulheres; causa cervicite, DIP, infertilidade e ectópica.</dd>
+<dt>Rastreamento por biologia molecular</dt>
+<dd>PCR ou NAAT para clamídia e gonococo em amostra endocervical, vaginal ou urinária; sensibilidade acima de 95%.</dd>
+<dt>Sinergia HIV e IST</dt>
+<dd>As IST aumentam a eliminação genital do HIV e a sua transmissão, e o HIV agrava e prolonga as IST.</dd>
+<dt>Rastreio do colo na mulher com HIV</dt>
+<dd>Citologia desde o início da vida sexual, semestral no primeiro ano e anual depois; colposcopia para qualquer alteração.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A pessoa vivendo com HIV tem um pacote de rastreamento próprio, porque as infecções sexualmente transmissíveis são mais frequentes, mais graves e aumentam a transmissão do HIV. O protocolo brasileiro recomenda, na consulta inicial e depois <strong>anualmente</strong>, ou mais se houver exposição: sífilis (teste treponêmico e VDRL), hepatites B e C, <strong>clamídia e gonococo por biologia molecular</strong>, e, nas mulheres, a citologia do colo.</p>
+<p>A <strong>clamídia</strong> é a mais importante desse grupo pela frequência e pelo silêncio: a maioria das mulheres infectadas não tem sintomas, ou tem apenas um corrimento mucopurulento, sangramento pós-coito ou disúria; o colo pode parecer normal ou mostrar ectopia friável. Sem tratamento, a infecção ascende e causa <strong>doença inflamatória pélvica</strong>, muitas vezes subclínica, que deixa aderências e obstrução tubária, com infertilidade, gravidez ectópica e dor pélvica crônica, além de facilitar a aquisição e a transmissão do HIV.</p>
+<p>O <strong>Ureaplasma</strong> e o <strong>Mycoplasma hominis</strong> fazem parte da microbiota de muitas mulheres e não se rastreiam; o <strong>HPV</strong> se rastreia pelas lesões que causa, com a citologia (e, onde disponível, o teste de HPV), que na mulher com HIV começa com o início da vida sexual, é semestral no primeiro ano e anual depois, com colposcopia diante de qualquer alteração, porque a imunossupressão acelera a progressão das lesões.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Jovem com HIV sem queixas: além da citologia, peça clamídia e gonococo por PCR todo ano. Ureaplasma não se procura, e o HPV se rastreia pela citologia, não como infecção.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Pessoa com HIV: sífilis, hepatites B e C, clamídia e gonococo por PCR anualmente; citologia nas mulheres.</li>
+<li>Clamídia: assintomática em 70%, DIP, infertilidade, ectópica, aumento da transmissão do HIV.</li>
+<li>Tratamento: doxiciclina 7 dias ou azitromicina dose única; parceiros dos últimos 60 dias.</li>
+<li>Ureaplasma e Mycoplasma hominis não se rastreiam; HPV se rastreia pela citologia.</li>
+<li>Citologia na mulher com HIV: semestral no 1º ano, anual depois; vacinas e contracepção.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que IST, além da sífilis e das hepatites, se rastreia anualmente na mulher jovem com HIV? <details><summary>Resposta</summary>A clamídia e a gonorreia, por biologia molecular.</details></li>
+<li>Por que a clamídia merece rastreamento mesmo sem sintomas? <details><summary>Resposta</summary>Porque é assintomática na maioria e evolui para DIP, infertilidade e gravidez ectópica, além de aumentar a transmissão do HIV.</details></li>
+<li>Como é o rastreamento do colo na mulher com HIV? <details><summary>Resposta</summary>Citologia desde o início da vida sexual, semestral no primeiro ano e anual depois, com colposcopia para qualquer alteração.</details></li>
+</ol>
+`,
+
+"tego2023g#22": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a vaginose bacteriana pelos critérios de Amsel e pela microscopia.</li>
+<li>Tratar a vaginose e a sua recorrência.</li>
+<li>Diferenciar vaginose, candidíase, tricomoníase e vaginose citolítica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Vaginose bacteriana</dt>
+<dd>Disbiose com perda dos lactobacilos e crescimento de anaeróbios (Gardnerella, Mobiluncus, Prevotella, Atopobium); causa mais comum de corrimento.</dd>
+<dt>Critérios de Amsel</dt>
+<dd>Corrimento homogêneo acinzentado, pH acima de 4,5, teste das aminas positivo e células-guia; três de quatro fecham o diagnóstico.</dd>
+<dt>Células-guia (clue cells)</dt>
+<dd>Células epiteliais com as bordas recobertas por cocobacilos, de contorno granuloso; o achado microscópico característico.</dd>
+<dt>Escore de Nugent</dt>
+<dd>Graduação do Gram pela proporção de lactobacilos e anaeróbios; 7 a 10 define vaginose.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A vagina saudável é dominada por <strong>lactobacilos</strong>, que produzem ácido lático e peróxido e mantêm o pH abaixo de 4,5. Na <strong>vaginose bacteriana</strong>, esse domínio se perde e os anaeróbios se multiplicam, formando um biofilme sobre o epitélio; não é uma infecção sexualmente transmissível no sentido clássico, mas o parceiro novo, as duchas vaginais, o tabagismo e o DIU de cobre são fatores.</p>
+<p>O diagnóstico é clínico-microscópico pelos <strong>critérios de Amsel</strong>: corrimento característico, <strong>pH acima de 4,5</strong>, <strong>teste das aminas</strong> positivo (odor com KOH a 10%) e <strong>células-guia</strong> à microscopia a fresco, com três de quatro; o Gram com escore de Nugent é o padrão em pesquisa. A vaginose se associa a DIP, infecção pós-operatória, aquisição de HIV e, na gestante, a parto pré-termo, razão para tratar a gestante sintomática. O tratamento é o <strong>metronidazol 500 mg oral de 12 em 12 horas por 7 dias</strong>, ou o gel vaginal a 0,75% por 5 dias, ou a clindamicina creme a 2% por 7 dias; o esquema de dose única de 2 g é inferior.</p>
+<p>A <strong>recorrência</strong> é o problema: metade das mulheres recidiva em um ano, pela persistência do biofilme. Para as recorrentes, o metronidazol gel duas vezes por semana por 4 a 6 meses após o tratamento, a suspensão das duchas, o preservativo e, em estudo, os probióticos com lactobacilos.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Corrimento cinza, fino, com cheiro de peixe e células-guia, sem coceira: vaginose, metronidazol por 7 dias, parceiro de fora. A dose única de 2 g é da tricomoníase, e o bicarbonato é da citolítica.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Vaginose: perda dos lactobacilos, anaeróbios em biofilme; corrimento homogêneo acinzentado com odor, sem inflamação.</li>
+<li>Amsel: corrimento, pH acima de 4,5, aminas positivas, células-guia (3 de 4); Nugent 7 a 10 no Gram.</li>
+<li>Metronidazol 500 mg 12/12 h por 7 dias (ou gel 5 dias, clindamicina creme 7 dias); parceiro não.</li>
+<li>Recorrência: metronidazol gel 2 vezes por semana por 4 a 6 meses, sem duchas.</li>
+<li>Diferenciais: candidíase (prurido, hifas), tricomoníase (bolhoso, colpite, 2 g dose única), citolítica (lactobacilos, bicarbonato).</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais são os critérios de Amsel? <details><summary>Resposta</summary>Corrimento homogêneo acinzentado, pH acima de 4,5, teste das aminas positivo e células-guia; três de quatro.</details></li>
+<li>Qual é o tratamento de escolha da vaginose bacteriana? <details><summary>Resposta</summary>Metronidazol 500 mg por via oral de 12 em 12 horas por 7 dias.</details></li>
+<li>O parceiro deve ser tratado na vaginose bacteriana? <details><summary>Resposta</summary>Não; o tratamento do parceiro não reduz a recorrência.</details></li>
+</ol>
+`,
+
+"tego2023g#24": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a candidíase vulvovaginal pela clínica e pela microscopia.</li>
+<li>Definir a candidíase recorrente e o seu esquema de indução e manutenção.</li>
+<li>Reconhecer as espécies não albicans e os fatores predisponentes.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Candidíase vulvovaginal</dt>
+<dd>Vulvovaginite por Candida, albicans em 85 a 90%: prurido, ardor, corrimento branco grumoso, hiperemia e fissuras; pH normal.</dd>
+<dt>Candidíase recorrente</dt>
+<dd>Quatro ou mais episódios sintomáticos confirmados em 12 meses; 5 a 8% das mulheres.</dd>
+<dt>Esquema de indução e manutenção</dt>
+<dd>Fluconazol 150 mg nos dias 1, 4 e 7, depois 150 mg semanal por 6 meses; recidiva em 90% quando se interrompe cedo.</dd>
+<dt>Candida glabrata</dt>
+<dd>Espécie não albicans, resistente aos azóis; tratada com ácido bórico vaginal ou nistatina prolongada.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A candidíase é a segunda causa de corrimento e a primeira de <strong>prurido</strong> vulvar na mulher em idade reprodutiva: três em cada quatro têm ao menos um episódio na vida. A Candida faz parte da microbiota em 20% das mulheres, e a doença surge quando a defesa local cai ou o fungo prolifera: antibióticos, gestação, estrogênio em dose alta, diabetes descompensado, imunossupressão, roupas oclusivas.</p>
+<p>O episódio esporádico, não complicado, trata-se com um azol tópico por 1 a 7 dias (miconazol, clotrimazol, nistatina na gestante) ou <strong>fluconazol 150 mg em dose única</strong> por via oral, fora da gestação. A candidíase <strong>complicada</strong>, com sintomas intensos, na diabética, na imunossuprimida, por espécie não albicans ou recorrente, exige esquemas mais longos: fluconazol 150 mg nos dias 1 e 4, ou tópico por 7 a 14 dias.</p>
+<p>A <strong>candidíase recorrente</strong>, quatro ou mais episódios no ano, tem esquema próprio, validado por Sobel: <strong>indução</strong> com fluconazol 150 mg a cada 3 dias, em três doses, e <strong>manutenção</strong> com fluconazol 150 mg <strong>uma vez por semana por 6 meses</strong>, que mantém 90% das mulheres sem sintomas durante o uso, com recidiva em metade depois de suspender; a cultura antes do esquema identifica a <strong>Candida glabrata</strong> e outras não albicans, que não respondem aos azóis e são tratadas com ácido bórico 600 mg vaginal por 14 dias ou nistatina prolongada. Afastam-se diabetes e imunossupressão, corrige-se o que for possível (antibióticos, oclusão) e o parceiro só é tratado se sintomático.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Coceira, corrimento em leite coalhado, pH normal e hifas no microscópio: candidíase. Quatro episódios no ano: fluconazol em três doses a cada 3 dias e depois semanal por 6 meses, com cultura para flagrar a glabrata.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Candidíase: prurido, corrimento grumoso sem odor, pH normal, hifas e pseudo-hifas ao fresco com KOH.</li>
+<li>Esporádica: azol tópico 1 a 7 dias ou fluconazol 150 mg dose única; nistatina na gestante.</li>
+<li>Recorrente (4 ou mais por ano): fluconazol 150 mg dias 1, 4 e 7, depois semanal por 6 meses.</li>
+<li>Cultura na recorrência: C. glabrata não responde aos azóis; ácido bórico ou nistatina.</li>
+<li>Afastar diabetes e imunossupressão; parceiro só se sintomático.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que define a candidíase vulvovaginal recorrente? <details><summary>Resposta</summary>Quatro ou mais episódios sintomáticos confirmados em 12 meses.</details></li>
+<li>Qual é o esquema de supressão da candidíase recorrente? <details><summary>Resposta</summary>Fluconazol 150 mg a cada 3 dias em três doses, seguido de 150 mg semanal por 6 meses.</details></li>
+<li>Por que pedir cultura na candidíase recorrente? <details><summary>Resposta</summary>Para identificar espécies não albicans, como a Candida glabrata, resistentes aos azóis.</details></li>
+</ol>
+`,
+
+"tego2023g#37": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a vaginose citolítica e distingui-la da candidíase.</li>
+<li>Interpretar o pH e a microscopia do conteúdo vaginal.</li>
+<li>Tratar a vaginose citolítica e a vaginite descamativa.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Vaginose citolítica</dt>
+<dd>Proliferação excessiva de lactobacilos, com pH abaixo de 4,0 e lise das células epiteliais; sintomas que imitam a candidíase, piores na fase lútea.</dd>
+<dt>Citólise</dt>
+<dd>Fragmentos de citoplasma e núcleos desnudos à microscopia, sem leucócitos, hifas ou células-guia.</dd>
+<dt>Ducha de bicarbonato</dt>
+<dd>30 a 60 g de bicarbonato de sódio em 1 litro de água, 2 a 3 vezes por semana nos períodos sintomáticos; alcaliniza e reduz os lactobacilos.</dd>
+<dt>Vaginite inflamatória descamativa</dt>
+<dd>Vaginite purulenta crônica com pH alto, muitos leucócitos e células parabasais, sem lactobacilos; tratada com clindamicina ou corticoide vaginal.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Nem todo corrimento com ardor é infecção. A <strong>vaginose citolítica</strong>, descrita por Cibley, é o excesso do que normalmente protege: os lactobacilos proliferam demais, o pH cai abaixo de 4,0 e o ácido lático em excesso lisa as células do epitélio, liberando um corrimento branco, às vezes grumoso, com <strong>ardor, prurido leve e dispareunia</strong>, sem odor, que piora na <strong>fase lútea</strong>, quando o progestagênio deposita glicogênio no epitélio e alimenta os lactobacilos, e melhora com a menstruação, que alcaliniza a vagina.</p>
+<p>O diagnóstico é feito ao microscópio: <strong>lactobacilos em grande quantidade</strong>, <strong>citólise</strong> com fragmentos de citoplasma e núcleos desnudos, poucos ou nenhum leucócito, <strong>ausência de hifas e de células-guia</strong>, e o Gram confirma os bacilos gram-positivos longos em excesso; o pH entre 3,5 e 4,0 e a cultura negativa para fungos completam. É um diagnóstico de exclusão, feito depois de afastar a candidíase, a vaginose bacteriana e a tricomoníase, e exige que o médico tenha olhado a lâmina.</p>
+<p>O tratamento é alcalinizar: <strong>duchas vaginais com bicarbonato de sódio</strong>, 30 a 60 g em 1 litro de água morna, duas a três vezes por semana nos períodos de sintomas, ou óvulos de bicarbonato, com suspensão dos antifúngicos, dos sabonetes íntimos ácidos e dos protetores diários.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>"Candidíase" que nunca melhora com antifúngico, pior antes da menstruação, com lactobacilos aos montes e sem hifas no microscópio: vaginose citolítica, ducha de bicarbonato. Olhar a lâmina evita o quinto fluconazol inútil.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Citolítica: lactobacilos em excesso, pH abaixo de 4,0, lise celular; ardor e corrimento branco, piores na fase lútea.</li>
+<li>Microscopia: lactobacilos abundantes, citólise, sem leucócitos, hifas ou células-guia.</li>
+<li>Diagnóstico de exclusão após afastar candidíase, vaginose e tricomoníase.</li>
+<li>Tratamento: duchas de bicarbonato 2 a 3 vezes por semana; suspender antifúngicos e sabonetes ácidos.</li>
+<li>Vaginite descamativa: purulenta, pH alto, leucócitos, sem lactobacilos; clindamicina ou corticoide vaginal.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que achados microscópicos caracterizam a vaginose citolítica? <details><summary>Resposta</summary>Lactobacilos em grande quantidade, citólise com núcleos desnudos, ausência de leucócitos, hifas e células-guia.</details></li>
+<li>Qual é o tratamento da vaginose citolítica? <details><summary>Resposta</summary>Duchas vaginais com bicarbonato de sódio nos períodos sintomáticos.</details></li>
+<li>Por que os sintomas pioram no período pré-menstrual? <details><summary>Resposta</summary>Porque o progestagênio aumenta o glicogênio do epitélio, que alimenta os lactobacilos.</details></li>
+</ol>
+`,
+
+"tego2023g#38": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o líquen escleroso e os seus sinais clínicos.</li>
+<li>Diferenciar líquen escleroso, líquen plano, líquen simples crônico e psoríase vulvar.</li>
+<li>Tratar com corticoide de alta potência e seguir pelo risco de carcinoma.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Líquen escleroso</dt>
+<dd>Dermatose inflamatória crônica, provavelmente autoimune, da vulva e da região perianal; placas brancas atróficas e prurido; picos na infância e na pós-menopausa.</dd>
+<dt>Perda da arquitetura vulvar</dt>
+<dd>Reabsorção dos pequenos lábios, fimose do clitóris, estreitamento do introito e fissuras; sinal que confirma a suspeita clínica.</dd>
+<dt>Propionato de clobetasol</dt>
+<dd>Corticoide tópico de alta potência: indução diária por 4 a 12 semanas e manutenção 1 a 2 vezes por semana por tempo indefinido.</dd>
+<dt>Carcinoma espinocelular da vulva</dt>
+<dd>Risco de 3 a 5% no líquen escleroso não tratado, por via independente do HPV (NIV diferenciada); biópsia de lesões espessadas ou refratárias.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>líquen escleroso</strong> é a dermatose vulvar mais importante da mulher idosa, com prurido que dura anos e que ela atribui à "secura".</p>
+<p>O tratamento é o <strong>corticoide tópico de alta potência</strong>, o propionato de clobetasol a 0,05%, aplicado diariamente por 4 a 12 semanas até o controle e mantido 1 a 2 vezes por semana <strong>por tempo indefinido</strong>, porque a doença é crônica e a manutenção reduz a atrofia, as recidivas e o risco de carcinoma; emolientes, higiene sem sabonetes e tratamento da candidíase associada completam.</p>
+<p>Os diferenciais têm sinais próprios. O <strong>líquen plano</strong> vulvovaginal é erosivo, atinge a vagina com sinéquias e a mucosa oral, com estrias de Wickham; as lesões em áreas de extensão são da forma cutânea. O <strong>líquen simples crônico</strong> é a liquenificação do coçar crônico, com pele espessada e acentuação das pregas, sem atrofia. A <strong>psoríase</strong> vulvar dá placas eritematosas bem delimitadas, com lesões em outros sítios.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Prurido vulvar de anos com placas brancas e pequenos lábios que sumiram é líquen escleroso: clobetasol com manutenção para sempre e biópsia do que engrossar. O sinal da prova é a perda da arquitetura vulvar.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Líquen escleroso: placas brancas atróficas em "oito", prurido crônico, vagina poupada; pós-menopausa e infância.</li>
+<li>Sinal confirmatório: perda da arquitetura (pequenos lábios, clitóris, introito); biópsia na dúvida ou lesão espessada.</li>
+<li>Clobetasol 0,05% diário até o controle, manutenção 1 a 2 vezes por semana por tempo indefinido.</li>
+<li>Risco de carcinoma espinocelular de 3 a 5%: seguimento vitalício e biópsia das áreas refratárias.</li>
+<li>Diferenciais: líquen plano (erosivo, vagina e boca), líquen simples (liquenificação), psoríase (placas eritematosas).</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o sinal clínico que corrobora o diagnóstico de líquen escleroso? <details><summary>Resposta</summary>A modificação da arquitetura vulvar: reabsorção dos pequenos lábios, fimose do clitóris e estreitamento do introito.</details></li>
+<li>Qual é o tratamento de primeira linha e por quanto tempo? <details><summary>Resposta</summary>Propionato de clobetasol tópico, diário até o controle e em manutenção semanal por tempo indefinido.</details></li>
+<li>Por que o seguimento do líquen escleroso é vitalício? <details><summary>Resposta</summary>Pelo risco de 3 a 5% de carcinoma espinocelular da vulva, com biópsia das lesões espessadas ou refratárias.</details></li>
+</ol>
+`,
+
+"tego2023g#40": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Fazer o diagnóstico diferencial das úlceras genitais pela morfologia e pelo contexto.</li>
+<li>Reconhecer a primoinfecção herpética e tratá-la.</li>
+<li>Conhecer a abordagem sindrômica e os exames de confirmação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Herpes genital</dt>
+<dd>Vesículas agrupadas dolorosas sobre base eritematosa, que ulceram; HSV-2 e, cada vez mais, HSV-1; primoinfecção com sintomas sistêmicos.</dd>
+<dt>Cancro mole</dt>
+<dd>Haemophilus ducreyi: úlceras múltiplas, dolorosas, profundas, de fundo purulento e bordas irregulares, com bubão inguinal.</dd>
+<dt>Sífilis primária</dt>
+<dd>Cancro duro: úlcera única, indolor, de base limpa e bordas endurecidas, com adenopatia bilateral indolor.</dd>
+<dt>Úlcera de Lipschütz</dt>
+<dd>Úlcera aguda, grande e necrótica, da adolescente sem vida sexual, após infecção viral sistêmica (Epstein-Barr); autolimitada.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As úlceras genitais têm três causas infecciosas principais no Brasil, herpes, sífilis e cancro mole, mais a linfogranuloma e a donovanose, raros, e causas não infecciosas, como a úlcera de Lipschütz, a doença de Behçet, as reações a drogas e o carcinoma. A <strong>morfologia</strong> e a <strong>dor</strong> orientam.</p>
+<p>A confirmação do herpes é por <strong>PCR</strong> ou cultura do material da vesícula; a sorologia tipo-específica tem uso limitado. O tratamento da primoinfecção é o <strong>aciclovir 400 mg de 8 em 8 horas por 7 a 10 dias</strong> (ou valaciclovir 1 g de 12 em 12 horas), iniciado o quanto antes, com analgesia, cuidados locais e, nas recorrências frequentes (seis ou mais por ano), a supressão diária por 6 a 12 meses, que reduz as recorrências e a transmissão. A sífilis se trata com penicilina benzatina, o cancro mole com azitromicina 1 g em dose única ou ceftriaxona, e a mpox com suporte e isolamento.</p>
+<p>Na prática, o protocolo brasileiro adota a <strong>abordagem sindrômica</strong> quando não há exames na hora: úlcera com vesículas é tratada como herpes; úlcera sem vesículas, com menos de 4 semanas, é tratada para sífilis e cancro mole; com mais de 4 semanas, investiga-se biópsia e donovanose. Toda úlcera genital pede teste para sífilis e HIV, orientação sobre preservativo e avaliação dos parceiros.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Vesículas agrupadas que doem, com febre baixa e mialgia, na jovem sem preservativo: primoinfecção herpética, aciclovir por 7 a 10 dias. Fundo sujo com bubão é cancro mole; pápula umbilicada é mpox; adolescente virgem com úlcera necrótica é Lipschütz.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Herpes: vesículas agrupadas, úlceras rasas dolorosas, pródromo; primoinfecção com sintomas sistêmicos.</li>
+<li>Sífilis: úlcera única indolor de base limpa; cancro mole: múltiplas, dolorosas, fundo purulento, bubão.</li>
+<li>Mpox: pápulas e pústulas umbilicadas; Lipschütz: úlcera necrótica em adolescente sem vida sexual.</li>
+<li>Herpes: PCR da lesão; aciclovir 400 mg 8/8 h por 7 a 10 dias; supressão nas recorrências frequentes.</li>
+<li>Abordagem sindrômica; testar sífilis e HIV em toda úlcera; tratar parceiros quando indicado.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que características distinguem o herpes genital do cancro mole? <details><summary>Resposta</summary>O herpes tem vesículas agrupadas e úlceras rasas; o cancro mole tem úlceras profundas de fundo purulento, sem vesículas, com bubão.</details></li>
+<li>Qual é o tratamento da primoinfecção herpética? <details><summary>Resposta</summary>Aciclovir 400 mg de 8 em 8 horas por 7 a 10 dias, com analgesia.</details></li>
+<li>O que caracteriza a úlcera de Lipschütz? <details><summary>Resposta</summary>Úlcera aguda, grande e necrótica, muito dolorosa, em adolescente sem vida sexual, após infecção viral sistêmica.</details></li>
+</ol>
+`,
+
+"tego2023g#43": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Avaliar o prolapso pelos compartimentos e reconhecer o prolapso de cúpula.</li>
+<li>Escolher a cirurgia apical: sacrocolpopexia ou fixação sacroespinhal.</li>
+<li>Decidir o procedimento anti-incontinência concomitante.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Prolapso de cúpula vaginal</dt>
+<dd>Descenso do ápice vaginal após histerectomia, por perda do suporte dos ligamentos uterossacros e cardinais (nível I de DeLancey).</dd>
+<dt>Sacrocolpopexia</dt>
+<dd>Fixação da cúpula ao promontório sacral com tela, abdominal ou laparoscópica; melhor resultado anatômico e menor recidiva.</dd>
+<dt>Fixação sacroespinhal</dt>
+<dd>Suspensão da cúpula ao ligamento sacroespinhal por via vaginal; mais rápida, com risco de dor glútea e prolapso anterior posterior.</dd>
+<dt>Incontinência oculta</dt>
+<dd>Perda de urina que aparece quando o prolapso é reduzido; avaliada com o prolapso reduzido antes da cirurgia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O suporte pélvico tem três níveis: o ápice (uterossacros e cardinais), as paredes (fáscia pubocervical e retovaginal, fixadas ao arco tendíneo) e o períneo. Quando o útero é retirado sem suspensão do ápice, ou quando o suporte apical falha com os anos, a cúpula desce e arrasta as paredes: é o <strong>prolapso de cúpula</strong>, que a paciente sente como peso e bola na vagina, e que a prova mostra como a vagina evertida.</p>
+<p>A cirurgia do ápice tem duas famílias. A <strong>sacrocolpopexia</strong>, abdominal ou laparoscópica, fixa a cúpula ao promontório com tela de polipropileno, tem o melhor resultado anatômico, a menor recidiva e a menor dispareunia, e é a escolha na mulher mais jovem, sexualmente ativa, com prolapso de cúpula ou recidivado; o preço é a cirurgia maior e o risco de exposição da tela (2 a 5%).</p>
+<p>A <strong>incontinência de esforço</strong>, presente ou oculta, é tratada na mesma cirurgia com um procedimento anti-incontinência: na sacrocolpopexia abdominal, a <strong>colpossuspensão de Burch</strong>, que no estudo CARE reduziu a incontinência pós-operatória pela metade; na via vaginal, o <strong>sling de uretra média</strong>. Na mulher continente sem incontinência oculta, o procedimento profilático é discutido caso a caso. A complicação a prever é a retenção urinária transitória, e o seguimento inclui a avaliação da função sexual e da tela.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Cúpula prolapsada com perda urinária aos esforços é um problema de ápice mais um de uretra: sacrocolpofixação para a cúpula e Burch para a urina, na mesma cirurgia. Colporrafia não suspende ápice, e sling sozinho não trata prolapso.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Prolapso de cúpula: falha do nível I após histerectomia; POP-Q com a cúpula reduzida para incontinência oculta.</li>
+<li>Sacrocolpopexia com tela: melhor anatomia, menos recidiva; escolha na jovem e no recidivado.</li>
+<li>Fixação sacroespinhal ou uterossacra por via vaginal: idosa, comorbidades; colpocleise sem vida sexual.</li>
+<li>Incontinência de esforço: Burch na sacrocolpopexia abdominal, sling na via vaginal.</li>
+<li>Pessário e fisioterapia antes da cirurgia; corrigir as paredes no mesmo tempo.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a cirurgia de melhor resultado anatômico para o prolapso de cúpula? <details><summary>Resposta</summary>A sacrocolpopexia com tela, abdominal ou laparoscópica.</details></li>
+<li>Qual procedimento anti-incontinência acompanha a sacrocolpopexia abdominal? <details><summary>Resposta</summary>A colpossuspensão retropúbica de Burch.</details></li>
+<li>O que é incontinência oculta e como se avalia? <details><summary>Resposta</summary>Perda de urina que surge quando o prolapso é reduzido; avalia-se com o prolapso reduzido antes da cirurgia.</details></li>
+</ol>
+`,
+
+"tego2023g#44": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Entender por que o ápice precisa ser suspenso na histerectomia.</li>
+<li>Descrever a culdoplastia de McCall e as suas opções.</li>
+<li>Situar cada técnica apical entre a profilaxia e o tratamento do prolapso.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Culdoplastia de McCall</dt>
+<dd>Pontos que unem os ligamentos uterossacros, o peritônio do fundo de saco e a cúpula vaginal ao final da histerectomia vaginal; oblitera o fundo de saco e suspende o ápice.</dd>
+<dt>Suspensão aos uterossacros</dt>
+<dd>Fixação da cúpula aos ligamentos uterossacros, vaginal ou laparoscópica; opção à McCall e à sacroespinhal.</dd>
+<dt>Enterocele</dt>
+<dd>Herniação do fundo de saco posterior com intestino, favorecida pela histerectomia sem fechamento do fundo de saco.</dd>
+<dt>Colpocleise de Le Fort</dt>
+<dd>Obliteração parcial da vagina na idosa com prolapso avançado e sem vida sexual.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A histerectomia remove o útero, mas remove também o ponto de inserção dos ligamentos <strong>uterossacros e cardinais</strong>, que sustentam o ápice vaginal. Se a cúpula for simplesmente fechada, o suporte apical fica dependente da cicatriz, e o prolapso de cúpula e a enterocele aparecem anos depois em até 10% das mulheres, mais nas que já tinham algum descenso. Por isso toda histerectomia, por qualquer indicação, inclui um gesto de <strong>suspensão do ápice</strong>, e na via vaginal esse gesto é a <strong>culdoplastia de McCall</strong>.</p>
+<p>Na técnica de McCall, ao final da histerectomia vaginal, pontos de fio de absorção lenta tomam o ligamento uterossacro de um lado, o peritônio do fundo de saco posterior e o uterossacro do outro lado, e são passados pela cúpula vaginal; ao serem amarrados, <strong>fecham o fundo de saco</strong>, prevenindo a enterocele, e <strong>elevam a cúpula</strong> para a sua posição.</p>
+<p>As outras técnicas apicais têm indicações diferentes. A <strong>sacrocolpopexia</strong>, abdominal ou laparoscópica, com tela até o promontório, é cirurgia de tratamento do prolapso apical estabelecido, não um gesto de rotina da histerectomia. A <strong>fixação sacroespinhal</strong>, por via vaginal, trata o prolapso de cúpula e também pode ser feita de forma profilática na histerectomia por prolapso avançado. A <strong>colpocleise</strong> é obliterativa, para a idosa sem vida sexual. A colporrafia anterior e posterior corrige as paredes e não o ápice.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Histerectomia vaginal termina com a culdoplastia de McCall: fecha o fundo de saco e segura a cúpula. Sacrocolpopexia é tratamento de prolapso instalado; Le Fort é para quem não terá vida sexual; colporrafia é parede, não ápice.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>A histerectomia retira a inserção dos uterossacros e cardinais; o ápice precisa ser suspenso.</li>
+<li>McCall: uterossacros, peritônio do fundo de saco e cúpula no mesmo ponto; oblitera o fundo de saco e eleva o ápice.</li>
+<li>Profilática, rotina da histerectomia vaginal; atenção ao ureter.</li>
+<li>Suspensão aos uterossacros: equivalente, também laparoscópica e abdominal.</li>
+<li>Sacrocolpopexia e sacroespinhal tratam prolapso apical instalado; colpocleise na idosa sem vida sexual.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que estruturas são unidas na culdoplastia de McCall? <details><summary>Resposta</summary>Os ligamentos uterossacros, o peritônio do fundo de saco posterior e a cúpula vaginal.</details></li>
+<li>Qual é o objetivo da McCall ao final da histerectomia vaginal? <details><summary>Resposta</summary>Suspender o ápice e fechar o fundo de saco, prevenindo o prolapso de cúpula e a enterocele.</details></li>
+<li>Qual é a diferença de indicação entre a McCall e a sacrocolpopexia? <details><summary>Resposta</summary>A McCall é profilática, na histerectomia; a sacrocolpopexia trata o prolapso apical já instalado.</details></li>
+</ol>
+`,
+
+"tego2023g#45": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a bexiga hiperativa e a hiperatividade detrusora.</li>
+<li>Aplicar a escada terapêutica em três linhas.</li>
+<li>Conhecer a toxina botulínica e a neuromodulação como terceira linha.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Bexiga hiperativa</dt>
+<dd>Síndrome clínica de urgência, com ou sem incontinência, em geral com polaciúria e noctúria, sem infecção ou outra causa.</dd>
+<dt>Hiperatividade detrusora</dt>
+<dd>Contrações involuntárias do detrusor no estudo urodinâmico durante o enchimento; o achado da bexiga hiperativa refratária.</dd>
+<dt>Antimuscarínicos e agonista beta-3</dt>
+<dd>Oxibutinina, solifenacina, darifenacina, tolterodina e mirabegrona: segunda linha; efeitos anticolinérgicos limitam os primeiros.</dd>
+<dt>Toxina botulínica intravesical</dt>
+<dd>100 U injetadas no detrusor por cistoscopia; eficácia por 6 a 9 meses; risco de retenção e infecção urinária.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>bexiga hiperativa</strong> é diagnóstico clínico: urgência, com ou sem perda (incontinência de urgência), polaciúria e noctúria, depois de afastar infecção, hematúria, resíduo elevado e causas neurológicas; o diário miccional quantifica, e o estudo urodinâmico só é necessário na dúvida diagnóstica, na incontinência mista, na falha do tratamento ou antes de cirurgia, quando mostra a <strong>hiperatividade detrusora</strong>, contrações involuntárias no enchimento, com capacidade reduzida e desejo precoce.</p>
+<p>O tratamento segue uma escada. A <strong>primeira linha</strong> é comportamental: redução de cafeína e líquidos à noite, treinamento vesical com micções programadas, perda de peso, fisioterapia do assoalho pélvico.</p>
+<p>A terceira linha tem três opções, todas eficazes em 60 a 80% dos casos. A <strong>toxina botulínica A intravesical</strong>, 100 U injetadas no detrusor por cistoscopia, em 20 pontos, com efeito por 6 a 9 meses e repetição necessária; as pacientes são orientadas sobre a retenção urinária, com possível autocateterismo em 5 a 10%, e sobre a infecção urinária. A <strong>neuromodulação sacral</strong>, com eletrodo implantado em S3 após fase de teste, de efeito duradouro.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Urgência que falhou com fisioterapia e dois remédios é bexiga hiperativa refratária: toxina botulínica na bexiga, neuromodulação sacral ou tibial. Sling é para esforço, e esforço ela não tem.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Bexiga hiperativa: urgência, polaciúria, noctúria; urodinâmica mostra hiperatividade detrusora quando feita.</li>
+<li>1ª linha: comportamental e fisioterapia; 2ª: antimuscarínicos ou mirabegrona (associáveis), estrogênio vaginal.</li>
+<li>Refratária: falha de 8 a 12 semanas de dois medicamentos de classes diferentes.</li>
+<li>3ª linha: toxina botulínica 100 U intravesical (6 a 9 meses, retenção em 5 a 10%), neuromodulação sacral, tibial.</li>
+<li>Sling e colpoperineoplastia não tratam urgência; heparina intravesical é da cistite intersticial.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que define a bexiga hiperativa refratária? <details><summary>Resposta</summary>Falha ou intolerância a 8 a 12 semanas de ao menos dois medicamentos de classes diferentes, após a terapia comportamental.</details></li>
+<li>Quais são as opções de terceira linha? <details><summary>Resposta</summary>Toxina botulínica intravesical, neuromodulação sacral e estimulação percutânea do nervo tibial.</details></li>
+<li>Qual é o principal risco da toxina botulínica intravesical a orientar? <details><summary>Resposta</summary>A retenção urinária, com possível necessidade de autocateterismo, além da infecção urinária.</details></li>
+</ol>
+`,
+
+"tego2023g#46": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever os pontos e as medidas do sistema POP-Q.</li>
+<li>Traduzir um exame físico em pontos e estadiar o prolapso.</li>
+<li>Relacionar o compartimento prolapsado com os sintomas e o tratamento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>POP-Q</dt>
+<dd>Sistema de quantificação do prolapso: seis pontos (Aa, Ba, C, D, Ap, Bp) medidos em cm em relação ao hímen, mais hiato genital, corpo perineal e comprimento vaginal total.</dd>
+<dt>Pontos anteriores e posteriores</dt>
+<dd>Aa e Ap ficam 3 cm acima do hímen nas paredes anterior e posterior (de −3 a +3); Ba e Bp são o ponto mais distal de cada parede.</dd>
+<dt>Pontos apicais</dt>
+<dd>C é o colo ou a cúpula; D é o fundo de saco posterior (ausente após histerectomia).</dd>
+<dt>Estádios</dt>
+<dd>0 sem prolapso; I ponto mais distal acima de −1; II entre −1 e +1; III além de +1 sem eversão completa; IV eversão completa.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>POP-Q</strong> substituiu as classificações subjetivas por medidas reprodutíveis.</p>
+<p>A leitura é mecânica. Valores <strong>negativos</strong> estão dentro da vagina, <strong>positivos</strong> fora do hímen. Um prolapso <strong>anterior</strong> (cistocele) tem Aa e Ba positivos ou próximos de zero, com os demais negativos; um prolapso <strong>posterior</strong> (retocele ou enterocele) tem Ap e Bp positivos com a parede anterior e o ápice no lugar (Aa −2, Ba −2, C −5, D −7, Ap +3, Bp +4, por exemplo); um prolapso <strong>apical</strong> tem C positivo ou próximo de zero, em geral arrastando as paredes. O <strong>estádio</strong> é dado pelo ponto mais distal: I acima de −1, II entre −1 e +1, III além de +1 até 2 cm a menos que o comprimento vaginal total, IV eversão completa.</p>
+<p>O compartimento guia a clínica e o tratamento: o anterior se associa a sintomas urinários, inclusive a incontinência oculta quando se reduz; o posterior, a dificuldade evacuatória e à necessidade de digitação; o apical, à sensação de peso e à dor lombar. A mulher sintomática escolhe entre pessário e cirurgia; o prolapso posterior isolado é tratado com <strong>colporrafia posterior</strong> com reparo sítio-específico e perineoplastia, e o apical com as técnicas de suspensão. O POP-Q também documenta o resultado e a recidiva, e é a linguagem das provas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Para acertar a questão do POP-Q, identifique o compartimento que saiu e procure a opção em que só os pontos desse compartimento são positivos: parede de trás para fora é Ap e Bp positivos, com Aa, Ba, C e D negativos.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Seis pontos em cm do hímen (zero): Aa, Ba (anterior), C, D (ápice), Ap, Bp (posterior); mais hiato, períneo e comprimento vaginal.</li>
+<li>Negativo dentro, positivo fora; Aa e Ap vão de −3 a +3.</li>
+<li>Anterior: Aa/Ba positivos; posterior: Ap/Bp positivos; apical: C positivo.</li>
+<li>Estádios 0 a IV pelo ponto mais distal (−1 e +1 são as fronteiras do II).</li>
+<li>Posterior isolado: colporrafia posterior; apical: suspensão; pessário como opção conservadora.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que pontos do POP-Q descrevem a parede vaginal posterior? <details><summary>Resposta</summary>Ap, 3 cm acima do hímen, e Bp, o ponto mais distal da parede posterior.</details></li>
+<li>O que significa um valor positivo no POP-Q? <details><summary>Resposta</summary>Que o ponto está além do hímen, exteriorizado.</details></li>
+<li>Que ponto desaparece do POP-Q após a histerectomia? <details><summary>Resposta</summary>O ponto D, o fundo de saco posterior.</details></li>
+</ol>
+`,
+
+"tego2023g#47": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Suspeitar de torção anexial na adolescente com dor pélvica aguda.</li>
+<li>Interpretar a ultrassonografia e o Doppler na torção.</li>
+<li>Indicar a cirurgia com preservação do ovário.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Torção anexial</dt>
+<dd>Rotação do ovário ou da trompa sobre o pedículo vascular; emergência ginecológica, mais comum com cisto ou tumor de 5 cm ou mais.</dd>
+<dt>Sinal do redemoinho</dt>
+<dd>Pedículo vascular torcido visto ao ultrassom com Doppler; específico, mas pouco sensível.</dd>
+<dt>Destorção</dt>
+<dd>Desfazer a rotação por laparoscopia, preservando o ovário mesmo com aspecto isquêmico; a função se recupera em 90%.</dd>
+<dt>Ooforopexia</dt>
+<dd>Fixação do ovário após destorção, considerada na torção sem cisto, na recorrência ou no ovário único.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A torção anexial é a quinta emergência ginecológica mais comum e a mais perigosa para o ovário: a rotação do pedículo comprime primeiro as veias e os linfáticos, o ovário incha e sangra, e depois a artéria, com infarto. Na adolescente, até metade das torções ocorre em ovários normais, pela mobilidade do pedículo, e a outra metade sobre cistos funcionais, dermoides e cistoadenomas; os ovários estimulados na indução da ovulação e a gestação são fatores na adulta.</p>
+<p>A <strong>ultrassonografia</strong> é o exame inicial: ovário <strong>aumentado de volume</strong> e edemaciado, com folículos deslocados para a periferia, estroma heterogêneo, massa anexial associada, líquido livre discreto e, quando visível, o sinal do redemoinho do pedículo. O <strong>Doppler</strong> ajuda quando mostra ausência de fluxo, mas o <strong>fluxo presente não afasta a torção</strong>, porque o ovário tem dupla irrigação e as torções parciais mantêm fluxo arterial.</p>
+<p>A conduta é a <strong>cirurgia de emergência</strong>, de preferência por laparoscopia, com <strong>destorção</strong> do anexo e <strong>preservação do ovário</strong>, mesmo quando ele parece negro e necrótico, porque a função se recupera em 90% dos casos e a ooforectomia na jovem compromete a fertilidade e o eixo; a cistectomia do cisto causal pode ser feita no mesmo ato ou diferida, e a ooforopexia é considerada no ovário normal que torceu, na recorrência e no ovário único. A ooforectomia fica para o ovário liquefeito, para a suspeita de malignidade e para a mulher na pós-menopausa.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Adolescente com dor aguda progressiva, ovário aumentado e um cisto de apoio é torção até prova em contrário, e Doppler com fluxo não tranquiliza: laparoscopia agora, destorcer e deixar o ovário, por mais roxo que esteja.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Torção: dor aguda unilateral com náuseas; adolescente, cisto de 5 cm ou ovário normal móvel.</li>
+<li>Ultrassom: ovário aumentado, folículos periféricos, sinal do redemoinho; fluxo ao Doppler não afasta.</li>
+<li>Diferenciais: apendicite, cisto roto, cisto hemorrágico, ectópica, DIP.</li>
+<li>Cirurgia de emergência por laparoscopia: destorção e preservação do ovário, cistectomia do cisto causal.</li>
+<li>Ooforectomia só no ovário liquefeito, na malignidade ou na pós-menopausa; ooforopexia em casos selecionados.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O fluxo preservado ao Doppler afasta a torção anexial? <details><summary>Resposta</summary>Não; a dupla irrigação e as torções parciais mantêm fluxo arterial em muitos casos.</details></li>
+<li>Qual é a conduta na torção anexial da adolescente? <details><summary>Resposta</summary>Laparoscopia de emergência com destorção e preservação do ovário, mesmo com aspecto isquêmico.</details></li>
+<li>Quando a ooforectomia é aceitável na torção? <details><summary>Resposta</summary>No ovário liquefeito, na suspeita de malignidade ou na mulher na pós-menopausa.</details></li>
+</ol>
+`,
+
+"tego2023g#48": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer a embriologia dos ductos de Wolff e de Müller e os seus remanescentes.</li>
+<li>Diferenciar os cistos vaginais e vulvares pela localização.</li>
+<li>Conduzir o cisto de Gartner e investigar as anomalias associadas.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Ducto mesonéfrico (de Wolff)</dt>
+<dd>Ducto que forma o epidídimo e o deferente no homem; na mulher regride, deixando restos na parede anterolateral da vagina, no mesovário e no ligamento largo.</dd>
+<dt>Cisto de Gartner</dt>
+<dd>Cisto de remanescente wolffiano na parede anterolateral da vagina; seroso, assintomático na maioria; pode associar-se a anomalias renais e ureterais.</dd>
+<dt>Cisto de Bartholin</dt>
+<dd>Obstrução do ducto da glândula vestibular maior: tumefação na parte posterolateral do introito, no lábio maior.</dd>
+<dt>Cisto do ducto de Skene</dt>
+<dd>Cisto periuretral, ao lado do meato, das glândulas parauretrais; pequeno, pode causar disúria e jato desviado.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Até a sétima semana, o embrião tem dois pares de ductos: os <strong>mesonéfricos (de Wolff)</strong> e os <strong>paramesonéfricos (de Müller)</strong>. Na mulher, sem testosterona nem hormônio antimülleriano, os ductos de Müller formam as trompas, o útero, o colo e o terço superior da vagina, e os de Wolff regridem, deixando restos que podem virar cistos: o epoóforo e o paraoóforo no mesovário, o hidátide de Morgagni junto à trompa, e, ao longo da parede <strong>anterolateral da vagina</strong>, do fórnice ao introito, o <strong>ducto de Gartner</strong>.</p>
+<p>O <strong>cisto de Gartner</strong> é o mais comum dos cistos vaginais: uma formação cística de parede fina na parede anterolateral, de 1 a 5 cm, em geral assintomática e descoberta ao exame ou pela sensação de bola, como no uso do coletor menstrual; quando grande, causa dispareunia, dificuldade com absorventes internos ou obstrução ao parto. A ultrassonografia ou a ressonância mostram a lesão cística bem delimitada na parede, e os diferenciais são o cisto de inclusão epidérmica (pós-cirúrgico, posterior), o divertículo uretral (anterior, periuretral, com gotejamento), a uretrocele e, raramente, o ureter ectópico dilatado.</p>
+<p>A conduta é expectante no cisto assintomático; o sintomático é tratado por <strong>marsupialização ou exérese</strong>, com cuidado com a uretra e a bexiga, e a aspiração recidiva.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Cisto na parede lateral alta da vagina da jovem é Gartner, resto do ducto de Wolff; Bartholin mora na entrada, embaixo e ao lado; Skene mora ao lado da uretra. E Gartner pede um olhar para os rins.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Wolff regride na mulher e deixa o ducto de Gartner na parede anterolateral da vagina; Müller forma útero, trompas e vagina superior.</li>
+<li>Cisto de Gartner: parede anterolateral, seroso, assintomático; sintomático: marsupialização ou exérese.</li>
+<li>Associação com anomalias renais e ureterais: ultrassom renal.</li>
+<li>Bartholin: posterolateral do introito, lábio maior; Skene: periuretral.</li>
+<li>Diferenciais: cisto de inclusão, divertículo uretral, ureter ectópico; cistocele não é cisto.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>De que estrutura embrionária deriva o cisto de Gartner? <details><summary>Resposta</summary>Do ducto mesonéfrico (de Wolff), que regride na mulher e deixa restos na parede anterolateral da vagina.</details></li>
+<li>Onde se localiza o cisto de Bartholin? <details><summary>Resposta</summary>Na parte posterolateral do introito vaginal, no lábio maior.</details></li>
+<li>Que investigação acompanha o diagnóstico de um cisto de Gartner grande? <details><summary>Resposta</summary>A avaliação do trato urinário, pela associação com agenesia renal e ureter ectópico.</details></li>
+</ol>
+`,
+
+"tego2023g#51": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Estratificar o risco de tromboembolismo na cirurgia ginecológica pelo escore de Caprini.</li>
+<li>Indicar a profilaxia mecânica e farmacológica conforme o risco.</li>
+<li>Manejar o contraceptivo combinado e a terapia hormonal no perioperatório.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Escore de Caprini</dt>
+<dd>Soma de fatores (idade, cirurgia, obesidade, estrogênio, tabagismo, câncer, trombose prévia); 0 a 1 baixo, 2 moderado, 3 a 4 alto, 5 ou mais muito alto.</dd>
+<dt>Compressão pneumática intermitente</dt>
+<dd>Dispositivo que infla e desinfla nas pernas, iniciado antes da indução e mantido até a deambulação; reduz o tromboembolismo pela metade.</dd>
+<dt>Heparina de baixo peso molecular</dt>
+<dd>Enoxaparina 40 mg uma vez ao dia, iniciada 12 horas antes ou após a cirurgia, por 7 a 10 dias, ou 4 semanas no câncer.</dd>
+<dt>Estrogênio e cirurgia</dt>
+<dd>O combinado quadruplica o risco de trombose; suspensão 4 semanas antes de cirurgias maiores, ou profilaxia se mantido.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O tromboembolismo venoso é a causa evitável mais comum de morte depois de cirurgia ginecológica, e a profilaxia é escolhida pelo <strong>risco</strong>, não pelo tipo de cirurgia apenas.</p>
+<p>No <strong>risco baixo</strong> (0 a 1), basta a <strong>deambulação precoce</strong>. No <strong>moderado</strong> (2), profilaxia <strong>mecânica ou farmacológica</strong>: compressão pneumática intermitente ou heparina de baixo peso molecular. No <strong>alto</strong> (3 a 4), a farmacológica, de preferência combinada à mecânica. No <strong>muito alto</strong> (5 ou mais), farmacológica mais mecânica, estendida por 4 semanas na cirurgia oncológica.</p>
+<p>O <strong>estrogênio</strong> merece atenção própria. O contraceptivo combinado e a terapia hormonal oral elevam o risco e somam pontos; nas cirurgias maiores eletivas, a suspensão <strong>4 semanas antes</strong> reduz o risco, mas obriga a outro método contraceptivo e nem sempre é feita; se o estrogênio for mantido, a profilaxia farmacológica ou mecânica compensa. Suspender o contraceptivo depois da cirurgia não protege, porque o efeito pró-coagulante persiste por semanas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Some o Caprini: obesa, fumante, em pílula, operada, está no risco moderado. Se recusa a injeção, a resposta é a compressão pneumática intermitente; deambular só é para o risco baixo, e aspirina não previne trombose venosa.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Caprini: obesidade, estrogênio, tabagismo, idade, cirurgia, câncer, trombose prévia; soma define o risco.</li>
+<li>Baixo: deambulação; moderado: mecânica ou farmacológica; alto e muito alto: farmacológica mais mecânica.</li>
+<li>Compressão pneumática intermitente: antes da indução até deambular; escolha se a heparina é contraindicada ou recusada.</li>
+<li>Enoxaparina 40 mg/dia por 7 a 10 dias; 4 semanas no câncer; aspirina não é profilaxia.</li>
+<li>Combinado: suspender 4 semanas antes ou cobrir com profilaxia; suspender após a cirurgia não protege.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a profilaxia indicada no risco moderado de Caprini quando a paciente recusa heparina? <details><summary>Resposta</summary>A compressão pneumática intermitente, iniciada antes da indução e mantida até a deambulação.</details></li>
+<li>Por que suspender o contraceptivo combinado no pós-operatório não reduz o risco? <details><summary>Resposta</summary>Porque o efeito pró-coagulante do estrogênio persiste por semanas; a suspensão útil é 4 semanas antes.</details></li>
+<li>Por quanto tempo se mantém a profilaxia farmacológica na cirurgia oncológica ginecológica? <details><summary>Resposta</summary>Por 4 semanas.</details></li>
+</ol>
+`,
+
+"tego2023g#53": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Abordar a dor pélvica crônica como síndrome multifatorial.</li>
+<li>Reconhecer os padrões da dor ginecológica, urinária, intestinal e musculoesquelética.</li>
+<li>Examinar o assoalho pélvico e a coluna na mulher com dor pélvica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Dor pélvica crônica</dt>
+<dd>Dor na pelve por 6 meses ou mais, cíclica ou não, que limita a vida; 15 a 20% das mulheres; origem ginecológica em menos da metade.</dd>
+<dt>Síndrome miofascial do assoalho pélvico</dt>
+<dd>Hipertonia e pontos-gatilho do elevador do ânus e do obturador interno, com dor, dispareunia e constipação; tratada com fisioterapia.</dd>
+<dt>Sinal de Lasègue</dt>
+<dd>Dor irradiada para a perna ao elevar o membro estendido entre 30 e 70 graus; indica radiculopatia lombossacra.</dd>
+<dt>Síndrome do cólon irritável</dt>
+<dd>Dor abdominal recorrente associada à evacuação e à mudança do hábito intestinal (critérios de Roma IV).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A dor pélvica crônica raramente tem uma causa só. A endometriose, a adenomiose, as aderências e a congestão pélvica explicam parte; a cistite intersticial, a síndrome do cólon irritável, a síndrome miofascial do assoalho pélvico, as dores de coluna e de quadril, a neuralgia do pudendo e os transtornos de humor explicam o restante e se sobrepõem.</p>
+<p>Cada origem tem o seu desenho. A dor <strong>ginecológica</strong> da endometriose é cíclica, pior na menstruação, com dismenorreia progressiva, dispareunia profunda e nódulos ou dor à mobilização ao toque. A dor <strong>urinária</strong> da cistite intersticial piora com a bexiga cheia e alivia ao urinar, com polaciúria. A dor <strong>intestinal</strong> do cólon irritável se liga à evacuação e à mudança do hábito.</p>
+<p>O <strong>exame</strong> da mulher com dor pélvica crônica inclui a inspeção da postura e da marcha, a palpação da parede abdominal (sinal de Carnett para a dor parietal), o toque unidigital do assoalho pélvico antes do bimanual, os testes de Lasègue e de FABER, e o exame ginecológico.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Dor que piora no fim do dia, desce pela perna e reproduz com o Lasègue é coluna, não útero. Antes de pensar em laparoscopia, toque o assoalho pélvico e estique a perna da paciente.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Dor pélvica crônica: multifatorial, ginecológica em menos da metade; anamnese detalhada é o exame-chave.</li>
+<li>Endometriose: cíclica, dismenorreia, dispareunia profunda, nódulos; cistite intersticial: bexiga cheia; cólon irritável: evacuação.</li>
+<li>Musculoesquelética: mecânica, posicional, irradiação, Lasègue, pontos-gatilho do assoalho pélvico.</li>
+<li>Exame: postura, Carnett, toque unidigital do assoalho, Lasègue, FABER, antes do bimanual.</li>
+<li>Tratamento multidisciplinar: fisioterapia, analgesia multimodal, neuromoduladores, terapia; laparoscopia só com suspeita ginecológica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que achados sugerem origem musculoesquelética na dor pélvica crônica? <details><summary>Resposta</summary>Dor mecânica e posicional, irradiação para o membro inferior, Lasègue positivo e pontos-gatilho à palpação, com exame ginecológico normal.</details></li>
+<li>Como se diferencia a dor da endometriose da dor da síndrome do cólon irritável? <details><summary>Resposta</summary>A endometriose é cíclica, com dismenorreia e dispareunia profunda; o cólon irritável se associa à evacuação e à mudança do hábito intestinal.</details></li>
+<li>Qual é o primeiro passo do exame físico na dor pélvica crônica? <details><summary>Resposta</summary>A avaliação da parede abdominal, da coluna e do assoalho pélvico (toque unidigital) antes do exame bimanual.</details></li>
+</ol>
+`,
+
+"tego2023g#54": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a doença inflamatória pélvica pelos critérios clínicos.</li>
+<li>Tratar a DIP ambulatorial e hospitalar com os esquemas do protocolo brasileiro.</li>
+<li>Reconhecer o abscesso tubo-ovariano e as sequelas.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Doença inflamatória pélvica</dt>
+<dd>Infecção ascendente do trato genital superior: endometrite, salpingite, abscesso tubo-ovariano, pelviperitonite; gonococo, clamídia e anaeróbios.</dd>
+<dt>Critérios mínimos</dt>
+<dd>Dor pélvica ou abdominal baixa com dor à mobilização do colo, dor uterina ou dor anexial; tratar na presença deles, com baixo limiar.</dd>
+<dt>Esquema ambulatorial</dt>
+<dd>Ceftriaxona 500 mg IM dose única, doxiciclina 100 mg 12/12 h por 14 dias e metronidazol 500 mg 12/12 h por 14 dias.</dd>
+<dt>Abscesso tubo-ovariano</dt>
+<dd>Coleção anexial complexa, indicação de internação; antibiótico venoso e drenagem se grande (acima de 7 a 8 cm) ou sem resposta.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A doença inflamatória pélvica é a infecção que sobe do colo às trompas, ao endométrio e ao peritônio, iniciada por <strong>gonococo e clamídia</strong> e continuada por anaeróbios, <em>Mycoplasma genitalium</em> e flora vaginal. Metade das mulheres tem sintomas leves, e o diagnóstico é <strong>clínico</strong>, com limiar baixo para tratar, porque cada episódio não tratado soma risco de infertilidade (10% após um, 40% após três), ectópica e dor crônica.</p>
+<p>O <strong>tratamento ambulatorial</strong>, para a mulher sem critério de internação, cobre os três grupos de agentes: <strong>ceftriaxona</strong> 500 mg intramuscular em dose única (gonococo), <strong>doxiciclina</strong> 100 mg de 12 em 12 horas por 14 dias (clamídia e micoplasma) e <strong>metronidazol</strong> 500 mg de 12 em 12 horas por 14 dias (anaeróbios e vaginose), com reavaliação em <strong>72 horas</strong>; sem melhora, interna.</p>
+<p>O <strong>abscesso tubo-ovariano</strong>, visto ao ultrassom como massa anexial complexa, responde ao antibiótico em 70% dos casos; coleções acima de 7 a 8 cm ou sem resposta em 48 a 72 horas são drenadas por via guiada por imagem ou por laparoscopia, e a rotura com peritonite é cirurgia de emergência. Os <strong>parceiros</strong> dos últimos 60 dias são tratados para gonococo e clamídia, a paciente faz teste de HIV, sífilis e hepatites, e a abstinência dura até o fim do tratamento de ambos.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Dor pélvica com dor à mobilização do colo e pus saindo do orifício: DIP, e o esquema tem três nomes, ceftriaxona, doxiciclina e metronidazol, os dois últimos por 14 dias. Faltou um deles, a opção está errada.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>DIP: gonococo e clamídia iniciam, anaeróbios continuam; diagnóstico clínico com limiar baixo.</li>
+<li>Mínimos: dor pélvica com dor à mobilização do colo, uterina ou anexial; adicionais: febre, secreção, leucócitos, PCR.</li>
+<li>Ambulatorial: ceftriaxona 500 mg IM + doxiciclina 14 dias + metronidazol 14 dias; reavaliar em 72 h.</li>
+<li>Internar: gestante, abscesso, pelviperitonite, intolerância oral, falha; antibiótico venoso.</li>
+<li>Abscesso acima de 7 a 8 cm ou sem resposta: drenagem; parceiros tratados; sequelas: infertilidade, ectópica, dor.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais são os critérios mínimos para tratar a DIP? <details><summary>Resposta</summary>Dor pélvica ou abdominal baixa com dor à mobilização do colo, dor uterina ou dor anexial.</details></li>
+<li>Qual é o esquema ambulatorial da DIP no protocolo brasileiro? <details><summary>Resposta</summary>Ceftriaxona 500 mg IM dose única, doxiciclina 100 mg 12/12 h e metronidazol 500 mg 12/12 h, ambos por 14 dias.</details></li>
+<li>Quando o abscesso tubo-ovariano deve ser drenado? <details><summary>Resposta</summary>Quando mede mais de 7 a 8 cm ou não responde ao antibiótico em 48 a 72 horas; a rotura é cirurgia de emergência.</details></li>
+</ol>
+`,
+
+"tego2023g#55": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir o transtorno de dor gênito-pélvica/penetração e as suas formas.</li>
+<li>Diferenciar vaginismo, vulvodínia e causas orgânicas de dispareunia.</li>
+<li>Conduzir o tratamento multimodal do vaginismo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Transtorno de dor gênito-pélvica/penetração</dt>
+<dd>Categoria do DSM-5 que reúne vaginismo e dispareunia: dificuldade de penetração, dor, medo e contração do assoalho pélvico, por 6 meses, com sofrimento.</dd>
+<dt>Vaginismo</dt>
+<dd>Contração involuntária e reflexa da musculatura do introito diante da tentativa de penetração, com medo antecipatório; primário quando nunca houve coito.</dd>
+<dt>Vulvodínia provocada</dt>
+<dd>Dor vestibular em queimação ao toque, com teste do cotonete positivo, sem lesão visível; permite a penetração com dor.</dd>
+<dt>Dessensibilização com dilatadores</dt>
+<dd>Introdução progressiva de dilatadores de calibre crescente, no ritmo da paciente, com relaxamento e biofeedback.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A dor na relação sexual tem três grandes famílias: as causas <strong>orgânicas</strong> (vulvovaginites, atrofia, líquen escleroso, endometriose profunda, cicatrizes de episiotomia, anomalias himenais), a <strong>vulvodínia</strong> e o <strong>vaginismo</strong>. O DSM-5 fundiu vaginismo e dispareunia no transtorno de dor gênito-pélvica/penetração, reconhecendo que medo, dor e contração muscular se alimentam, mas a clínica continua a distingui-los, porque o tratamento difere.</p>
+<p>O <strong>vaginismo</strong> é a <strong>impossibilidade ou dificuldade de penetração</strong> por contração involuntária do assoalho pélvico, com medo antecipatório e, muitas vezes, evitação de qualquer penetração, inclusive de absorvente e de exame ginecológico.</p>
+<p>O tratamento do vaginismo é <strong>multimodal</strong> e tem alta taxa de sucesso. A <strong>fisioterapia do assoalho pélvico</strong>, com educação, relaxamento, biofeedback e <strong>dilatadores vaginais</strong> de calibre progressivo, usados pela própria mulher, é o eixo; a <strong>terapia sexual</strong> e a cognitivo-comportamental tratam o medo e as crenças, e envolvem o parceiro; a toxina botulínica no assoalho pélvico é opção nos casos refratários.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Nunca conseguiu a penetração, com desejo e com dor na tentativa, é vaginismo, e o tratamento é fisioterapia com dilatadores e terapia sexual. Vulvodínia permite penetrar com dor; hímen complacente não impede nada; cirurgia não resolve reflexo.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Dispareunia: causas orgânicas, vulvodínia e vaginismo; DSM-5 reúne os dois últimos no transtorno de dor gênito-pélvica/penetração.</li>
+<li>Vaginismo: contração involuntária do introito com medo; primário (nunca houve coito) ou secundário.</li>
+<li>Vulvodínia provocada: queimação vestibular ao toque, teste do cotonete; penetração com dor.</li>
+<li>Exame só com permissão; sem lesão; cirurgia himenal apenas nas anomalias.</li>
+<li>Tratamento: fisioterapia do assoalho pélvico com dilatadores, terapia sexual e cognitivo-comportamental; toxina nos refratários.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que diferencia o vaginismo da vulvodínia? <details><summary>Resposta</summary>No vaginismo, a contração involuntária e o medo impedem a penetração; na vulvodínia, a penetração acontece, com dor em queimação no vestíbulo.</details></li>
+<li>Qual é o tratamento de primeira linha do vaginismo? <details><summary>Resposta</summary>A fisioterapia do assoalho pélvico com relaxamento, biofeedback e dilatadores vaginais progressivos, associada à terapia sexual.</details></li>
+<li>Quando a cirurgia do hímen é indicada na dispareunia? <details><summary>Resposta</summary>Apenas nas anomalias himenais, como o hímen imperfurado, septado ou microperfurado; nunca no vaginismo.</details></li>
+</ol>
+`,
+
+"tego2023g#56": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir a infecção urinária recorrente e investigar o necessário.</li>
+<li>Escolher a profilaxia conforme a relação com o coito e a fase da vida.</li>
+<li>Avaliar as medidas não antibióticas pela evidência.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Cistite recorrente</dt>
+<dd>Duas infecções em 6 meses ou três em 12 meses, confirmadas por cultura; 20 a 30% das mulheres após a primeira cistite.</dd>
+<dt>Profilaxia pós-coito</dt>
+<dd>Dose única de antibiótico (nitrofurantoína 50 a 100 mg, cefalexina 250 a 500 mg, fosfomicina) logo após a relação; para a cistite relacionada ao coito.</dd>
+<dt>Profilaxia contínua</dt>
+<dd>Dose baixa diária ou em dias alternados por 6 a 12 meses; para a recorrência sem relação com o coito.</dd>
+<dt>Estrogênio vaginal</dt>
+<dd>Na pós-menopausa, restaura a flora e reduz as infecções recorrentes; primeira medida nessa faixa.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A cistite da mulher jovem é causada pela <em>Escherichia coli</em> uropatogênica em 80% dos casos, que sobe da flora periuretral, e a <strong>relação sexual</strong> é o principal fator, com o espermicida, o diafragma e o parceiro novo como coadjuvantes; na pós-menopausa, a atrofia e o resíduo pós-miccional assumem o papel. A <strong>recorrência</strong>, duas infecções em 6 meses ou três em 12, afeta até um terço das mulheres, e na maioria é reinfecção por nova cepa, não falha do tratamento.</p>
+<p>A prevenção segue uma escada. Primeiro, as medidas comportamentais: hidratação (1,5 litro a mais por dia reduziu as recorrências num ensaio), micção após o coito, abandono do espermicida e do diafragma, e, na <strong>pós-menopausa</strong>, o <strong>estrogênio vaginal</strong>, que reduz as infecções pela metade.</p>
+<p>As medidas não antibióticas têm evidência fraca ou inconsistente: o <strong>cranberry</strong> (proantocianidinas) mostra benefício discreto em algumas revisões e nenhum em outras; os <strong>probióticos</strong> com lactobacilos vaginais, a D-manose e as vacinas orais (OM-89) têm resultados promissores, mas insuficientes para substituir a profilaxia numa mulher com cinco episódios; a metenamina é opção na profilaxia prolongada. O uso de antibióticos sem cultura, como no caso da jovem tratada várias vezes sem antibiograma, seleciona resistência e deve parar.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Cinco cistites no ano, ligadas ao sexo, imagem normal: antibiótico em dose única depois de cada relação, e não cistoscopia, cranberry ou probiótico. Na pós-menopausa, a primeira resposta seria o estrogênio vaginal.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Recorrente: 2 em 6 meses ou 3 em 12; E. coli; coito, espermicida, atrofia na pós-menopausa.</li>
+<li>Investigar com urocultura; imagem só com hematúria, pielonefrite ou cepas incomuns; cistoscopia não na jovem.</li>
+<li>Medidas: hidratação, micção pós-coito, sem espermicida; estrogênio vaginal na pós-menopausa.</li>
+<li>Profilaxia pós-coito (dose única) na cistite ligada ao sexo; contínua por 6 a 12 meses nas demais; autotratamento.</li>
+<li>Cranberry, probióticos, D-manose: evidência fraca, adjuvantes; não tratar sem cultura.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a profilaxia de escolha na cistite recorrente relacionada ao coito? <details><summary>Resposta</summary>Antibiótico em dose única após a relação, como nitrofurantoína, cefalexina ou fosfomicina.</details></li>
+<li>Quando a cistoscopia está indicada na mulher com cistite recorrente? <details><summary>Resposta</summary>Raramente: com hematúria persistente, suspeita de anomalia ou falha das medidas, não na jovem com imagem normal.</details></li>
+<li>Qual é a primeira medida na cistite recorrente da pós-menopausa? <details><summary>Resposta</summary>O estrogênio vaginal em dose baixa.</details></li>
+</ol>
+`,
+
+"tego2023g#58": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer os princípios do protocolo ERAS em ginecologia.</li>
+<li>Aplicar as regras de jejum pré-operatório e a carga de carboidrato.</li>
+<li>Listar as medidas intra e pós-operatórias que aceleram a recuperação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>ERAS</dt>
+<dd>Enhanced Recovery After Surgery: conjunto de medidas baseadas em evidência que reduzem o estresse cirúrgico, as complicações e o tempo de internação.</dd>
+<dt>Jejum abreviado</dt>
+<dd>Sólidos até 6 horas antes da anestesia (8 horas para gordura), líquidos claros até 2 horas antes.</dd>
+<dt>Carga de carboidrato</dt>
+<dd>Bebida com maltodextrina (12,5%) na véspera e até 2 horas antes, que reduz a resistência à insulina e a fome.</dd>
+<dt>Analgesia multimodal</dt>
+<dd>Combinação de paracetamol, anti-inflamatório, bloqueios e infiltração, com economia de opioides.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O protocolo <strong>ERAS</strong> trocou tradições por evidência.</p>
+<p>No <strong>pré-operatório</strong>, o ERAS acrescenta a orientação da paciente, a correção da anemia, a suspensão do tabaco e do álcool, a ausência de preparo intestinal mecânico de rotina, a profilaxia antibiótica e de tromboembolismo e a profilaxia de náuseas e vômitos. No <strong>intraoperatório</strong>, a via minimamente invasiva sempre que possível, a anestesia com menos opioides e bloqueios regionais, a <strong>normotermia</strong>, a fluidoterapia guiada por metas, evitando sobrecarga, e a não utilização de drenos e de sonda nasogástrica.</p>
+<p>Os resultados, em ginecologia benigna e oncológica, são a redução do tempo de internação em 1 a 2 dias, menos complicações, menos opioides e maior satisfação, sem aumento de readmissões. A adesão ao conjunto importa mais que qualquer medida isolada, e a auditoria dos indicadores faz parte do protocolo. Na prova, o ERAS aparece pelos tempos de jejum, pela ausência de preparo intestinal e pela dieta e mobilização precoces.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Guarde o 6-2: comida até 6 horas antes, líquido claro até 2 horas antes, e a cirurgia acontece no horário. Adiar por "jejum insuficiente" com 10 horas de sólidos é o erro que a prova planta.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>ERAS: medidas com evidência que reduzem estresse cirúrgico, complicações e internação.</li>
+<li>Jejum: sólidos até 6 h (8 h se gorduroso), líquidos claros até 2 h; carga de carboidrato até 2 h antes.</li>
+<li>Pré: orientação, anemia corrigida, sem preparo intestinal, profilaxias (antibiótica, trombose, náusea).</li>
+<li>Intra: minimamente invasiva, pouco opioide, normotermia, fluidos por metas, sem drenos de rotina.</li>
+<li>Pós: analgesia multimodal, sonda fora em 24 h, dieta e deambulação precoces, alta por critérios.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais são os tempos de jejum do ERAS para sólidos e líquidos claros? <details><summary>Resposta</summary>Sólidos até 6 horas antes da anestesia (8 para gordurosos) e líquidos claros até 2 horas.</details></li>
+<li>Qual é o papel da bebida de carboidrato pré-operatória? <details><summary>Resposta</summary>Reduzir a resistência à insulina, a fome e a náusea, tomada até 2 horas antes da cirurgia.</details></li>
+<li>Cite três medidas pós-operatórias do ERAS. <details><summary>Resposta</summary>Analgesia multimodal com economia de opioides, retirada precoce da sonda vesical e dieta e deambulação no mesmo dia.</details></li>
+</ol>
+`,
+
 };

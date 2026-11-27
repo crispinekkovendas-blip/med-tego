@@ -548,4 +548,300 @@ module.exports = {
 <li>Por que a prótese mamária favorece a ressonância como método de rastreamento? <details><summary>Resposta</summary>Porque o implante oculta parênquima na mamografia e atenua o ultrassom, enquanto a ressonância avalia todo o tecido e a integridade do implante.</details></li>
 </ol>
 `,
+
+/* --- Terceira edição (sessão 6, 2026-11-27): Ginecologia 2023 e Obstetrícia 2023 nº 3 → masto14–masto20 --- */
+"tego2023g#2": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Classificar as calcificações mamárias pela morfologia e pela distribuição.</li>
+<li>Aplicar as categorias BI-RADS e a conduta de cada uma.</li>
+<li>Saber quando o seguimento é suficiente e quando a biópsia é obrigatória.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>BI-RADS</dt>
+<dd>Sistema do Colégio Americano de Radiologia que padroniza o laudo e a conduta: categorias 0 a 6.</dd>
+<dt>Calcificações tipicamente benignas</dt>
+<dd>Cutâneas, vasculares, grosseiras (pipoca), em bastão, redondas grandes, em casca de ovo, leite de cálcio, suturas, distróficas: BI-RADS 2.</dd>
+<dt>Calcificações de morfologia suspeita</dt>
+<dd>Amorfas, heterogêneas grosseiras, pleomórficas finas, lineares finas ramificadas: BI-RADS 4 ou 5.</dd>
+<dt>Distribuição</dt>
+<dd>Difusa, regional, agrupada, linear e segmentar; linear e segmentar elevam a suspeita.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As calcificações aparecem na maioria das mamografias e, na mulher assintomática, são o achado que mais gera dúvida. A leitura segue dois eixos.</p>
+<p>As categorias traduzem a probabilidade em conduta. <strong>BI-RADS 2</strong>, benigno: rastreamento de rotina. <strong>BI-RADS 3</strong>, provavelmente benigno, com até 2% de malignidade: controle em <strong>6 meses</strong>, depois aos 12 e 24 meses, e reclassificação como benigno se estável por dois a três anos; é a categoria das calcificações redondas e puntiformes agrupadas sem outro achado, do nódulo circunscrito sólido e da assimetria focal. <strong>BI-RADS 4</strong>, suspeito, de 2 a 95%, dividido em 4A, 4B e 4C: biópsia sempre, qualquer que seja o subtipo. <strong>BI-RADS 5</strong>, altamente suspeito, acima de 95%: biópsia e planejamento terapêutico.</p>
+<p>Na prática, as calcificações duvidosas pedem <strong>magnificação</strong> antes da decisão; a biópsia, quando indicada, é <strong>guiada por estereotaxia</strong>, com agulha de vácuo e radiografia dos fragmentos; e o seguimento da categoria 3 só vale para a mulher que vai cumpri-lo, sem alto risco hereditário, que pode preferir a biópsia. O erro mais comum na prova é dar seguimento a uma categoria 4A ou biópsia a uma categoria 3.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Olhe primeiro a forma: redondas e iguais, categoria 3 e controle em 6 meses; pleomórficas ou lineares, categoria 4 ou 5 e biópsia. Categoria 4, mesmo A, nunca é seguimento.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Morfologia: tipicamente benignas (2); redondas e puntiformes (3); amorfas e heterogêneas (4B); pleomórficas finas e lineares (4C/5).</li>
+<li>Distribuição: difusa benigna; agrupada, regional, linear, segmentar em ordem crescente de suspeita.</li>
+<li>BI-RADS 3: controle em 6, 12 e 24 meses; benigno se estável por 2 a 3 anos.</li>
+<li>BI-RADS 4 (A, B, C) e 5: biópsia, por estereotaxia nas calcificações.</li>
+<li>BI-RADS 0: magnificação e incidências adicionais antes de concluir.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta na categoria BI-RADS 3? <details><summary>Resposta</summary>Controle mamográfico em 6 meses, depois aos 12 e 24 meses, reclassificando como benigno se estável.</details></li>
+<li>Que morfologia de calcificação é a mais associada ao carcinoma ductal in situ? <details><summary>Resposta</summary>As lineares finas ramificadas e as pleomórficas finas.</details></li>
+<li>A categoria 4A pode ser acompanhada com mamografia em 6 meses? <details><summary>Resposta</summary>Não; toda categoria 4 exige biópsia.</details></li>
+</ol>
+`,
+
+"tego2023g#3": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir o carcinoma ductal in situ e o seu comportamento biológico.</li>
+<li>Planejar o tratamento local com margens, radioterapia e, se preciso, mastectomia.</li>
+<li>Saber quando o linfonodo sentinela e a hormonioterapia entram.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Carcinoma ductal in situ (CDIS)</dt>
+<dd>Proliferação de células malignas confinada ao ducto, sem invasão da membrana basal; 20 a 25% dos cânceres de mama do rastreamento.</dd>
+<dt>Margem adequada</dt>
+<dd>2 mm ou mais na cirurgia conservadora com radioterapia (consenso SSO-ASTRO-ASCO); margem menor pede ampliação.</dd>
+<dt>Radioterapia adjuvante</dt>
+<dd>Irradiação da mama após a conservadora, que reduz pela metade a recorrência local, in situ ou invasiva, sem alterar a sobrevida.</dd>
+<dt>Linfonodo sentinela no CDIS</dt>
+<dd>Indicado só na mastectomia (que inviabiliza o sentinela posterior) e nas lesões extensas ou com suspeita de invasão.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O carcinoma ductal in situ é a lesão que a mamografia de rastreamento mais encontrou nas últimas décadas: quase sempre impalpável, revela-se por <strong>microcalcificações pleomórficas ou lineares</strong> e é diagnosticado por biópsia percutânea guiada por estereotaxia. É um câncer sem capacidade de metastatizar, porque não ultrapassou a membrana basal, mas um precursor do carcinoma invasor, que surge em 30 a 50% das lesões não tratadas ao longo dos anos. A graduação nuclear (baixo, intermediário, alto), a comedonecrose, o tamanho e a idade orientam o risco de recorrência.</p>
+<p>O tratamento é <strong>local</strong>. A <strong>cirurgia conservadora</strong>, setorectomia com localização pré-operatória por fio ou semente, retira a lesão com margens, e a peça é radiografada para confirmar as calcificações; a margem considerada adequada é de <strong>2 mm</strong>, e margens menores pedem ampliação.</p>
+<p>A <strong>axila</strong> não é abordada na conservadora, porque não há risco de metástase; o <strong>linfonodo sentinela</strong> só se faz na mastectomia, que impediria a pesquisa se o definitivo mostrar invasão, e nas lesões grandes, palpáveis ou com suspeita de microinvasão. A <strong>hormonioterapia</strong> com tamoxifeno, ou inibidor de aromatase na pós-menopausa, é uma opção no CDIS com receptor hormonal positivo, para reduzir a recorrência ipsilateral e o câncer contralateral, sem efeito na sobrevida, e a quimioterapia e o trastuzumabe não têm lugar.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No carcinoma ductal in situ com margens livres depois da conservadora, o passo seguinte é a radioterapia; sentinela não, ampliação não, mastectomia não. A hormonioterapia é opcional e a quimioterapia, nunca.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>CDIS: confinado ao ducto, sem metástase; diagnóstico por microcalcificações e biópsia estereotáxica.</li>
+<li>Conservadora com margem de 2 mm ou mais; radioterapia reduz a recorrência local pela metade.</li>
+<li>Mastectomia nas lesões extensas, multicêntricas ou sem possibilidade de margem ou radioterapia.</li>
+<li>Sentinela só na mastectomia e nas lesões extensas ou com suspeita de invasão.</li>
+<li>Hormonioterapia opcional no receptor positivo; sem quimioterapia; mamografia anual.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a margem adequada na cirurgia conservadora do carcinoma ductal in situ? <details><summary>Resposta</summary>2 mm ou mais, seguida de radioterapia.</details></li>
+<li>Por que não se faz linfonodo sentinela no CDIS tratado por conservadora? <details><summary>Resposta</summary>Porque a lesão in situ não metastatiza; o sentinela é reservado à mastectomia e às lesões extensas.</details></li>
+<li>Qual é o benefício da radioterapia após a conservadora no CDIS? <details><summary>Resposta</summary>Reduzir pela metade a recorrência local, in situ ou invasiva, sem alterar a sobrevida.</details></li>
+</ol>
+`,
+
+"tego2023g#4": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer as síndromes hereditárias de câncer de mama pela árvore familiar.</li>
+<li>Descrever a síndrome de Li-Fraumeni e o seu espectro tumoral.</li>
+<li>Indicar o rastreamento mamário da portadora de TP53 e o lugar da radiação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Síndrome de Li-Fraumeni</dt>
+<dd>Mutação germinativa do TP53, autossômica dominante: sarcomas, câncer de mama precoce, tumores cerebrais, carcinoma adrenocortical e leucemias.</dd>
+<dt>Critérios de Chompret</dt>
+<dd>Critérios clínicos para testar o TP53: tumor do espectro antes dos 46 anos com familiar afetado, tumores múltiplos, carcinoma adrenocortical ou câncer de mama antes dos 31 anos.</dd>
+<dt>Radiossensibilidade</dt>
+<dd>Risco aumentado de tumores induzidos por radiação na portadora de TP53; razão para evitar mamografia e radioterapia quando possível.</dd>
+<dt>Protocolo de Toronto</dt>
+<dd>Vigilância de corpo inteiro por ressonância, exames clínicos e laboratoriais periódicos, que melhora a sobrevida dos portadores.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Cinco a dez por cento dos cânceres de mama são hereditários, e a árvore familiar é a primeira ferramenta de diagnóstico.</p>
+<p>Na <strong>Li-Fraumeni</strong>, o risco de câncer ao longo da vida passa de 90% na mulher, e o de câncer de mama de 50%, com início entre os 20 e os 40 anos; os tumores de mama costumam ser HER2-positivos. O <strong>rastreamento mamário</strong> começa aos <strong>20 anos</strong>: exame clínico semestral e <strong>ressonância magnética anual</strong>, o método mais sensível na mama densa da jovem e que não usa radiação.</p>
+<p>O cuidado vai além da mama: o <strong>protocolo de Toronto</strong>, com ressonância de corpo inteiro e de crânio anuais, ultrassonografia abdominal e exames clínicos periódicos desde a infância, detecta os tumores do espectro em fase tratável e melhora a sobrevida. O aconselhamento genético alcança toda a família, com teste dos parentes de primeiro grau, e o planejamento reprodutivo inclui o diagnóstico genético pré-implantacional.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Família com sarcoma, tumor cerebral, leucemia na criança e câncer de mama antes dos 40 é Li-Fraumeni: ressonância das mamas anual a partir dos 20 anos, mamografia evitada pela radiação, e nada de ooforectomia.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Árvore familiar: mama e ovário (BRCA); mama com sarcoma, cérebro, leucemia, adrenal (TP53); mama com Cowden (PTEN); gástrico difuso e lobular (CDH1).</li>
+<li>Li-Fraumeni: risco de câncer de mama acima de 50%, precoce; critérios de Chompret para testar.</li>
+<li>Rastreamento: exame clínico semestral e ressonância anual desde os 20 anos; mamografia evitada ou após os 30.</li>
+<li>Radiossensibilidade: evitar radiação diagnóstica e terapêutica; mastectomia preferida no tratamento.</li>
+<li>Protocolo de Toronto de corpo inteiro; sem ooforectomia; aconselhamento familiar.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que tumores familiares, além do câncer de mama, sugerem a síndrome de Li-Fraumeni? <details><summary>Resposta</summary>Sarcomas, tumores cerebrais, leucemias infantis e carcinoma adrenocortical.</details></li>
+<li>Qual é o rastreamento mamário indicado à mulher de 26 anos de uma família com Li-Fraumeni? <details><summary>Resposta</summary>Ressonância magnética das mamas anual, com exame clínico semestral, a partir dos 20 anos.</details></li>
+<li>Por que a mamografia é evitada na portadora de TP53? <details><summary>Resposta</summary>Pela radiossensibilidade: a radiação ionizante induz tumores secundários nessas pacientes.</details></li>
+</ol>
+`,
+
+"tego2023g#5": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Graduar a suspeita das microcalcificações nas subcategorias 4A, 4B e 4C.</li>
+<li>Escolher o método de biópsia conforme o tipo de achado.</li>
+<li>Correlacionar o resultado histológico com a imagem antes de decidir.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>BI-RADS 4A, 4B e 4C</dt>
+<dd>Suspeita baixa (2 a 10%), intermediária (10 a 50%) e alta (50 a 95%); todas exigem biópsia.</dd>
+<dt>Biópsia estereotáxica</dt>
+<dd>Biópsia guiada pela mamografia, para achados só mamográficos, como calcificações, com agulha de vácuo (mamotomia).</dd>
+<dt>Biópsia por agulha grossa (core)</dt>
+<dd>Fragmentos de tecido guiados por ultrassom, para nódulos visíveis à ultrassonografia; padrão para lesões sólidas.</dd>
+<dt>Punção aspirativa por agulha fina (PAAF)</dt>
+<dd>Citologia; útil para cistos e linfonodos, insuficiente para calcificações e para distinguir in situ de invasor.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A categoria 4 do BI-RADS cobre uma faixa enorme de probabilidade, e por isso foi dividida: <strong>4A</strong>, baixa suspeita, como o nódulo sólido parcialmente circunscrito, o cisto complicado palpável ou as calcificações amorfas em grupo pequeno; <strong>4B</strong>, intermediária, como as calcificações amorfas ou heterogêneas grosseiras agrupadas e o nódulo de margens indistintas; <strong>4C</strong>, alta suspeita, como as <strong>calcificações pleomórficas finas</strong> ou lineares em distribuição agrupada ou segmentar e o nódulo irregular.</p>
+<p>O <strong>método</strong> de biópsia é escolhido pelo exame em que a lesão é visível. Nódulos vistos ao ultrassom fazem <strong>biópsia por agulha grossa guiada por ultrassom</strong>, rápida e barata.</p>
+<p>O resultado é lido com a <strong>correlação radiológico-patológica</strong>: um laudo benigno numa lesão 4C é discordante e exige repetir ou operar; um laudo de hiperplasia atípica, carcinoma lobular in situ clássico, cicatriz radial ou papiloma pede exérese cirúrgica pela possibilidade de subestimação; um carcinoma in situ na agulha de vácuo pode ser invasor na peça em 15 a 25% dos casos. É esse raciocínio, imagem, método certo e correlação, que a prova testa quando descreve calcificações suspeitas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Pleomórficas finas é 4C, e 4C é biópsia; como o alvo só existe na mamografia, a agulha é guiada por estereotaxia, de preferência a vácuo. PAAF em calcificação é resposta errada.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>4A (2 a 10%), 4B (10 a 50%), 4C (50 a 95%): todas exigem biópsia.</li>
+<li>Pleomórficas finas e lineares finas em grupo ou segmento: 4C.</li>
+<li>Nódulo ao ultrassom: core guiada por ultrassom; calcificação: estereotaxia com vácuo; lesão só na ressonância: guiada por ressonância.</li>
+<li>PAAF: cistos e linfonodos; não para calcificações.</li>
+<li>Correlação radiológico-patológica: discordância ou lesão de risco (atipia, papiloma, cicatriz radial) pede exérese.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Que categoria BI-RADS recebem as microcalcificações pleomórficas finas agrupadas? <details><summary>Resposta</summary>4C, de alta suspeita, com indicação de biópsia.</details></li>
+<li>Qual é o método de biópsia para calcificações vistas apenas na mamografia? <details><summary>Resposta</summary>A biópsia estereotáxica, de preferência com agulha de vácuo, com radiografia dos fragmentos.</details></li>
+<li>Que resultados de biópsia percutânea exigem exérese cirúrgica mesmo sendo benignos? <details><summary>Resposta</summary>Hiperplasia atípica, papiloma, cicatriz radial e laudos discordantes da imagem.</details></li>
+</ol>
+`,
+
+"tego2023g#10": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o fibroadenoma pela clínica e pela ultrassonografia.</li>
+<li>Indicar a conduta expectante e saber quando biopsiar ou operar.</li>
+<li>Conduzir o nódulo mamário na gestação e na lactação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Fibroadenoma</dt>
+<dd>Tumor benigno fibroepitelial, o nódulo mais comum da mulher jovem; móvel, firme, indolor, de crescimento lento, responsivo a hormônios.</dd>
+<dt>Nódulo BI-RADS 3 ao ultrassom</dt>
+<dd>Oval, paralelo à pele, circunscrito, hipoecoico homogêneo, sem sombra; probabilidade de malignidade abaixo de 2%.</dd>
+<dt>Tumor filoide</dt>
+<dd>Diferencial do fibroadenoma: crescimento rápido, grande, estroma celular em folhas; exige exérese com margem.</dd>
+<dt>Fibroadenoma gigante</dt>
+<dd>Acima de 5 cm, mais comum na adolescência e na gestação; indicação de exérese pelo volume.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O fibroadenoma nasce do lóbulo mamário, com proliferação do epitélio e do estroma, e aparece entre os 15 e os 35 anos como um nódulo <strong>móvel, firme, indolor</strong>, de contornos regulares, que a paciente descreve como uma "bolinha que escorrega". À ultrassonografia, é <strong>oval</strong>, de orientação <strong>paralela</strong> à pele, <strong>circunscrito</strong>, hipoecoico e homogêneo, sem sombra posterior, achados que o classificam como BI-RADS 3 na primeira avaliação. Na mamografia, quando feita, é um nódulo circunscrito que, com os anos, calcifica em pipoca.</p>
+<p>A <strong>conduta expectante</strong> é a regra: exame clínico e ultrassonografia em 6 meses, depois anual, e reclassificação como benigno se estável por dois anos. A <strong>biópsia por agulha grossa</strong> é indicada quando o nódulo cresce mais de 20% em 6 meses, muda de aspecto, surge após os 35 anos ou quando a paciente deseja a certeza.</p>
+<p>Na <strong>gestação e na lactação</strong>, o fibroadenoma pode crescer e, raramente, infartar, com dor; isso não muda a natureza da lesão nem a conduta, e a exérese é evitada pela vascularização e pelo risco de fístula láctea. Todo nódulo que surge na gestação, porém, deve ser avaliado com ultrassonografia, que é o exame de escolha, e biopsiado por agulha grossa quando não tem características claramente benignas, porque o câncer de mama associado à gestação, embora raro, é diagnosticado tarde quando se atribui tudo à gravidez.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Jovem, nódulo móvel e ultrassom oval, paralelo e circunscrito: fibroadenoma, observar em 6 meses, mesmo grávida. Cirurgia só pelo tamanho, pelo crescimento rápido ou pelo desejo dela; ressonância com contraste não entra na gestação.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Fibroadenoma: nódulo móvel, firme e indolor da jovem; ultrassom oval, paralelo, circunscrito, hipoecoico.</li>
+<li>Conduta expectante: ultrassom em 6 meses, depois anual; benigno se estável por 2 anos.</li>
+<li>Biópsia se crescer acima de 20% em 6 meses, mudar de aspecto ou após os 35 anos.</li>
+<li>Exérese: sintomático, acima de 3 a 4 cm, gigante, crescimento rápido (filoide), preferência da paciente.</li>
+<li>Gestação: pode crescer; ultrassom é o exame; biópsia se atípico; evitar cirurgia e gadolínio.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais achados ultrassonográficos caracterizam o fibroadenoma? <details><summary>Resposta</summary>Nódulo oval, de orientação paralela à pele, circunscrito, hipoecoico e homogêneo, sem sombra.</details></li>
+<li>Qual é a conduta no fibroadenoma típico de 2 cm numa jovem? <details><summary>Resposta</summary>Expectante, com exame clínico e ultrassonografia em 6 meses.</details></li>
+<li>Quando o fibroadenoma deve ser biopsiado ou retirado? <details><summary>Resposta</summary>Quando cresce rápido ou mais de 20% em 6 meses, muda de aspecto, é sintomático ou grande, ou por desejo da paciente.</details></li>
+</ol>
+`,
+
+"tego2023g#16": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Classificar a mulher de alto risco para câncer de mama e indicar o rastreamento de cada grupo.</li>
+<li>Conhecer o papel da ressonância, da mamografia e do exame clínico na portadora de mutação.</li>
+<li>Discutir as medidas redutoras de risco além do rastreamento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Alto risco</dt>
+<dd>Risco de câncer de mama ao longo da vida acima de 20%: mutações de alta penetrância, radioterapia torácica antes dos 30 anos, história familiar forte.</dd>
+<dt>Rastreamento com ressonância</dt>
+<dd>Ressonância magnética anual das mamas, com sensibilidade acima de 90% na mama densa; indicada em toda mulher de alto risco.</dd>
+<dt>Genes de alta penetrância</dt>
+<dd>BRCA1, BRCA2, TP53, PTEN, PALB2, CDH1, STK11; risco de câncer de mama de 40 a 85% ao longo da vida.</dd>
+<dt>Mastectomia redutora de risco</dt>
+<dd>Retirada profilática das mamas, que reduz o risco em mais de 90%; opção individualizada da portadora.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A mulher de <strong>alto risco</strong> não é rastreada como a população geral, cujo rastreio é a mamografia a partir dos 40 anos (pelas sociedades brasileiras) ou dos 50 (pelo Ministério da Saúde). O risco alto é definido por mutação germinativa em gene de alta penetrância, por parente de primeiro grau com essa mutação sem teste próprio, por modelos de risco (Tyrer-Cuzick) acima de 20% ao longo da vida ou por radioterapia torácica entre os 10 e os 30 anos, como no linfoma de Hodgkin.</p>
+<p>O esquema geral de alto risco, adotado pelas diretrizes brasileiras e pela NCCN, é o <strong>exame clínico semestral</strong>, a <strong>ressonância anual</strong> a partir dos 25 anos (ou 10 anos antes do caso mais jovem da família) e a <strong>mamografia anual</strong> a partir dos 30, os dois métodos intercalados ou no mesmo período, porque a mamografia acrescenta a detecção das calcificações do carcinoma in situ. Na portadora de <strong>BRCA</strong>, esse é o padrão.</p>
+<p>O rastreamento intensivo detecta cedo, mas não previne.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Portadora confirmada de mutação de alta penetrância é rastreamento anual com ressonância, somada à mamografia pela conduta da prova; só palpar ou só ultrassom nunca é resposta. Mastectomia redutora de risco é opção a discutir, não obrigação.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Alto risco: mutação de alta penetrância, história familiar forte (acima de 20% na vida), radioterapia torácica jovem.</li>
+<li>Exame clínico semestral; ressonância anual desde os 25 anos; mamografia anual desde os 30 (BRCA).</li>
+<li>TP53: ressonância anual desde os 20; mamografia conforme o protocolo, pela radiossensibilidade.</li>
+<li>Redução de risco: mastectomia profilática, ooforectomia nas síndromes com risco ovariano, quimioprevenção, hábitos.</li>
+<li>Aconselhamento genético e teste dos familiares.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o exame de rastreamento de escolha na mulher jovem de alto risco hereditário? <details><summary>Resposta</summary>A ressonância magnética anual das mamas, pela sensibilidade na mama densa.</details></li>
+<li>O exame clínico isolado é suficiente para rastrear a portadora de mutação de alta penetrância? <details><summary>Resposta</summary>Não; o rastreamento exige imagem anual, com ressonância e, conforme o protocolo, mamografia.</details></li>
+<li>Qual medida reduz o risco de câncer de mama em mais de 90% na portadora de mutação? <details><summary>Resposta</summary>A mastectomia redutora de risco, oferecida como opção individualizada.</details></li>
+</ol>
+`,
+
+"tego2023o#3": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar ingurgitamento, mastite e abscesso na lactação.</li>
+<li>Tratar o abscesso puerperal com antibiótico e drenagem adequada ao tamanho.</li>
+<li>Preservar a lactação durante o tratamento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Mastite lactacional</dt>
+<dd>Inflamação da mama, com ou sem infecção, por estase de leite e fissuras; febre, dor e eritema em cunha; <em>Staphylococcus aureus</em> é o principal agente.</dd>
+<dt>Abscesso mamário</dt>
+<dd>Coleção de pus, complicação de 3 a 10% das mastites, sobretudo das tratadas tarde; flutuação e imagem anecoica ou heterogênea ao ultrassom.</dd>
+<dt>Punção aspirativa guiada por ultrassom</dt>
+<dd>Drenagem de escolha nos abscessos de até 3 a 5 cm, repetida a cada 2 a 3 dias até secar; sem cicatriz nem fístula.</dd>
+<dt>Drenagem cirúrgica</dt>
+<dd>Incisão e drenagem para abscessos grandes, multiloculados, com necrose de pele ou refratários à punção.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As afecções da mama que amamenta formam uma sequência: o <strong>ingurgitamento</strong>, estase difusa dos primeiros dias; a <strong>mastite</strong>, inflamação localizada, em cunha, com febre e mal-estar, que surge entre a segunda e a sexta semana a partir de estase e fissuras colonizadas por <strong>Staphylococcus aureus</strong>; e o <strong>abscesso</strong>, coleção de pus que se forma quando a mastite não é tratada ou é tratada tarde, com área de flutuação, dor intensa, edema de pele e, às vezes, saída de pus pelo mamilo. A <strong>ultrassonografia</strong> confirma o abscesso, mede a coleção e guia a drenagem.</p>
+<p>A mastite se trata com <strong>esvaziamento</strong> da mama (mamadas frequentes, ordenha), analgesia e <strong>antibiótico</strong> contra o estafilococo, cefalexina ou amoxicilina com clavulanato por 10 a 14 dias, com clindamicina se houver suspeita de resistente.</p>
+<p>A <strong>lactação é mantida</strong>. A mama sadia continua a amamentar normalmente. A mama com abscesso continua a ser <strong>esvaziada</strong>, por ordenha ou massagem, porque a estase perpetua a infecção; a sucção direta nessa mama pode ser <strong>suspensa temporariamente</strong> quando há pus saindo pelo mamilo, dor que impede a pega ou dreno próximo da aréola, e é retomada assim que a drenagem e o antibiótico controlam o quadro. O leite da mama infectada não faz mal ao lactente a termo.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Abscesso puerperal único de 4 cm: antibiótico, punção guiada por ultrassom e mama esvaziada; o bebê segue na mama sadia e volta à outra quando o pus parar. Cabergolina e suspensão definitiva são as respostas erradas.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Ingurgitamento → mastite (estafilococo, febre, eritema em cunha) → abscesso (flutuação, ultrassom).</li>
+<li>Mastite: esvaziar, analgesia, cefalexina ou amoxicilina-clavulanato por 10 a 14 dias.</li>
+<li>Abscesso até 3 a 5 cm: punção guiada por ultrassom, repetida; grande ou multiloculado: incisão e drenagem.</li>
+<li>Manter a lactação: mama sadia amamenta; mama afetada esvaziada por ordenha; sucção direta suspensa só se pus pelo mamilo ou dor.</li>
+<li>Sem cabergolina; prevenção pela pega correta e pelo tratamento precoce da mastite.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a drenagem de escolha para um abscesso mamário puerperal único de 4 cm? <details><summary>Resposta</summary>A punção aspirativa guiada por ultrassom, repetida a cada 2 a 3 dias até secar, com antibiótico.</details></li>
+<li>O que se faz com a amamentação na mama com abscesso? <details><summary>Resposta</summary>Mantém-se o esvaziamento por ordenha; a sucção direta é suspensa temporariamente se houver pus pelo mamilo ou dor, e retomada após o controle.</details></li>
+<li>Qual é o principal agente da mastite e do abscesso lactacional? <details><summary>Resposta</summary>O Staphylococcus aureus.</details></li>
+</ol>
+`,
+
 };

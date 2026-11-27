@@ -566,4 +566,174 @@ module.exports = {
 <li>Em quais tumores germinativos a quimioterapia adjuvante é dispensada?<details><summary>Resposta</summary>No disgerminoma estádio IA e no teratoma imaturo estádio IA grau 1, que ficam em vigilância.</details></li>
 </ol>
 `,
+
+/* --- Terceira edição (sessão 6, 2026-11-27): Ginecologia 2023 → onco16–onco19 --------------------------- */
+"tego2023g#17": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Investigar o sangramento na pós-menopausa pelo algoritmo da espessura endometrial.</li>
+<li>Conhecer as causas e a probabilidade de câncer de endométrio.</li>
+<li>Escolher entre biópsia ambulatorial e histeroscopia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Sangramento na pós-menopausa</dt>
+<dd>Qualquer sangramento após um ano de amenorreia; atrofia em 60 a 80%, câncer de endométrio em 5 a 10%.</dd>
+<dt>Corte de 4 mm</dt>
+<dd>Espessura endometrial à ultrassonografia transvaginal até 4 mm: valor preditivo negativo para câncer acima de 99%.</dd>
+<dt>Biópsia endometrial ambulatorial</dt>
+<dd>Aspiração com cânula de Pipelle, sem anestesia; sensível para câncer difuso, pode perder lesões focais.</dd>
+<dt>Histeroscopia com biópsia dirigida</dt>
+<dd>Padrão-ouro da avaliação da cavidade; vê e retira pólipos e lesões focais.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O sangramento depois da menopausa nunca é normal, e o objetivo da investigação é afastar o <strong>câncer de endométrio</strong>, que se apresenta assim em 90% dos casos e é curável quando diagnosticado no estádio I. As causas, em ordem de frequência, são a <strong>atrofia</strong> endometrial e vaginal, a terapia hormonal, os <strong>pólipos</strong>, a <strong>hiperplasia</strong>, o carcinoma e as lesões do colo e da vagina.</p>
+<p>A investigação começa com exame especular e citologia, para ver o colo e a vagina, e segue com a <strong>ultrassonografia transvaginal</strong>, que mede a espessura do eco endometrial nas duas camadas. Até <strong>4 mm</strong>, homogêneo e regular, a probabilidade de câncer é inferior a 1%, e a conduta no primeiro episódio é a observação, com a atrofia como diagnóstico presumido; o sangramento recorrente ou persistente exige biópsia mesmo com endométrio fino, porque o carcinoma seroso pode não espessar o endométrio.</p>
+<p>A biópsia pode ser <strong>ambulatorial</strong>, por aspiração com Pipelle, suficiente quando o espessamento é difuso e o resultado é conclusivo; ou por <strong>histeroscopia</strong>, que visualiza a cavidade, dirige a biópsia e retira pólipos no mesmo ato, indicada nas lesões focais, no espessamento assimétrico, na biópsia inconclusiva ou insuficiente e no sangramento que persiste após biópsia negativa. A curetagem às cegas perdeu lugar. Com hiperplasia sem atipia, progestagênio e controle; com atipia ou carcinoma, histerectomia com estadiamento.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Pós-menopausa que sangra: meça o endométrio. Até 4 mm no primeiro episódio, atrofia e observação; acima de 4 mm, biópsia, de preferência por histeroscopia se a lesão for focal. Repetir o ultrassom em 6 meses não é opção.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Causas: atrofia (maioria), terapia hormonal, pólipo, hiperplasia, câncer (5 a 10%).</li>
+<li>Ultrassom transvaginal: endométrio até 4 mm afasta câncer no primeiro episódio.</li>
+<li>Acima de 4 mm, heterogêneo ou não visualizado: biópsia obrigatória.</li>
+<li>Pipelle no espessamento difuso; histeroscopia nas lesões focais e nas biópsias inconclusivas.</li>
+<li>Sangramento recorrente: biópsia mesmo com endométrio fino; nenhuma cirurgia sem histologia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta diante de sangramento pós-menopausa com endométrio de 5,2 mm? <details><summary>Resposta</summary>Biópsia endometrial, por aspiração ou por histeroscopia.</details></li>
+<li>Qual é a espessura endometrial que permite observar o primeiro episódio de sangramento pós-menopausa? <details><summary>Resposta</summary>Até 4 mm, com endométrio homogêneo e regular.</details></li>
+<li>Quando a histeroscopia é preferida à biópsia por aspiração? <details><summary>Resposta</summary>Nas lesões focais, no espessamento assimétrico, na biópsia inconclusiva e no sangramento persistente após biópsia negativa.</details></li>
+</ol>
+`,
+
+"tego2023g#42": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Caracterizar o adenocarcinoma in situ do colo e as suas diferenças em relação à NIC.</li>
+<li>Conduzir a conização com margens livres e com margens comprometidas.</li>
+<li>Definir o tratamento conforme a prole e excluir a invasão antes da histerectomia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Adenocarcinoma in situ (AIS)</dt>
+<dd>Lesão precursora glandular do colo, associada ao HPV 18; multifocal, com lesões "saltadas" no canal; citologia pouco sensível.</dd>
+<dt>Conização a frio</dt>
+<dd>Retirada do cone com bisturi, sem artefato térmico nas margens; preferida no AIS para avaliar margens e invasão.</dd>
+<dt>Margens comprometidas</dt>
+<dd>AIS presente na margem do cone; doença residual em até 50% e risco de invasão oculta; exige nova conização.</dd>
+<dt>Seguimento conservador</dt>
+<dd>Na mulher com desejo reprodutivo e cone com margens livres: citologia, HPV e avaliação do canal a cada 6 meses por 3 anos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O adenocarcinoma in situ é a contraparte glandular da neoplasia intraepitelial escamosa, mas se comporta de modo diferente: nasce no canal endocervical, longe da zona de transformação, é <strong>multifocal</strong> em 10 a 15% dos casos, com focos separados por epitélio normal, e escapa à citologia e à colposcopia com frequência; a sua incidência cresceu com a vacinação e o rastreio, que reduziram mais as lesões escamosas.</p>
+<p>A técnica preferida é a <strong>conização a frio</strong>, ou a excisão eletrocirúrgica com cone único e alto, sem fragmentação, com avaliação do canal residual por curetagem endocervical. O resultado define o caminho. Com <strong>margens livres</strong> e sem invasão, a mulher com <strong>prole constituída</strong> faz <strong>histerectomia total</strong>, o tratamento definitivo pela multifocalidade, e a que <strong>deseja gestar</strong> pode optar pelo seguimento conservador, com citologia, teste de HPV e curetagem endocervical a cada 6 meses, e histerectomia ao fim da vida reprodutiva.</p>
+<p>A histerectomia feita diretamente sobre margens positivas é o erro de sequência clássico, porque pode ser insuficiente para um invasor oculto e porque a peça da histerectomia simples não permite estadiar. No seguimento, o teste de HPV negativo é o melhor preditor de ausência de doença residual, e a vigilância continua por anos, pois as recidivas são tardias.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>AIS com margem comprometida nunca vai direto para a histerectomia: reconize, confirme que não há invasão e, com margens livres, opere. Piver II e traquelectomia radical são respostas para o invasor.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>AIS: glandular, HPV 18, multifocal, citologia pouco sensível; invasão oculta em 15 a 20% das conizações.</li>
+<li>Conização a frio ou cone único e alto, com curetagem endocervical.</li>
+<li>Margens livres: histerectomia total se prole completa; seguimento conservador se deseja gestar.</li>
+<li>Margens comprometidas: nova conização antes de qualquer histerectomia.</li>
+<li>Invasão na peça: tratamento do adenocarcinoma invasor por estádio.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta no adenocarcinoma in situ com margens comprometidas após a conização? <details><summary>Resposta</summary>Nova conização, para excluir invasão e obter margens livres, antes da histerectomia.</details></li>
+<li>Por que o AIS é tratado com histerectomia na mulher com prole constituída? <details><summary>Resposta</summary>Pela multifocalidade, com lesões "saltadas" no canal, que a conização pode não abranger.</details></li>
+<li>Como se acompanha a mulher com AIS e margens livres que deseja gestar? <details><summary>Resposta</summary>Citologia, teste de HPV e avaliação do canal a cada 6 meses, com histerectomia ao fim da vida reprodutiva.</details></li>
+</ol>
+`,
+
+"tego2023g#50": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir o tumor borderline de ovário e distingui-lo do carcinoma invasor.</li>
+<li>Planejar o estadiamento cirúrgico, completo ou conservador, conforme o desejo reprodutivo.</li>
+<li>Saber o que não se faz no borderline: linfadenectomia de rotina e quimioterapia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Tumor borderline</dt>
+<dd>Tumor epitelial de baixo potencial de malignidade, com proliferação e atipia sem invasão do estroma; 10 a 15% dos tumores epiteliais, mulheres mais jovens.</dd>
+<dt>Implantes peritoneais</dt>
+<dd>Lesões no peritônio dos borderlines serosos; não invasivos (maioria) ou invasivos (equivalentes ao carcinoma seroso de baixo grau).</dd>
+<dt>Estadiamento cirúrgico</dt>
+<dd>Citologia peritoneal, inspeção, omentectomia, biópsias peritoneais e retirada do tumor; sem linfadenectomia sistemática.</dd>
+<dt>Cirurgia conservadora</dt>
+<dd>Salpingo-ooforectomia unilateral ou cistectomia com estadiamento, na mulher que deseja gestar; recidiva maior, sobrevida igual.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O tumor borderline ocupa o espaço entre o cistoadenoma e o carcinoma: as células proliferam em papilas estratificadas, com atipia e mitoses, mas <strong>sem invadir o estroma</strong>. Os tipos seroso e mucinoso respondem por quase todos; o seroso pode ter implantes peritoneais e o mucinoso costuma ser grande e unilateral, com a ressalva de excluir origem no apêndice.</p>
+<p>O tratamento é cirúrgico, e o <strong>estadiamento</strong> importa, porque os implantes e o estádio definem o seguimento. Na mulher com <strong>prole completa</strong>, o estadiamento completo é a <strong>histerectomia total com salpingo-ooforectomia bilateral</strong>, <strong>citologia peritoneal</strong>, inspeção de toda a cavidade, <strong>omentectomia</strong> e <strong>biópsias peritoneais</strong> de qualquer área suspeita, com <strong>apendicectomia</strong> apenas nos tumores <strong>mucinosos</strong>.</p>
+<p>A <strong>quimioterapia</strong> não tem benefício no borderline, mesmo nos estádios avançados, salvo nos implantes invasivos, tratados como carcinoma seroso de baixo grau. A sobrevida passa de 95% nos estádios iniciais e de 80% nos avançados, com recidivas tardias, às vezes após dez anos, o que exige seguimento prolongado com exame e ultrassonografia, e com o CA-125 quando elevado ao diagnóstico. A laparoscopia é aceitável com cuidado para não romper o tumor e com retirada em saco.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Borderline na congelação é estadiamento peritoneal, não linfadenectomia: útero e anexos (se prole completa), citologia, omento e biópsias; apêndice só no mucinoso; quimioterapia nunca. Com desejo de gestar, poupa-se útero e o outro ovário.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Borderline: proliferação e atipia sem invasão do estroma; seroso e mucinoso; mulheres mais jovens.</li>
+<li>Prole completa: histerectomia, salpingo-ooforectomia bilateral, citologia, omentectomia, biópsias peritoneais.</li>
+<li>Linfadenectomia não é de rotina; apendicectomia só no mucinoso.</li>
+<li>Desejo de gestar: cirurgia conservadora com estadiamento peritoneal; recidiva maior, sobrevida igual.</li>
+<li>Sem quimioterapia (exceto implantes invasivos); seguimento prolongado pelas recidivas tardias.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o estadiamento cirúrgico do tumor borderline seroso na mulher com prole constituída? <details><summary>Resposta</summary>Histerectomia com salpingo-ooforectomia bilateral, citologia peritoneal, omentectomia e biópsias peritoneais.</details></li>
+<li>A linfadenectomia faz parte do estadiamento do borderline? <details><summary>Resposta</summary>Não; o comprometimento linfonodal não altera a sobrevida nem a conduta.</details></li>
+<li>Quando a apendicectomia é indicada no tumor borderline? <details><summary>Resposta</summary>Nos tumores mucinosos, para excluir origem apendicular.</details></li>
+</ol>
+`,
+
+"tego2023g#60": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conhecer o esquema da vacina contra o HPV no Programa Nacional de Imunizações.</li>
+<li>Aplicar as regras especiais para imunossuprimidos.</li>
+<li>Entender o papel da vacina e do rastreamento na prevenção do câncer do colo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Vacina quadrivalente</dt>
+<dd>Protege contra os HPV 6, 11, 16 e 18; inativada, de partículas semelhantes ao vírus, segura em imunossuprimidos.</dd>
+<dt>Esquema de rotina</dt>
+<dd>Meninas e meninos de 9 a 14 anos, hoje em dose única no PNI (antes duas doses com intervalo de 6 meses).</dd>
+<dt>Imunossuprimidos</dt>
+<dd>Pessoas vivendo com HIV, transplantados de órgãos sólidos ou de medula e pacientes oncológicos: 9 a 45 anos, três doses (0, 2 e 6 meses).</dd>
+<dt>Vítimas de violência sexual</dt>
+<dd>Grupo com direito à vacina no SUS dos 9 aos 45 anos, dentro da profilaxia pós-exposição.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A vacina contra o HPV é a intervenção que mais vai mudar a história do câncer do colo do útero: os países que vacinaram adolescentes nos anos 2000 já veem queda de 80 a 90% nas lesões de alto grau e no câncer invasor nas coortes vacinadas. No Brasil, o Programa Nacional de Imunizações oferece a vacina <strong>quadrivalente</strong> (6, 11, 16 e 18) a <strong>meninas e meninos de 9 a 14 anos</strong>, com a maior resposta imune antes do início da vida sexual; o esquema, que foi de duas doses com intervalo de 6 meses, passou a <strong>dose única</strong> em 2024, seguindo a OMS, com resgate dos não vacinados até os 19 anos.</p>
+<p>Os <strong>imunossuprimidos</strong> têm regra própria, porque respondem menos à vacina e têm mais lesões por HPV: <strong>pessoas vivendo com HIV</strong>, <strong>transplantados de órgãos sólidos e de medula óssea</strong> e <strong>pacientes em tratamento oncológico</strong>, de ambos os sexos, dos <strong>9 aos 45 anos</strong>, recebem <strong>três doses</strong>, aos 0, 2 e 6 meses, inclusive quando já tiveram lesões por HPV. As <strong>vítimas de violência sexual</strong> dos 9 aos 45 anos também recebem a vacina, como parte da profilaxia. A vacina é inativada e segura na imunossupressão; na gestação é adiada, sem conduta especial se aplicada por engano. Fora do PNI, a vacina nonavalente está disponível na rede privada até os 45 anos.</p>
+<p>A vacina <strong>não substitui o rastreamento</strong>: as mulheres vacinadas seguem o rastreio do colo, hoje migrando da citologia para o <strong>teste de HPV</strong> a cada 5 anos a partir dos 25 anos, e as imunossuprimidas mantêm o rastreio anual (semestral no primeiro ano após o diagnóstico de HIV), com colposcopia para qualquer alteração. Na transplantada, o risco de neoplasia intraepitelial e de câncer do colo é várias vezes maior, e a vacinação até os 45 anos, com três doses, soma-se ao rastreamento como proteção.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na prova, a transplantada de 30 anos não está "fora da idade": imunossuprimidos de 9 a 45 anos têm direito à vacina do HPV no SUS, em três doses. E a vacina nunca dispensa o preventivo.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Quadrivalente no PNI: 9 a 14 anos, meninas e meninos; dose única desde 2024; resgate até 19 anos.</li>
+<li>Imunossuprimidos (HIV, transplantados, oncológicos): 9 a 45 anos, três doses (0, 2 e 6 meses).</li>
+<li>Vítimas de violência sexual: 9 a 45 anos.</li>
+<li>Vacina inativada, segura na imunossupressão; adiada na gestação.</li>
+<li>Rastreamento do colo continua; imunossuprimidas com rastreio anual.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Até que idade e com quantas doses o transplantado recebe a vacina do HPV no SUS? <details><summary>Resposta</summary>Até os 45 anos, com três doses (0, 2 e 6 meses).</details></li>
+<li>Qual é a faixa etária de rotina da vacina do HPV no PNI? <details><summary>Resposta</summary>Meninas e meninos de 9 a 14 anos, hoje em dose única.</details></li>
+<li>A mulher vacinada contra o HPV precisa continuar o rastreamento do colo? <details><summary>Resposta</summary>Sim; a vacina não cobre todos os tipos oncogênicos e não substitui o rastreio.</details></li>
+</ol>
+`,
+
 };

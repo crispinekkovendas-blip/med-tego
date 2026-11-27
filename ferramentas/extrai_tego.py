@@ -64,7 +64,8 @@ def itens_da_pagina(page, leiaute):
                 s = "".join(sp["text"] for sp in l["spans"]).rstrip()
                 if not s.strip(): continue
                 if leiaute == "caderno" and (l["bbox"][1] < 80 and CABECALHO_CADERNO.match(s.strip()) or l["bbox"][1] > 720 and s.strip().isdigit()): continue
-                if leiaute == "guia" and (l["bbox"][1] > 830 or l["bbox"][1] < 80): continue
+                # rodapé do guia: só o número da página e a linha "Estratégia MED | Guia…" (uma última linha de alternativa também cai abaixo de 830 — Ginecologia 2023 nº 6)
+                if leiaute == "guia" and (l["bbox"][1] > 830 and RODAPE_GUIA.match(s.strip()) or l["bbox"][1] < 80): continue
                 itens.append(("texto", l["bbox"][1], l["bbox"][0], s, fitz.Rect(l["bbox"])))
         else:
             r = fitz.Rect(b["bbox"])

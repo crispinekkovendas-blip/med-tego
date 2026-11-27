@@ -96,3 +96,17 @@ mama é Mastologia. Nenhuma repete tema de outra.
 ## Mastologia (sessão 5, 2026-11-27 — 13 questões: 6 + 2 + 5)
 
 Todas as questões de mama das quatro provas, na ordem de `meta.fontes`: Ginecologia 2025 nº 6, 8, 24, 28, 47, 51 (`masto01`–`masto06`), Obstetrícia 2025 nº 8 e 21 (`masto07`–`masto08`), Ginecologia 2022 nº 35, 36, 37, 40, 41 (`masto09`–`masto13`); a Obstetrícia 2022 não tem questão de mama. Temas: risco hereditário (CDH1, família BRCA1 com prótese), quimioprevenção pelo modelo de Gail, carcinoma invasor inicial (conservadora, sentinela, radioterapia), carcinoma ductal in situ, câncer na gestação, tumor filoide, fluxo papilar e papiloma intraductal (duas questões, uma de 2025 e uma de 2022, com condutas diferentes: biópsia e diagnóstico), cisto simples sintomático, abscesso puerperal, abscesso subareolar recidivante da tabagista e complicações da cirurgia mamária. Nenhuma repete tema de outra; oito trazem a imagem da banca (mamografias, ultrassons e fotos clínicas, em `figuras/banca/`). Nenhuma anulada e nenhuma fora.
+
+
+## Terceira edição — TEGO 2023 (sessão 6, 2026-11-27 — 114 questões: Ginecologia 54 + Obstetrícia 60)
+
+A prova do TEGO 2023 veio inteira do Guia da Aprovação TEGO 2024 do Estratégia MED (`tego2024-guia-estrategia.pdf`, pp. 5–48; gabarito pp. 49–50), extraída como `tego2023g` e `tego2023o` (ver `cadernos/FONTES.md`). Entrou **tudo o que é aproveitável**, sem seleção por tema, porque o alvo de 250 questões pedia a edição inteira; as duas fontes ficam no fim de `meta.fontes` para não renumerar os ids anteriores.
+
+- **Obstetrícia (`obst51`–`obst110`, 60)**: Ginecologia 2023 nº 36 (aborto legal na adolescente) e a Obstetrícia 2023 nº 1–2 e 4–60 (a nº 3, abscesso mamário puerperal, foi para Mastologia). A Obstetrícia imprime em dois volumes (1–50 e 51–110).
+- **Ginecologia (`gine51`–`gine75`, 25)**: Ginecologia 2023 nº 6, 7, 9, 12, 13, 14, 19, 21, 22, 24, 37, 38, 40, 43, 44, 45, 46, 47, 48, 51, 53, 54, 55, 56, 58 — sangramento, infecções, uroginecologia, cirurgia e dor pélvica.
+- **Reprodução (`repro41`–`repro58`, 18)**: Ginecologia 2023 nº 8, 15, 20, 23, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 39, 41, 49, 52 — contracepção (critérios da OMS), SOP, hirsutismo, amenorreia, insuficiência ovariana, climatério, reprodução assistida, pessoa trans; a nº 41 (insensibilidade androgênica) está aqui, como a 2025 nº 56.
+- **Oncologia (`onco16`–`onco19`, 4)**: Ginecologia 2023 nº 17, 42, 50, 60.
+- **Mastologia (`masto14`–`masto20`, 7)**: Ginecologia 2023 nº 2, 3, 4, 5, 10, 16 e Obstetrícia 2023 nº 3.
+- **Fora (6)**: Ginecologia 2023 nº 1, 11, 18, 27, 57 e 59, com alternativas em imagem.
+
+Critério de área, o mesmo das sessões anteriores: contracepção, SOP, hirsutismo, climatério, amenorreia e pessoa trans em Reprodução; SUA, miomas, infecções, uroginecologia e cirurgia em Ginecologia; vacina do HPV e investigação do sangramento pós-menopausa em Oncologia; aborto legal em Obstetrícia. Quarenta e quatro questões trazem a imagem da banca (`figuras/banca/tego2023*`).
