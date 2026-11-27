@@ -184,7 +184,7 @@ for (const q of Q) {
     const fg = q.figura;
     exige(fg.src === `figuras/${q.id}.jpg` || fg.src === `figuras/${q.id}.png`, `${q.id}: figura.src deve ser figuras/${q.id}.jpg (é "${fg.src}")`);
     const arq = path.join(AQUI, String(fg.src || ""));
-    const existe = /^figuras\/[a-z]+\d\d\.(jpg|png)$/.test(String(fg.src)) && fs.existsSync(arq);
+    const existe = /^figuras\/[a-z]+\d{2,3}\.(jpg|png)$/.test(String(fg.src)) && fs.existsSync(arq);   /* obst100–obst110: ids de três dígitos desde a terceira edição */
     exige(existe, `${q.id}: o arquivo da figura não existe (${fg.src})`);
     if (existe) {
       const dim = dimensoes(fs.readFileSync(arq));
