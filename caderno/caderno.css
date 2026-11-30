@@ -308,9 +308,17 @@ table.chave td.pag { font-weight: 400; color: var(--ink-2); width: 18mm; font-si
   .pagina { width: auto; max-width: none; margin: 0; padding: 0; box-shadow: none; break-before: page; page-break-before: always; }
   .pagina.capa { break-before: auto; page-break-before: auto; padding-top: 2mm; }
   /* a capa cabe numa página: sem isso a nota do rodapé da capa caía sozinha na página 2 */
-  .capa .lema { margin-bottom: 5mm; }
-  .capa .fatos { margin-bottom: 7mm; }
-  .capa .instrucoes { margin-top: 5mm; padding: 4mm 6mm; }
+  .capa .topo { margin-bottom: 5mm; }
+  .capa .lema { margin-bottom: 3mm; max-width: none; }
+  /* até seis caixas numa linha (182 mm úteis): Questões + cinco provas na Reprodução e na Mastologia
+     desde a terceira edição; com mínimo de 28 mm a sexta descia e a capa transbordava para a página 2 */
+  .capa .fatos { margin-bottom: 5mm; grid-template-columns: repeat(auto-fit, minmax(24mm, 1fr)); gap: 2.5mm; }
+  .capa .fatos div { padding: 2.5mm 2.5mm; }
+  .capa .fatos dt { font-size: 7pt; letter-spacing: .04em; }
+  .capa .fatos dd { font-size: 14pt; }
+  .capa .campos p { margin-bottom: 3mm; }
+  .capa .instrucoes { margin-top: 4mm; padding: 4mm 6mm; }
+  .capa .instrucoes li { margin-bottom: 1mm; }
   .capa .nota { margin-top: 3mm; }
   .texto, .questao header, .comentario .gab, .auto, .alts li, .simples, .figura, .banca, .materia .ponto, .videos { break-inside: avoid; page-break-inside: avoid; }
   /* a pauta pode correr para a página seguinte (nada fica em branco); só o
