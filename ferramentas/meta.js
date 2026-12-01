@@ -46,7 +46,7 @@ module.exports = {
       txt: "TEGO 2025, prova teórica de Obstetrícia (FEBRASGO/AMB, on-line, 27/07/2025), 60 questões de quatro alternativas; texto e gabarito oficial reproduzidos no Guia da Aprovação TEGO 2026 do Estratégia MED (numeradas 61–120 lá; aqui 1–60, como na prova); nenhuma anulada",
       caderno: "ferramentas/cadernos/tego2025o.txt", gabarito: "ferramentas/cadernos/tego2025o-gabarito.txt" },
     { id: "tego2022g", edicao: 2022, rotulo: "TEGO Ginecologia 2022", nomeOficial: "Exame de Suficiência para obtenção do Título de Especialista em Ginecologia e Obstetrícia — Prova de Ginecologia, TEGO 2022",
-      txt: "TEGO 2022, prova teórica de Ginecologia (FEBRASGO/AMB), 60 questões de quatro alternativas; caderno oficial com o gabarito da prova, cópia hospedada pelo Estratégia MED e conferida com a do Medgrupo; nenhuma anulada; as questões 54 e 55 (alternativas em imagem) ficam de fora",
+      txt: "TEGO 2022, prova teórica de Ginecologia (FEBRASGO/AMB), 60 questões de quatro alternativas; caderno oficial com o gabarito da prova, cópia hospedada pelo Estratégia MED e conferida com a do Medgrupo; nenhuma anulada",
       caderno: "ferramentas/cadernos/tego2022g.txt", gabarito: "ferramentas/cadernos/tego2022g-gabarito.txt" },
     { id: "tego2022o", edicao: 2022, rotulo: "TEGO Obstetrícia 2022", nomeOficial: "Exame de Suficiência para obtenção do Título de Especialista em Ginecologia e Obstetrícia — Prova de Obstetrícia, TEGO 2022",
       txt: "TEGO 2022, prova teórica de Obstetrícia (FEBRASGO/AMB), 60 questões de quatro alternativas; caderno oficial com o gabarito da prova, cópia hospedada pelo Estratégia MED e conferida com a do Medgrupo; nenhuma anulada",
@@ -54,7 +54,7 @@ module.exports = {
     /* a terceira edição entra DEPOIS das duas primeiras (e não entre elas) de propósito: os ids de cada área seguem a
        ordem de meta.fontes, e inserir 2023 antes de 2022 renumeraria as questões já publicadas e as suas figuras */
     { id: "tego2023g", edicao: 2023, rotulo: "TEGO Ginecologia 2023", nomeOficial: "Exame de Suficiência para obtenção do Título de Especialista em Ginecologia e Obstetrícia — Prova de Ginecologia, TEGO 2023",
-      txt: "TEGO 2023, prova teórica de Ginecologia (FEBRASGO/AMB), 60 questões de quatro alternativas; texto e gabarito oficial reproduzidos no Guia da Aprovação TEGO 2024 do Estratégia MED (pp. 5–27 e 49); nenhuma anulada; as questões 1, 11, 18, 27, 57 e 59 (alternativas em imagem) ficam de fora",
+      txt: "TEGO 2023, prova teórica de Ginecologia (FEBRASGO/AMB), 60 questões de quatro alternativas; texto e gabarito oficial reproduzidos no Guia da Aprovação TEGO 2024 do Estratégia MED (pp. 5–27 e 49); nenhuma anulada",
       caderno: "ferramentas/cadernos/tego2023g.txt", gabarito: "ferramentas/cadernos/tego2023g-gabarito.txt" },
     { id: "tego2023o", edicao: 2023, rotulo: "TEGO Obstetrícia 2023", nomeOficial: "Exame de Suficiência para obtenção do Título de Especialista em Ginecologia e Obstetrícia — Prova de Obstetrícia, TEGO 2023",
       txt: "TEGO 2023, prova teórica de Obstetrícia (FEBRASGO/AMB), 60 questões de quatro alternativas; texto e gabarito oficial reproduzidos no Guia da Aprovação TEGO 2024 do Estratégia MED (pp. 28–48 e 50, numeradas 1–60 como na prova); nenhuma anulada",

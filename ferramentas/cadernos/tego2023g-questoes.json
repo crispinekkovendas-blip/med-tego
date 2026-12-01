@@ -36,7 +36,7 @@
    }
   ],
   "erro": "alternativas ['A', 'C', 'B', 'D']",
-  "area": "fora"
+  "area": "gine"
  },
  {
   "numero": 2,
@@ -233,7 +233,7 @@
    }
   ],
   "erro": "alternativas ['A', 'C', 'B', 'D']",
-  "area": "fora"
+  "area": "gine"
  },
  {
   "numero": 12,
@@ -362,7 +362,7 @@
    }
   ],
   "erro": "alternativas ['A', 'B', 'D']",
-  "area": "fora"
+  "area": "gine"
  },
  {
   "numero": 19,
@@ -546,7 +546,7 @@
    }
   ],
   "erro": "alternativas ['A', 'C', 'B', 'D']",
-  "area": "fora"
+  "area": "repro"
  },
  {
   "numero": 28,
@@ -1045,7 +1045,7 @@
    }
   ],
   "erro": "alternativas ['A', 'C', 'B', 'D']",
-  "area": "fora"
+  "area": "gine"
  },
  {
   "numero": 58,
@@ -1097,7 +1097,7 @@
    }
   ],
   "erro": "alternativas ['A', 'C', 'B', 'D']",
-  "area": "fora"
+  "area": "gine"
  },
  {
   "numero": 60,

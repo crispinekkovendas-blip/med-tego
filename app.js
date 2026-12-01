@@ -86,7 +86,7 @@
         "aria-checked": respondida && i === resp ? "true" : "false",
         disabled: revela || (respondida && !ctx.mudavel),
         onclick: () => ctx.responder(q, i),
-      }, h("span", { class: "letra", "aria-hidden": "true" }, LETRAS[i]), h("span", { html: txt }));
+      }, h("span", { class: "letra", "aria-hidden": "true" }, LETRAS[i]), altConteudo(q, i, txt));
       alts.append(h("li", null, b));
     });
 
@@ -101,6 +101,7 @@
     partes.push(h("p", { class: "enunciado", html: q.enunciado }));
     if (q.imagemBanca) partes.push(...figuraBanca(q));
     partes.push(alts);
+    if (q.alternativasImagem) partes.push(h("p", { class: "credito-alts" }, "Alternativas: " + q.alternativasImagem[0].credito.replace(/^Imagem da prova/, "imagens da prova")));
 
     if (revela) {
       const acertou = resp === q.correta;
@@ -180,6 +181,13 @@
     return q.imagemBanca.map(im => h("figure", { class: "banca", onclick: e => { if (e && e.target && e.target.tagName === "IMG") ampliar({ src: im.src, w: im.w, h: im.h, legenda: im.credito, fonte: "", pagina: "" }); } },
       h("img", { src: im.src, width: im.w, height: im.h, alt: "Imagem da prova", loading: "lazy", decoding: "async" }),
       h("figcaption", null, im.credito)));
+  }
+  /* a alternativa: o texto da banca ou, quando a prova deu as alternativas em
+     imagem (alternativasImagem), a própria imagem — o botão inteiro responde */
+  function altConteudo(q, i, txt) {
+    if (!q.alternativasImagem) return h("span", { html: txt });
+    const im = q.alternativasImagem[i];
+    return h("span", { class: "alt-img" }, h("img", { src: im.src, width: im.w, height: im.h, alt: `Alternativa ${LETRAS[i]}: imagem da prova`, loading: "lazy", decoding: "async" }));
   }
   /* a figura ampliada cobre a tela; clique em qualquer lugar, o × ou Esc fecham */
   function ampliar(f) {

@@ -2263,4 +2263,45 @@ module.exports = {
 </ol>
 `,
 
+/* --- Lote 3 (sessão 8): a alternativa em imagem --- */
+"tego2023g#27": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Aplicar os critérios de elegibilidade da OMS à mulher com anemia falciforme.</li>
+<li>Comparar o efeito do SIU de levonorgestrel e do DIU de cobre sobre o fluxo menstrual.</li>
+<li>Indicar o DIU para adolescentes e nuligestas.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>SIU de levonorgestrel</dt>
+<dd>Dispositivo intrauterino que libera levonorgestrel e atrofia o endométrio.</dd>
+<dt>DIU de cobre</dt>
+<dd>Dispositivo não hormonal; o cobre é espermicida e inflama o endométrio.</dd>
+<dt>Critérios de elegibilidade</dt>
+<dd>Classificação da OMS, em quatro categorias, da segurança de cada método em cada condição.</dd>
+<dt>Sangramento uterino aumentado</dt>
+<dd>Perda menstrual excessiva, que leva à anemia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>anemia falciforme</strong> aumenta o risco de trombose e de crises vaso-oclusivas, e a gestação nessas mulheres tem alta morbimortalidade materna e fetal. A contracepção eficaz é, portanto, prioridade. Nos critérios da OMS, os métodos só de progestagênio, entre eles o SIU de levonorgestrel, são <strong>categoria 1</strong>; o DIU de cobre é categoria 2; os combinados pedem mais cautela, pelo risco trombótico.</p>
+<p>O <strong>SIU de levonorgestrel</strong> de 52 mg reduz o volume menstrual em até 90% em um ano, e parte das usuárias fica em amenorreia. Por isso ele é também tratamento do sangramento uterino aumentado e ajuda a corrigir a anemia. O <strong>DIU de cobre</strong> faz o contrário: aumenta o volume e a duração do fluxo e a cólica, sobretudo nos primeiros meses.</p>
+<p>A idade e a nuliparidade não contraindicam o DIU. Entre a menarca e os 20 anos, ele é <strong>categoria 2</strong>, porque os benefícios superam os riscos, e é um método de longa ação, que não depende da lembrança da usuária. A inserção pode ser feita em qualquer momento do ciclo, desde que haja certeza razoável de que a mulher não está grávida.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Mulher com fluxo volumoso e anemia que quer DIU: prefira o SIU de levonorgestrel, porque o de cobre piora o sangramento.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Anemia falciforme: progestagênio isolado é categoria 1.</li>
+<li>SIU de levonorgestrel: reduz o fluxo em até 90%.</li>
+<li>DIU de cobre: aumenta o fluxo e a cólica.</li>
+<li>Adolescente nuligesta pode usar DIU.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o efeito do DIU de cobre sobre o fluxo menstrual? <details><summary>Resposta</summary>Aumenta o volume e a duração do fluxo.</details></li>
+<li>Em que categoria da OMS fica o DIU para mulheres com menos de 20 anos? <details><summary>Resposta</summary>Na categoria 2.</details></li>
+</ol>
+`,
+
 };

@@ -209,6 +209,15 @@ table.chave td.pag { font-weight: 400; color: var(--ink-2); width: 18mm; font-si
 .questao .banca { margin: 0 5mm 2mm; break-inside: avoid; page-break-inside: avoid; }
 .questao .banca img { display: block; max-width: 100%; max-height: 70mm; width: auto; height: auto; border: 1px solid var(--line-2); }
 .questao .banca figcaption { margin-top: 1mm; font-family: var(--sans); font-size: 7.5pt; color: var(--ink-3); }
+/* alternativas em imagem: a imagem da prova no lugar do texto (até 70 × 42 mm) e, pequena, ao lado do gabarito */
+.alts.em-imagem li { align-items: flex-start; margin-bottom: 2.5mm; }
+.alts .alt-img img { display: block; max-width: 70mm; max-height: 42mm; width: auto; height: auto; border: 1px solid var(--line-2); }
+.questao .credito-alts { margin: 0 5mm 2mm; font-family: var(--sans); font-size: 7.5pt; color: var(--ink-3); }
+.comentario .alt-certa img { display: inline-block; vertical-align: middle; max-width: 45mm; max-height: 22mm; width: auto; height: auto; border: 1px solid var(--line-2); }
+/* tabela da banca dentro do texto de apoio */
+.texto table { border-collapse: collapse; margin: 2mm 0 1mm; font-family: var(--sans); font-size: 9pt; }
+.texto th, .texto td { border: 1px solid var(--line-2); padding: 1mm 2.5mm; text-align: center; }
+.texto th { font-weight: 600; background: #F2F2F2; }
 /* o Simplificando é um post-it amarelo grande, colado um pouco torto, com a fita em cima */
 .simples { position: relative; margin: 6mm 2mm 4mm; padding: 6mm 6mm 5mm; background: linear-gradient(180deg, #FFFBB8 0%, var(--postit) 55%, #FFEE58 100%); border: 0; border-radius: 1px; box-shadow: 2px 3px 5px rgba(0,0,0,.22); transform: rotate(-.4deg); font-family: var(--dislexia); font-size: 8.5pt; line-height: 1.6; letter-spacing: .01em; color: var(--tinta); }
 .simples::before { content: ""; position: absolute; top: -3mm; left: 50%; width: 28mm; height: 6mm; margin-left: -14mm; background: rgba(255,255,255,.55); border: 1px solid rgba(0,0,0,.08); transform: rotate(-1.5deg); }

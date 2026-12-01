@@ -371,4 +371,14 @@ module.exports = {
   gine77: "Candida albicans em esfregaço vaginal: com pH 4,0, teste das aminas negativo e muitos leucócitos, o diagnóstico é candidíase, e não vaginose citolítica.",
   gine78: "Pelve feminina em corte sagital, com bexiga, uretra e vagina: na incontinência de esforço que não melhora com a fisioterapia, o sling de uretra média é o próximo passo.",
   gine79: "Ceftriaxona para uso intramuscular: na violência sexual, a profilaxia das IST não virais junta ceftriaxona, penicilina benzatina, azitromicina e metronidazol.",
+  // lote 3 (sessão 8): as alternativas em imagem
+  gine80: "Endometrioma à ultrassonografia transvaginal, cisto de conteúdo homogêneo em vidro fosco: com dor pélvica progressiva e dispareunia de profundidade, é a imagem da endometriose ovariana.",
+  gine81: "Cistocele, histerocele e retocele ao lado da posição normal dos órgãos pélvicos: o POP-Q mede cada compartimento em centímetros a partir do hímen.",
+  gine82: "Pessários de vários modelos, entre eles o anel e o cubo: o pessário de continência apoia a uretra e controla a perda de urina no esforço sem cirurgia.",
+  gine83: "Mioma subseroso em peça cirúrgica, quase todo fora do contorno do útero: com menos de 50% do volume na parede, é o FIGO 6.",
+  gine84: "Mioma submucoso visto à histeroscopia, nódulo liso e vascularizado que faz saliência na cavidade: a retirada é feita com o ressectoscópio.",
+  gine85: "Localizações do mioma: subseroso (a), intramural (b), submucoso (c), submucoso pediculado (d), mioma parido pelo colo (e) e do ligamento largo (f).",
+  gine86: "Sede do Conselho Federal de Medicina, em Brasília: as resoluções do CFM regem a publicidade médica, inclusive nas redes sociais.",
+  gine87: "Laparoscopia: a óptica entra pelo umbigo e o gás afasta a parede abdominal das vísceras, dando visão da bexiga, do útero e dos anexos.",
+  repro59: "Radiografia da pelve com um SIU de levonorgestrel em posição (círculo): o dispositivo reduz o fluxo menstrual e é categoria 1 na anemia falciforme.",
 };

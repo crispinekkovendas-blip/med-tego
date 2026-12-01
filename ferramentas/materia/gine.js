@@ -3154,4 +3154,331 @@ module.exports = {
 </ol>
 `,
 
+/* --- Lote 3 (sessão 8): as alternativas em imagem --- */
+"tego2025g#45": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a clínica da endometriose: dismenorreia progressiva, dor pélvica crônica e dispareunia de profundidade.</li>
+<li>Descrever o endometrioma à ultrassonografia transvaginal.</li>
+<li>Diferenciar o endometrioma do cisto funcional, do cisto hemorrágico e do teratoma.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Endometrioma</dt>
+<dd>Cisto ovariano revestido por endométrio ectópico e cheio de sangue antigo, o "cisto de chocolate".</dd>
+<dt>Vidro fosco</dt>
+<dd>Conteúdo homogêneo de ecos finos e baixos, o aspecto típico do endometrioma.</dd>
+<dt>Dispareunia de profundidade</dt>
+<dd>Dor no fundo da vagina na penetração, sinal de doença no fundo de saco e nos ligamentos uterossacros.</dd>
+<dt>IOTA</dt>
+<dd>Grupo internacional que padronizou a descrição das massas anexiais à ultrassonografia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>endometriose</strong> é a presença de tecido endometrial fora do útero, com inflamação crônica. Atinge cerca de 10% das mulheres na menacme e até metade das que têm dor pélvica ou infertilidade. As queixas típicas são a <strong>dismenorreia progressiva</strong>, que deixa de responder aos analgésicos, a dor pélvica crônica, a <strong>dispareunia de profundidade</strong> e, quando o intestino ou a bexiga são tomados, dor ao evacuar ou ao urinar na menstruação.</p>
+<p>No ovário, a doença forma o <strong>endometrioma</strong>. À ultrassonografia transvaginal, ele é um cisto em geral unilocular, de parede regular, com conteúdo homogêneo de ecos finos e baixos, o aspecto em <strong>vidro fosco</strong>, sem componente sólido com fluxo ao Doppler. Numa mulher na menacme, esse padrão tem alto valor preditivo. A ultrassonografia com preparo intestinal e a ressonância magnética mapeiam a endometriose profunda.</p>
+<p>O diagnóstico diferencial inclui o <strong>cisto funcional</strong>, anecoico e de paredes finas, que regride em um ou dois ciclos; o <strong>cisto hemorrágico</strong>, com traves finas em rede e coágulo que se retrai e some em seis a oito semanas; e o <strong>teratoma maduro</strong>, com nódulo ecogênico, sombra acústica e linhas e pontos de cabelo. O endometrioma se trata com progestagênio ou contraceptivo contínuo ou com a cistectomia laparoscópica, pesando a dor, o tamanho e a reserva ovariana.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Cisto em vidro fosco que persiste por mais de um ciclo, numa mulher com dor progressiva, é endometrioma até prova em contrário. O cisto hemorrágico, ao contrário, muda de aspecto e regride.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Endometriose: dismenorreia progressiva, dor pélvica e dispareunia profunda.</li>
+<li>Endometrioma: cisto unilocular em vidro fosco, sem fluxo interno.</li>
+<li>Cisto anecoico de parede fina: funcional.</li>
+<li>Teratoma: nódulo ecogênico com sombra acústica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o aspecto ultrassonográfico típico do endometrioma? <details><summary>Resposta</summary>Cisto unilocular com conteúdo homogêneo de ecos finos e baixos, em vidro fosco.</details></li>
+<li>Que tipo de dispareunia sugere endometriose? <details><summary>Resposta</summary>A dispareunia de profundidade.</details></li>
+</ol>
+`,
+
+"tego2022g#54": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever os pontos e as medidas da quantificação do prolapso (POP-Q).</li>
+<li>Estadiar o prolapso pelo ponto mais distal.</li>
+<li>Aplicar o POP-Q à mulher histerectomizada.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Hímen</dt>
+<dd>O ponto zero do POP-Q: acima dele os valores são negativos, além dele, positivos.</dd>
+<dt>Ponto C</dt>
+<dd>A parte mais distal do colo ou, sem útero, da cúpula vaginal.</dd>
+<dt>Ponto D</dt>
+<dd>O fundo de saco posterior; não existe depois da histerectomia.</dd>
+<dt>Comprimento vaginal total</dt>
+<dd>A profundidade da vagina com os órgãos reduzidos, em centímetros.</dd>
+<dt>Aa e Ap</dt>
+<dd>Pontos a 3 cm do hímen nas paredes anterior e posterior; variam de −3 a +3.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>POP-Q</strong> mede o prolapso em centímetros a partir do <strong>hímen</strong>, com a paciente fazendo força. Seis pontos ficam nas paredes e no ápice da vagina: Aa e Ba na parede anterior, C e D no ápice, Ap e Bp na parede posterior. Três medidas completam a grade de três por três: o hiato genital, o corpo perineal e o comprimento vaginal total.</p>
+<p>Aa e Ap ficam a 3 cm do hímen e vão de −3, sem prolapso, a +3. Ba e Bp são os pontos mais distais das paredes e, sem prolapso, valem −3. O ponto C é o mais distal do colo ou, depois da histerectomia, da <strong>cúpula</strong>; o ponto D é o fundo de saco posterior e fica <strong>em branco</strong> quando não há colo. Na eversão completa, C, Ba e Bp chegam ao valor do comprimento vaginal total.</p>
+<p>O estádio vem do ponto mais distal: 0, sem prolapso; I, a mais de 1 cm acima do hímen; II, entre 1 cm acima e 1 cm abaixo dele; <strong>III</strong>, a mais de 1 cm além do hímen, mas antes do comprimento vaginal total menos 2 cm; <strong>IV</strong>, daí em diante, até a eversão completa. O tratamento vai do pessário à cirurgia, conforme os sintomas, a idade e a vida sexual.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na grade de uma mulher histerectomizada, o ponto D tem de estar em branco. Um valor de Aa ou de Ap fora de −3 a +3 é erro de anotação.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Hímen é o zero: acima, negativo; além, positivo.</li>
+<li>Sem útero, C é a cúpula e D não existe.</li>
+<li>Estádio III: além de +1 e antes do comprimento vaginal menos 2 cm.</li>
+<li>Estádio IV: da diferença de 2 cm até a eversão completa.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual ponto do POP-Q desaparece depois da histerectomia total? <details><summary>Resposta</summary>O ponto D, o fundo de saco posterior.</details></li>
+<li>Com comprimento vaginal total de 9 cm, a partir de que valor o prolapso é estádio IV? <details><summary>Resposta</summary>A partir de +7, até +9 na eversão completa.</details></li>
+</ol>
+`,
+
+"tego2022g#55": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a incontinência urinária de esforço e seus fatores de risco.</li>
+<li>Ordenar o tratamento: medidas conservadoras, dispositivos e cirurgia.</li>
+<li>Planejar o momento da cirurgia na mulher que ainda deseja engravidar.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Incontinência de esforço</dt>
+<dd>Perda involuntária de urina ao tossir, espirrar ou fazer exercício.</dd>
+<dt>Pessário de continência</dt>
+<dd>Anel intravaginal com um botão que apoia a uretra e o colo vesical.</dd>
+<dt>Sling de uretra média</dt>
+<dd>Fita sintética colocada sem tensão sob a uretra média; o padrão cirúrgico.</dd>
+<dt>Agente de preenchimento</dt>
+<dd>Substância injetada sob a mucosa da uretra para melhorar o fechamento.</dd>
+<dt>Colpossuspensão de Burch</dt>
+<dd>Fixação da parede vaginal ao ligamento de Cooper, pela via retropúbica.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>incontinência urinária de esforço</strong> é a perda de urina com o aumento da pressão abdominal. Gestação, parto vaginal, obesidade, tosse crônica e envelhecimento são os principais fatores de risco. O diagnóstico é clínico, pela história e pela perda à tosse com a bexiga cheia; a urodinâmica fica para os casos complicados e para antes de reoperações.</p>
+<p>O tratamento começa pelo <strong>treinamento dos músculos do assoalho pélvico</strong> por pelo menos três meses, com perda de peso e controle da tosse. Quando a perda persiste e aparece só em certas atividades, um <strong>pessário de continência</strong> ou outro dispositivo intravaginal, colocado para o exercício, controla os sintomas sem cirurgia. O agente de preenchimento uretral tem eficácia menor e passageira.</p>
+<p>A cirurgia de escolha é o <strong>sling de uretra média</strong>, com cura em 80 a 90%, e a colpossuspensão de Burch é a outra opção consagrada. Na mulher que ainda planeja engravidar, a cirurgia costuma ser <strong>adiada até completar a prole</strong>: a gestação e o parto podem fazer a incontinência voltar e desfazer o resultado. Até lá, o dispositivo intravaginal e a fisioterapia mantêm a qualidade de vida.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na mulher jovem com perda só no exercício e planos de gestação, ofereça um dispositivo intravaginal e deixe a cirurgia para depois do último parto.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Primeira linha: treinamento do assoalho pélvico.</li>
+<li>Perda só no exercício: pessário ou dispositivo intravaginal.</li>
+<li>Cirurgia padrão: sling de uretra média; outra opção: Burch.</li>
+<li>Gestação planejada: adiar a cirurgia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Por que adiar o sling na mulher que quer engravidar? <details><summary>Resposta</summary>Porque a gestação e o parto podem fazer a incontinência voltar.</details></li>
+<li>Qual é a primeira linha de tratamento da incontinência de esforço? <details><summary>Resposta</summary>O treinamento dos músculos do assoalho pélvico.</details></li>
+</ol>
+`,
+
+"tego2023g#1": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever a classificação dos miomas da FIGO, de 0 a 8.</li>
+<li>Relacionar o tipo do mioma aos sintomas e à via cirúrgica.</li>
+<li>Reconhecer os miomas subserosos na videolaparoscopia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Leiomioma</dt>
+<dd>Tumor benigno do músculo liso do útero, dependente de estrogênio e progesterona.</dd>
+<dt>Mioma subseroso</dt>
+<dd>O que faz saliência na superfície externa do útero: FIGO 5, 6 e 7.</dd>
+<dt>Mioma pediculado</dt>
+<dd>Preso ao útero por uma haste: FIGO 0 na cavidade, FIGO 7 na serosa.</dd>
+<dt>Miomectomia</dt>
+<dd>Retirada do mioma com preservação do útero.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Os <strong>leiomiomas</strong> são os tumores pélvicos mais comuns da mulher e aparecem em até 70% delas até os 50 anos. Muitos não dão sintomas. Quando dão, são sangramento uterino aumentado, dor, compressão da bexiga e do intestino e, em alguns tipos, infertilidade e perda gestacional.</p>
+<p>A <strong>FIGO</strong> classifica o mioma pela posição: 0, submucoso pediculado; 1, submucoso com menos de 50% na parede; 2, submucoso com 50% ou mais na parede; 3, intramural que toca o endométrio; 4, intramural puro; 5, subseroso com 50% ou mais na parede; <strong>6, subseroso com menos de 50% na parede</strong>; 7, subseroso pediculado; 8, em outros lugares, como o colo e o ligamento largo. Os híbridos levam dois números, como 2-5.</p>
+<p>O tipo define o tratamento. Os submucosos, que mais sangram e mais atrapalham a gestação, saem pela <strong>histeroscopia</strong>. Os subserosos e os intramurais sintomáticos saem pela laparoscopia ou pela laparotomia, conforme o número e o tamanho. Os subserosos raramente sangram e quase nunca prejudicam a fertilidade: operam-se pela dor, pela compressão ou pelo crescimento.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na laparoscopia, olhe a base do mioma: haste fina é FIGO 7; base larga com o nódulo quase todo para fora é FIGO 6; abaulamento largo e raso é FIGO 5.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>0 a 2: submucosos, tratados pela histeroscopia.</li>
+<li>3 e 4: intramurais.</li>
+<li>5 a 7: subserosos, do mais profundo ao pediculado.</li>
+<li>8: colo, ligamento largo e outros lugares.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que separa o FIGO 6 do FIGO 5? <details><summary>Resposta</summary>A fração na parede: menos de 50% no tipo 6, 50% ou mais no tipo 5.</details></li>
+<li>Qual tipo de mioma subseroso tem haste? <details><summary>Resposta</summary>O FIGO 7.</details></li>
+</ol>
+`,
+
+"tego2023g#11": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Classificar o mioma submucoso em FIGO 0, 1 e 2 pela histeroscopia.</li>
+<li>Relacionar o mioma submucoso à infertilidade e à perda gestacional.</li>
+<li>Indicar a miomectomia histeroscópica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Histeroscopia</dt>
+<dd>Visão direta da cavidade uterina por uma óptica introduzida pelo colo.</dd>
+<dt>Ressectoscópio</dt>
+<dd>Histeroscópio cirúrgico com alça elétrica que corta o mioma em fragmentos.</dd>
+<dt>Mioma séssil</dt>
+<dd>Preso à parede por uma base larga, sem haste.</dd>
+<dt>Sinéquias</dt>
+<dd>Aderências dentro da cavidade depois de curetagem ou infecção (síndrome de Asherman).</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>mioma submucoso</strong> deforma a cavidade, altera a vascularização e a receptividade do endométrio e se associa a sangramento aumentado, infertilidade e abortamento. Na mulher com perda gestacional de repetição, a investigação da cavidade, por ultrassonografia tridimensional, histerossonografia ou histeroscopia, procura miomas, pólipos, septos e sinéquias.</p>
+<p>Na histeroscopia, o submucoso tem três tipos. O <strong>FIGO 0</strong> está inteiro na cavidade, preso por uma haste. O <strong>FIGO 1</strong> é séssil, mas tem menos de 50% do volume na parede: a maior parte faz saliência na cavidade, e o ângulo com a parede é agudo. O <strong>FIGO 2</strong> tem 50% ou mais na parede e apenas abaula a cavidade, com ângulo obtuso.</p>
+<p>A <strong>miomectomia histeroscópica</strong> com ressectoscópio é o tratamento de escolha. Os tipos 0 e 1 saem em geral em um só tempo; o tipo 2 pode precisar de dois tempos e tem mais risco de perfuração e de absorção excessiva do líquido de distensão. Depois da ressecção, a cavidade se refaz em semanas. Sinéquias e septo, outras causas uterinas de perda gestacional, também se tratam pela histeroscopia.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Mulher com perdas gestacionais e mioma que deforma a cavidade deve passar pela miomectomia histeroscópica antes da próxima tentativa de gestação.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>FIGO 0: pediculado, todo na cavidade.</li>
+<li>FIGO 1: séssil, com menos de 50% na parede.</li>
+<li>FIGO 2: 50% ou mais na parede.</li>
+<li>Tratamento: ressecção histeroscópica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual mioma submucoso é séssil, mas tem a maior parte na cavidade? <details><summary>Resposta</summary>O FIGO 1.</details></li>
+<li>Qual é a via para retirar o mioma submucoso? <details><summary>Resposta</summary>A histeroscopia, com o ressectoscópio.</details></li>
+</ol>
+`,
+
+"tego2023g#18": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o mioma submucoso pediculado parido.</li>
+<li>Indicar a retirada por via vaginal.</li>
+<li>Conhecer as indicações da ressectoscopia, da miomectomia abdominal e da embolização.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Mioma parido</dt>
+<dd>Submucoso pediculado que desce pelo canal cervical e aparece no orifício externo do colo.</dd>
+<dt>Torção do pedículo</dt>
+<dd>Retirada do nódulo girando-o com a pinça até a haste se romper.</dd>
+<dt>Embolização das artérias uterinas</dt>
+<dd>Oclusão das artérias uterinas por cateter, pela via angiográfica.</dd>
+<dt>Sangramento pós-coito</dt>
+<dd>Sangramento provocado pela relação sexual.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O mioma submucoso pediculado (FIGO 0) pode ser empurrado pelas contrações do útero através do canal cervical até o orifício externo: é o <strong>mioma parido</strong>. A mulher se queixa de sangramento irregular, cólica e sangramento depois das relações. Ao exame especular, vê-se um nódulo liso e avermelhado no orifício do colo, às vezes com áreas de necrose.</p>
+<p>Quando o nódulo está ao alcance e a haste é fina, o tratamento é a <strong>retirada por via vaginal</strong>: a pinça prende o nódulo e o gira até o pedículo se romper, com hemostasia da base e, se possível, histeroscopia para conferir a cavidade. O material vai para o exame anatomopatológico, porque um sarcoma pode simular um mioma parido.</p>
+<p>A <strong>ressectoscopia</strong> é a via dos submucosos que ainda estão dentro da cavidade. A <strong>miomectomia abdominal</strong> fica para os miomas intramurais e subserosos grandes ou numerosos. A <strong>embolização das artérias uterinas</strong> trata miomas intramurais sintomáticos em quem quer preservar o útero, mas não se indica nos pediculados, pelo risco de necrose, expulsão e infecção.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Nódulo no orifício do colo com haste fina: torça, retire pela vagina e mande para o exame anatomopatológico.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Mioma parido: FIGO 0 que desceu pelo colo.</li>
+<li>Sintomas: sangramento irregular e depois das relações.</li>
+<li>Tratamento: torção do pedículo pela via vaginal.</li>
+<li>Embolização: não nos pediculados.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que é um mioma parido? <details><summary>Resposta</summary>Um submucoso pediculado que desceu pelo canal cervical até o orifício externo.</details></li>
+<li>Por que mandar o nódulo para o exame anatomopatológico? <details><summary>Resposta</summary>Porque um sarcoma pode simular um mioma parido.</details></li>
+</ol>
+`,
+
+"tego2023g#57": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Listar o que o anúncio médico deve trazer.</li>
+<li>Reconhecer as condutas vedadas na publicidade médica.</li>
+<li>Aplicar as regras às redes sociais.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>CRM</dt>
+<dd>Número de inscrição do médico no Conselho Regional de Medicina.</dd>
+<dt>RQE</dt>
+<dd>Registro de Qualificação de Especialista, obrigatório ao anunciar especialidade.</dd>
+<dt>Autopromoção</dt>
+<dd>Divulgação que busca promover o médico ou angariar clientela além do conteúdo informativo.</dd>
+<dt>Sensacionalismo</dt>
+<dd>Divulgação exagerada, que promete resultados ou anuncia métodos sem comprovação.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A publicidade médica no Brasil segue as resoluções do Conselho Federal de Medicina. A <strong>Resolução CFM 1.974/2011</strong> vigorou até março de 2024 e regia anúncios, entrevistas e redes sociais. O anúncio deve trazer o <strong>nome</strong> do médico, o número do <strong>CRM</strong> e, se anunciar especialidade ou área de atuação, o <strong>RQE</strong>. Só se anunciam especialidades e áreas de atuação reconhecidas.</p>
+<p>Eram vedados: expor a figura do paciente para divulgar técnica, método ou resultado de tratamento, <strong>ainda que com autorização expressa</strong>; publicar imagens de antes e depois; garantir resultados; anunciar técnicas não reconhecidas; usar prêmios e concursos como autopromoção; e fazer sensacionalismo. O conteúdo educativo, de prevenção e de esclarecimento, é permitido e desejável.</p>
+<p>A <strong>Resolução CFM 2.336/2023</strong> substituiu a anterior e entrou em vigor em março de 2024. Ela manteve a identificação com CRM e RQE e as proibições de sensacionalismo e de garantia de resultado, mas passou a admitir, com finalidade educativa e regras de consentimento, imagens do próprio trabalho, inclusive de antes e depois. As provas cobram a norma vigente na data em que foram aplicadas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de postar, confira: nome, CRM e RQE; conteúdo educativo; nenhuma promessa de resultado; nenhuma exposição que identifique o paciente.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Identificação: nome, CRM e, com especialidade, RQE.</li>
+<li>Conteúdo educativo: permitido.</li>
+<li>Prêmios e concursos: autopromoção.</li>
+<li>Imagem do paciente: vedada pela norma de 2011, mesmo autorizada.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que o médico deve informar ao anunciar uma especialidade? <details><summary>Resposta</summary>O RQE, além do nome e do número do CRM.</details></li>
+<li>A autorização do paciente permitia usar a sua imagem pela Resolução CFM 1.974/2011? <details><summary>Resposta</summary>Não: a exposição era vedada mesmo com autorização expressa.</details></li>
+</ol>
+`,
+
+"tego2023g#59": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever a posição dos trocartes na laparoscopia pélvica.</li>
+<li>Conhecer as vias de entrada: agulha de Veress, técnica aberta e ponto de Palmer.</li>
+<li>Prevenir lesões vasculares e de vísceras na entrada.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Trocarte</dt>
+<dd>Tubo com mandril por onde entram a óptica e as pinças.</dd>
+<dt>Agulha de Veress</dt>
+<dd>Agulha com mandril rombo usada para criar o pneumoperitônio.</dd>
+<dt>Ponto de Palmer</dt>
+<dd>Ponto 3 cm abaixo do rebordo costal esquerdo, na linha hemiclavicular.</dd>
+<dt>Vasos epigástricos inferiores</dt>
+<dd>Correm na parede abdominal anterior e devem ser evitados nas punções acessórias.</dd>
+<dt>Triangulação</dt>
+<dd>Disposição da óptica e das pinças em triângulo, com o alvo à frente.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na laparoscopia ginecológica, a <strong>óptica entra pelo umbigo</strong>. Ali as camadas da parede abdominal se fundem e a parede é mais fina, e a visão da pelve é frontal. A entrada pode ser fechada, com a agulha de Veress e o trocarte, ou aberta, pela técnica de Hasson, que expõe o peritônio antes de entrar.</p>
+<p>As <strong>punções acessórias</strong> são feitas sob visão direta, depois do pneumoperitônio, nas <strong>fossas ilíacas</strong>, por fora dos vasos epigástricos inferiores, que se veem pela transiluminação ou pela óptica, ou na linha média suprapúbica. Assim, a óptica e as pinças formam um triângulo sobre a pelve, o que facilita o trabalho nas trompas e nos ovários.</p>
+<p>Quando há risco de aderências sob o umbigo, como depois de laparotomias medianas, na hérnia umbilical ou na obesidade extrema, a entrada pode ser feita no <strong>ponto de Palmer</strong>, no quadrante superior esquerdo, depois de esvaziar o estômago com uma sonda. Na laqueadura, as trompas são ocluídas por eletrocoagulação bipolar, anéis ou clipes, ou retiradas por salpingectomia.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Faça as punções acessórias sob visão direta e por fora dos vasos epigástricos inferiores: a lesão desses vasos é uma complicação frequente das punções laterais.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Óptica: umbigo.</li>
+<li>Punções acessórias: fossas ilíacas, sob visão direta.</li>
+<li>Evitar os vasos epigástricos inferiores.</li>
+<li>Aderências sob o umbigo: ponto de Palmer.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Onde fica o ponto de Palmer? <details><summary>Resposta</summary>3 cm abaixo do rebordo costal esquerdo, na linha hemiclavicular.</details></li>
+<li>Por que a óptica entra pelo umbigo? <details><summary>Resposta</summary>Porque ali a parede é mais fina e a visão da pelve é frontal.</details></li>
+</ol>
+`,
+
 };

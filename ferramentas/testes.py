@@ -226,10 +226,13 @@ def test_extracao_tego():
             assert normalizar(q["enunciado"]) in cad and all(normalizar(a) in cad for a in q["alternativas"]), f"{fonte} {q['numero']} infiel ao texto"
         areas = {q["numero"]: q["area"] for q in qs}
         assert all(a in ("obst", "gine", "onco", "repro", "masto", "fora") for a in areas.values()), fonte + ": área fora de meta.areas"
-    # fora do banco só as nove com alternativas em imagem (2023: miomas FIGO 6 e 1, mioma pediculado, DIU, postagens, portais)
-    fora = {f: sorted(q["numero"] for q in json.loads(ler(f + "-questoes.json")) if "erro" in q) for f in FONTES_TEGO}
-    assert fora == {"tego2025g": [45], "tego2025o": [], "tego2023g": [1, 11, 18, 27, 57, 59], "tego2023o": [], "tego2022g": [54, 55], "tego2022o": []}, fora
-    assert all(q["area"] == "fora" for f in FONTES_TEGO for q in json.loads(ler(f + "-questoes.json")) if "erro" in q)
+    # a extração marca (erro) só as nove com alternativas em imagem (2023: miomas FIGO 6 e 1, mioma parido, DIU, postagens,
+    # portais); desde o lote 3 (sessão 8) elas entram com alternativasImagem: Ginecologia, menos o DIU, em Reprodução
+    em_imagem = {f: sorted(q["numero"] for q in json.loads(ler(f + "-questoes.json")) if "erro" in q) for f in FONTES_TEGO}
+    assert em_imagem == {"tego2025g": [45], "tego2025o": [], "tego2023g": [1, 11, 18, 27, 57, 59], "tego2023o": [], "tego2022g": [54, 55], "tego2022o": []}, em_imagem
+    areas_img = {(f, q["numero"]): q["area"] for f in FONTES_TEGO for q in json.loads(ler(f + "-questoes.json")) if "erro" in q}
+    assert areas_img == {**{(f, n): "gine" for f, ns in em_imagem.items() for n in ns}, ("tego2023g", 27): "repro"}, areas_img
+    assert all(not any(a.strip() for a in q["alternativas"]) for f in FONTES_TEGO for q in json.loads(ler(f + "-questoes.json")) if "erro" in q)
     # a Obstetrícia de 2025 vem numerada 61–120 no guia e aqui 1–60; a 1 é a gemelar, a 60 a última do guia
     por = {q["numero"]: q for q in json.loads(ler("tego2025o-questoes.json"))}
     assert por[1]["enunciado"].startswith("Secundigesta, 37 semanas") and por[60]["enunciado"].startswith("Gestante com 28 semanas")

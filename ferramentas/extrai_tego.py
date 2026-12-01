@@ -152,8 +152,14 @@ def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca, nao_rotulos=()
                     tamanhos[nome] = (pix.width, pix.height)
                 else:
                     ext = "jpg" if b["ext"] in ("jpeg", "jpg") else b["ext"]
+                    dados = b["image"]
+                    if b.get("mask") and lisa(dados):
+                        # o desenho está todo na máscara e a base é de uma cor só (as grades do POP-Q,
+                        # Ginecologia 2022 nº 54): gravada crua, a imagem saía um retângulo preto
+                        dados, ext = sobre_branco(dados, b["mask"]), "png"
+                    if lisa(dados): sys.exit(f"{base}: a imagem extraída é de uma cor só — abra a página do PDF e corrija o extrator")
                     nome = base + "." + ext
-                    with open(os.path.join(PASTA_BANCA, nome), "wb") as f: f.write(b["image"])
+                    with open(os.path.join(PASTA_BANCA, nome), "wb") as f: f.write(dados)
                     tamanhos[nome] = (b["width"], b["height"])
                 linhas.append(f"[IMAGEM:{nome}]")
     # as linhas "NN.\t" vazias do caderno (número inserido antes do enunciado) grudam na linha seguinte
@@ -162,6 +168,22 @@ def texto_e_imagens(pdf, fonte, leiaute, paginas, faixa, desloca, nao_rotulos=()
         if saida and re.fullmatch(r"\d{2}\.\t", saida[-1]) and not l.startswith("[IMAGEM:"): saida[-1] += l.strip()
         else: saida.append(l)
     return "\n".join(saida) + "\n", tamanhos, rotulos
+
+def lisa(dados):
+    """A imagem é de uma cor só (nada para ver)?"""
+    import io
+    from PIL import Image
+    return all(lo == hi for lo, hi in Image.open(io.BytesIO(dados)).convert("RGB").getextrema())
+
+def sobre_branco(dados, mascara):
+    """Aplica a máscara (SMask do PDF: 255 = a cor da base, 0 = transparente) sobre papel branco; devolve PNG."""
+    import io
+    from PIL import Image
+    base = Image.open(io.BytesIO(dados)).convert("RGB")
+    m = Image.open(io.BytesIO(mascara)).convert("L")
+    if m.size != base.size: m = m.resize(base.size)
+    fundo = Image.new("RGB", base.size, "white"); fundo.paste(base, mask=m)
+    saida = io.BytesIO(); fundo.save(saida, "PNG"); return saida.getvalue()
 
 def faixa_de(s, padrao):
     if not s: return padrao

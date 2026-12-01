@@ -20,19 +20,30 @@ marca-texto e post-its em OpenDyslexic, uma apostila por área).
 | Deploy | Pelo GitHub Actions (`.github/workflows/conferir.yml`, a cada push na `main` ou à mão, desde 2026-11-12): o job `conferir` roda o harness, os testes, o README e os controles; o job `apostilas` imprime os PDFs com `pdf.py` (Chrome do runner) e publica com `vercel deploy --prod` usando o segredo `VERCEL_TOKEN` do repositório — sem o segredo, só guarda os PDFs no artefato `apostilas`. Projeto `tego`, domínio `tego-febrasgo.vercel.app` (`tego.vercel.app` já era de outra conta); git em `main`, remoto privado `crispinekkovendas-blip/med-tego`. `vercel.json` desliga o deploy automático do GitHub, porque um build a partir do git não teria os PDFs: o deploy é sempre pela CLI, no Actions ou local (`python ferramentas/pdf.py` e `npx vercel deploy --prod --yes` em `med/tego/`) |
 | PDFs prontos | https://tego-febrasgo.vercel.app/pdf/caderno-obst.pdf (volume 1, obst01–obst50), `caderno-obst-2.pdf` (volume 2, obst51–obst110) e `caderno-obst-3.pdf` (volume 3, obst111–obst175), `caderno-gine.pdf`, `caderno-repro.pdf`, `caderno-onco.pdf` e `caderno-masto.pdf`: uma apostila por área (a Obstetrícia, com 175 questões, em três volumes), paginada, com o índice dizendo a página de cada ficha — links no painel do caderno |
 
-## Números (2026-11-30, sessão 7: o lote 2 — as três edições inteiras nas cinco áreas)
+## Números (2026-12-01, sessão 8: o lote 3 — as alternativas em imagem; as três edições inteiras, 360 de 360)
 
 | Área | TEGO Ginecologia 2025 | TEGO Obstetrícia 2025 | TEGO Ginecologia 2022 | TEGO Obstetrícia 2022 | TEGO Ginecologia 2023 | TEGO Obstetrícia 2023 | Total |
 |---|---|---|---|---|---|---|---|
 | Obstetrícia | 0 | 56 | 0 | 59 | 1 | 59 | 175 |
-| Ginecologia | 29 | 0 | 25 | 0 | 25 | 0 | 79 |
-| Reprodução | 19 | 1 | 19 | 1 | 18 | 0 | 58 |
+| Ginecologia | 30 | 0 | 27 | 0 | 30 | 0 | 87 |
+| Reprodução | 19 | 1 | 19 | 1 | 19 | 0 | 59 |
 | Oncologia | 5 | 1 | 9 | 0 | 4 | 0 | 19 |
 | Mastologia | 6 | 2 | 5 | 0 | 6 | 1 | 20 |
-| **Total** | **59** | **60** | **58** | **60** | **54** | **60** | **351** |
+| **Total** | **60** | **60** | **60** | **60** | **60** | **60** | **360** |
 
-Hoje o banco tem **351 questões** — tudo o que as três edições (2025, 2022 e
-2023) rendem, fora as nove com alternativas em imagem. O **lote 2** entrou em
+Hoje o banco tem **360 questões** — as três edições (2025, 2022 e 2023)
+inteiras, as 360 questões das seis provas. O **lote 3** entrou em 2026-12-01
+(sessão 8): as nove questões cujas alternativas são imagens, que até então
+ficavam fora — Ginecologia 2025 nº 45 (quatro ultrassonografias), Ginecologia
+2022 nº 54 (quatro grades do POP-Q) e 55 (quatro tratamentos da incontinência)
+e Ginecologia 2023 nº 1, 11 e 18 (miomas), 57 (postagens em rede social), 59
+(portais da laparoscopia) e 27 (DIUs) —, `gine80`–`gine87` e `repro59`, com
+`lote: 3`. Cada entrada traz `alternativasImagem`: os quatro arquivos de
+`figuras/banca/`, de A a D, conferidos a olho na página da prova (no guia de
+2023 a grade de imagens é A C / B D, não A B / C D). No mesmo lote, as duas
+tabelas que a extração achatava em texto corrido (Obstetrícia 2023 nº 30, a
+metanálise da covid-19, e nº 47, as titulações de VDRL — `obst80` e `obst97`)
+viraram tabelas de verdade, em `texto` com `textoDoEnunciado: true`. O **lote 2** entrou em
 2026-11-30 (sessão 7): a reserva que as seleções anteriores tinham deixado de
 fora — as seis obstétricas do TEGO Obstetrícia 2025 que repetiam tema (nº 3, 7,
 14, 19, 29 e 56), a Obstetrícia 2022 inteira (nº 1–57, 59 e 60; a nº 58 já
@@ -46,7 +57,8 @@ A **terceira edição** entrou em 2026-11-27 (sessão 6):
 o Guia da Aprovação TEGO 2024 do Estratégia MED, apesar do nome, reproduz a
 prova do **TEGO 2023** inteira (Ginecologia e Obstetrícia, 60 + 60), e todas as
 suas questões aproveitáveis estão no banco — 114, porque seis da Ginecologia
-2023 têm alternativas em imagem (nº 1, 11, 18, 27, 57, 59). Por área: a
+2023 têm alternativas em imagem (nº 1, 11, 18, 27, 57, 59; entraram no lote 3,
+sessão 8). Por área: a
 Obstetrícia 2023 inteira (59 obstétricas, mais a nº 3, de mama, em Mastologia)
 e a nº 36 da Ginecologia 2023 (aborto legal) viraram `obst51`–`obst110`; a
 Ginecologia 2023 rendeu 25 de Ginecologia (`gine51`–`gine75`), 18 de Reprodução
@@ -75,16 +87,16 @@ seis da Ginecologia 2025, duas da Obstetrícia 2025 e cinco da Ginecologia
 Oncologia → Reprodução → Mastologia, cada uma com as suas questões, figuras e
 mini-aulas. Ids `obst01–obst50`, `gine01–…`, `onco01–…`, `repro01–…`,
 `masto01–…`; dentro da área, primeiro o lote (o lote 2 vem inteiro depois do
-lote 1), depois as fontes na ordem de `meta.fontes` (Ginecologia 2025,
+lote 1, e o lote 3 depois do 2), depois as fontes na ordem de `meta.fontes` (Ginecologia 2025,
 Obstetrícia 2025, Ginecologia 2022, Obstetrícia 2022, Ginecologia 2023,
 Obstetrícia 2023), cada grupo pelo número da questão na prova. A lista e o motivo de cada escolha
 ficam em `ferramentas/selecao.md`.
 
 **O que as três edições rendem por área** (classificação à mão de todas as
 360 questões, em `cadernos/<fonte>-areas.json`): Obstetrícia 175, Ginecologia
-79, Reprodução 58, Oncologia 19, Mastologia 20 — fora as nove com
-alternativas em imagem. Desde o lote 2 (sessão 7), o banco tem tudo o que as
-três edições rendem nas cinco áreas. As edições
+87, Reprodução 59, Oncologia 19, Mastologia 20. Desde o lote 3 (sessão 8), o
+banco tem as 360 — inclusive as nove com alternativas em imagem —, e as três
+edições estão esgotadas: para crescer, só com uma fonte nova. As edições
 de 2024 e 2026 existem só na área do candidato (eduCAT, login de quem fez a
 prova) e entram quando um caderno delas chegar.
 
@@ -136,8 +148,11 @@ planejamento familiar, climatério; Ginecologia = o resto da prova de
 Ginecologia (SUA, miomas, endometriose, dor pélvica, DIP e ISTs,
 vulvovaginites, uroginecologia, prolapso, cirurgia e complicações, anatomia,
 malformações, sexualidade, ética); Obstetrícia = tudo o que é obstétrico.
-Fora do banco, por terem alternativas em imagem: Ginecologia 2022 nº 54 e 55,
-Ginecologia 2025 nº 45.
+As nove questões com alternativas em imagem (Ginecologia 2022 nº 54 e 55,
+Ginecologia 2025 nº 45, Ginecologia 2023 nº 1, 11, 18, 27, 57 e 59) ficaram
+fora até a sessão 8 e entraram no lote 3: as de miomas, prolapso,
+incontinência, endometrioma, publicidade médica e laparoscopia em Ginecologia;
+a do DIU, em Reprodução.
 
 ## Imagens da banca
 
@@ -152,6 +167,28 @@ caderno não a tira, porque ela é parte da questão). O harness exige a imagem
 exatamente nas questões em que o caderno a tem. 89 das 240 questões têm
 imagem (105 arquivos). As folhas de contato foram conferidas a olho em
 2026-11-11.
+
+**Alternativas em imagem** (lote 3, sessão 8): quando as quatro alternativas
+são imagens, a entrada dá `alternativasImagem` — os quatro arquivos de
+`figuras/banca/`, de A a D, na ordem conferida a olho na página da prova. O
+`montar.js` só aceita o campo quando a extração marcou a questão como
+"alternativa vazia (imagem)" e não leu texto nenhum nas alternativas; o banco
+fica com `alternativas: ["", "", "", ""]` e `alternativasImagem: [{ src, w, h,
+credito }]`, e as outras imagens da questão (a foto do especular da
+Ginecologia 2023 nº 18, a do prolapso da 2022 nº 54) vão para `imagemBanca`
+com `onde: "enunciado"`. A página põe a imagem dentro do botão de cada letra;
+a ficha, ao lado da letra (até 70 × 42 mm), e repete a imagem certa ao lado
+do gabarito no comentário. O harness confere as quatro imagens, o arquivo, o
+tamanho, o crédito e que nenhuma imagem do caderno ficou sem lugar. O
+`extrai_tego.py` passou a recompor sobre fundo branco a imagem cujo desenho
+está todo na máscara do PDF (as grades do POP-Q saíam um retângulo preto) e
+recusa qualquer imagem de uma cor só.
+
+**Tabelas** (lote 3): quando o enunciado da prova traz uma tabela que a
+extração achata em texto corrido, a entrada dá `texto` (o trecho em HTML, com
+`<table>`) e `textoDoEnunciado: true`; o `montar.js` confere, palavra por
+palavra (normalizado), que o `texto` reproduz o começo do enunciado da banca
+e o corta do enunciado, que fica só com a pergunta.
 
 ## Arquivos
 
@@ -221,8 +258,9 @@ docs/superpowers/     spec e plano — fora do ar
 - `montar.js` — junta texto da banca + gabarito + entrada + matéria + figura
   (figuras.json + legendas.js) + imagem da banca e reescreve `banco.js`.
   Aborta em qualquer inconsistência (número inexistente, área errada,
-  alternativas em imagem, campo faltando, figura sem legenda ou legenda sem
-  figura, imagem da banca sem arquivo).
+  alternativas em imagem sem `alternativasImagem`, campo faltando, figura sem
+  legenda ou legenda sem figura, imagem da banca sem arquivo, tabela que não
+  reproduz o enunciado).
 - `serializar.js` — a escrita de `banco.js` (chaves sem aspas, ordem fixa).
 - `normalizar.js` / `normalizar.py` — a mesma normalização de texto nas duas
   linguagens (`testes.py` confere a paridade).

@@ -2031,6 +2031,70 @@
   "m": null,
   "busca": "Violência sexual — profilaxia das IST não virais"
  },
+ "gine80": {
+  "fonte": "tego2025g",
+  "numero": 45,
+  "tema": "Dor pélvica e dispareunia de profundidade — endometrioma",
+  "q": null,
+  "m": null,
+  "busca": "Dor pélvica e dispareunia de profundidade — endometrioma"
+ },
+ "gine81": {
+  "fonte": "tego2022g",
+  "numero": 54,
+  "tema": "Prolapso de cúpula estádio III no POP-Q — C em +6, sem o ponto D",
+  "q": null,
+  "m": null,
+  "busca": "Prolapso de cúpula estádio III no POP-Q — C em +6, sem o ponto D"
+ },
+ "gine82": {
+  "fonte": "tego2022g",
+  "numero": 55,
+  "tema": "Incontinência de esforço na corrida e gestação planejada — pessário",
+  "q": null,
+  "m": null,
+  "busca": "Incontinência de esforço na corrida e gestação planejada — pessário"
+ },
+ "gine83": {
+  "fonte": "tego2023g",
+  "numero": 1,
+  "tema": "Mioma FIGO 6 — subseroso com menos da metade na parede",
+  "q": null,
+  "m": null,
+  "busca": "Mioma FIGO 6 — subseroso com menos da metade na parede"
+ },
+ "gine84": {
+  "fonte": "tego2023g",
+  "numero": 11,
+  "tema": "Mioma FIGO 1 na histeroscopia — séssil, quase todo na cavidade",
+  "q": null,
+  "m": null,
+  "busca": "Mioma FIGO 1 na histeroscopia — séssil, quase todo na cavidade"
+ },
+ "gine85": {
+  "fonte": "tego2023g",
+  "numero": 18,
+  "tema": "Mioma FIGO 0 parido pelo colo — torção do pedículo pela vagina",
+  "q": null,
+  "m": null,
+  "busca": "Mioma FIGO 0 parido pelo colo — torção do pedículo pela vagina"
+ },
+ "gine86": {
+  "fonte": "tego2023g",
+  "numero": 57,
+  "tema": "Publicidade médica na rede social — Resolução CFM 1.974/2011",
+  "q": null,
+  "m": null,
+  "busca": "Publicidade médica na rede social — Resolução CFM 1.974/2011"
+ },
+ "gine87": {
+  "fonte": "tego2023g",
+  "numero": 59,
+  "tema": "Laqueadura por vídeo — óptica no umbigo, punções nas fossas ilíacas",
+  "q": null,
+  "m": null,
+  "busca": "Laqueadura por vídeo — óptica no umbigo, punções nas fossas ilíacas"
+ },
  "repro01": {
   "fonte": "tego2025g",
   "numero": 3,
@@ -2494,6 +2558,14 @@
   "q": null,
   "m": null,
   "busca": "TH na hipertensa dislipidêmica — transdérmica e progesterona natural"
+ },
+ "repro59": {
+  "fonte": "tego2023g",
+  "numero": 27,
+  "tema": "Anemia falciforme com fluxo volumoso — SIU de levonorgestrel",
+  "q": null,
+  "m": null,
+  "busca": "Anemia falciforme com fluxo volumoso — SIU de levonorgestrel"
  },
  "onco01": {
   "fonte": "tego2025g",

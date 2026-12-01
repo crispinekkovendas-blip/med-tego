@@ -29,7 +29,7 @@ const exige = (c, m) => { n++; if (!c) erro(m); };
 
 /* quantas questões cada área deve ter: 1 no esboço; a tarefa de conteúdo de
    cada área sobe para o número final dela */
-const ESPERADO = { obst: 175, gine: 79, repro: 58, onco: 19, masto: 20 };   /* 2025 + 2022 + 2023, inteiras (lote 2: a reserva de Obstetrícia 2025/2022 e de Ginecologia 2022) */
+const ESPERADO = { obst: 175, gine: 87, repro: 59, onco: 19, masto: 20 };   /* 2025 + 2022 + 2023, inteiras (lote 2: a reserva de Obstetrícia 2025/2022 e de Ginecologia 2022; lote 3: as nove de alternativas em imagem) */
 /* "Sobre a matéria": opcional enquanto a primeira área está sendo escrita;
    vira obrigatória (true) a partir da primeira área completa */
 const EXIGE_MATERIA = true;
@@ -154,7 +154,32 @@ for (const q of Q) {
   exige(Array.isArray(q.alternativas) && (q.alternativas.length === 4 || q.alternativas.length === 5), `${q.id}: precisa de 4 ou 5 alternativas (há ${(q.alternativas || []).length})`);
   exige(Number.isInteger(q.correta) && q.correta < (q.alternativas || []).length, `${q.id}: correta ${q.correta} aponta para uma alternativa que a questão não tem (${(q.alternativas || []).length} alternativas)`);
   const vistas = new Set();
-  for (const a of q.alternativas || []) {
+  /* alternativas em imagem: a banca não deu texto (alternativas vazias) e cada letra é uma
+     imagem da prova, todas da própria questão, diferentes entre si, com o crédito ao caderno;
+     a extração tem de ter marcado a questão (alternativas sem texto) e as imagens dela,
+     juntas com as do enunciado, são exatamente as que o caderno tirou */
+  if (q.alternativasImagem !== undefined) {
+    const ai = Array.isArray(q.alternativasImagem) ? q.alternativasImagem : [];
+    exige(ai.length === (q.alternativas || []).length && ai.length === 4, `${q.id}: alternativasImagem precisa de uma imagem por alternativa (4), há ${ai.length}`);
+    exige((q.alternativas || []).every(a => a === ""), `${q.id}: com alternativasImagem, as alternativas de texto ficam vazias (a banca não deu texto)`);
+    exige(new Set(ai.map(im => im.src)).size === ai.length, `${q.id}: alternativasImagem repete uma imagem`);
+    const prefixo = `figuras/banca/${q.fonte}-${dois(q.numero)}`;
+    for (const im of ai) {
+      const ok = String(im.src).startsWith(prefixo) && /^figuras\/banca\/[a-z]+\d{4}[go]-\d{2,3}(-\d)?\.(png|jpg|jpeg)$/.test(String(im.src));
+      exige(ok, `${q.id}: alternativasImagem.src precisa ser ${prefixo}[-k].<ext> ("${im.src}")`);
+      const arq = path.join(AQUI, String(im.src || ""));
+      const existe = ok && fs.existsSync(arq);
+      exige(existe, `${q.id}: o arquivo da alternativa em imagem não existe (${im.src})`);
+      if (existe) { const dim = dimensoes(fs.readFileSync(arq)); exige(!!dim && dim.w === im.w && dim.h === im.h, `${q.id}: alternativa em imagem declara ${im.w}×${im.h}, o arquivo tem ${dim ? dim.w + "×" + dim.h : "formato desconhecido"}`); }
+      exige(typeof im.credito === "string" && im.credito.startsWith("Imagem da prova") && im.credito.includes(f.nomeOficial || "\u0000") && im.credito.includes("FEBRASGO"), `${q.id}: crédito da alternativa em imagem precisa dizer "Imagem da prova", o nome oficial da prova e FEBRASGO`);
+    }
+    const cq = (questoesDe[q.fonte] || {})[q.numero];
+    exige(!!cq && typeof cq.erro === "string" && (cq.alternativas || []).every(a => !String(a).trim()), `${q.id}: alternativasImagem numa questão que a extração não marcou como de alternativas sem texto`);
+    if (cq) {
+      const usadas = ai.concat(Array.isArray(q.imagemBanca) ? q.imagemBanca : []).map(im => String(im.src).replace("figuras/banca/", "")).sort();
+      exige(JSON.stringify(usadas) === JSON.stringify((cq.imagens || []).map(im => im.arquivo).sort()), `${q.id}: as imagens das alternativas e do enunciado precisam ser exatamente as que o caderno tirou dessa questão`);
+    }
+  } else for (const a of q.alternativas || []) {
     const na = normalizar(a);
     exige(na.length > 0, `${q.id}: alternativa vazia`);
     exige(!vistas.has(na), `${q.id}: alternativa repetida "${na.slice(0, 40)}"`); vistas.add(na);
@@ -210,7 +235,7 @@ for (const q of Q) {
   /* imagem da banca: exatamente quando o caderno a tem; arquivo real em
      figuras/banca/, tamanho declarado igual ao do arquivo, crédito ao caderno */
   const cadQ = (questoesDe[q.fonte] || {})[q.numero];
-  if (cadQ) exige(!!cadQ.imagem === Array.isArray(q.imagemBanca), `${q.id}: o caderno ${cadQ.imagem ? "tem" : "não tem"} imagem nessa questão, e o banco ${q.imagemBanca ? "traz" : "não traz"} imagemBanca`);
+  if (cadQ) exige(!!cadQ.imagem === (Array.isArray(q.imagemBanca) || Array.isArray(q.alternativasImagem)), `${q.id}: o caderno ${cadQ.imagem ? "tem" : "não tem"} imagem nessa questão, e o banco ${q.imagemBanca || q.alternativasImagem ? "traz" : "não traz"} imagemBanca nem alternativasImagem`);
   if (q.imagemBanca !== undefined) {
     exige(Array.isArray(q.imagemBanca) && q.imagemBanca.length >= 1 && q.imagemBanca.length <= 8, `${q.id}: imagemBanca precisa ser uma lista de 1 a 8 imagens`);
     for (const im of Array.isArray(q.imagemBanca) ? q.imagemBanca : []) {
@@ -568,6 +593,14 @@ const todos = (el, sel) => el.querySelectorAll(sel);
       exige(!!amp && !!amp.querySelector("img") && amp.querySelector("img").attrs.src === q.imagemBanca[0].src, `${q.id}: clicar na imagem da banca não abre a versão ampliada`);
       (window.document.listeners.keydown || []).slice().forEach(fn => fn({ key: "Escape" }));
     }
+    /* alternativas em imagem: cada botão traz a imagem da prova da sua letra (src, largura, altura),
+       e o crédito vem logo depois das alternativas */
+    for (const [q, i] of Q.map((q, i) => [q, i]).filter(([q]) => q.alternativasImagem)) {
+      const cel = todos(app, ".q")[i], bots = cel ? todos(cel, ".alt") : [];
+      exige(bots.length === 4 && bots.every((b, k) => { const caixa = b.querySelector(".alt-img"), img = caixa && caixa.querySelector("img"), im = q.alternativasImagem[k]; return !!img && img.attrs.src === im.src && String(img.attrs.width) === String(im.w) && String(img.attrs.height) === String(im.h); }), `${q.id}: as alternativas em imagem não saem, cada uma na sua letra, com src/width/height`);
+      const filhos = cel ? cel.children.map(c => String(c.className || "").split(" ")[0]) : [];
+      exige(filhos.indexOf("credito-alts") === filhos.indexOf("alts") + 1 && cel.children[filhos.indexOf("credito-alts")].textContent.includes(B.meta.fontes.find(x => x.id === q.fonte).nomeOficial), `${q.id}: o crédito das alternativas em imagem precisa vir logo depois delas, com o nome oficial da prova`);
+    }
     if (abas.length >= 2) (abas[1].listeners.click || []).forEach(fn => fn());
     exige(ps && ps.hidden === false && pc.hidden === true, "clicar em Simplificando não trocou o painel");
     exige(window.localStorage.getItem("tego:aba") === "simples", "a aba escolhida não foi guardada em tego:aba");
@@ -712,6 +745,16 @@ const todos = (el, sel) => el.querySelectorAll(sel);
         && f.children.findIndex(c => String(c.className || "").split(" ").includes("banca")) < f.children.findIndex(c => String(c.className || "").split(" ").includes("alts"));
     };
     exige(qs.every(bancaOk), "alguma ficha não traz a imagem da banca (../figuras/banca/, largura, crédito) entre o enunciado e as alternativas");
+    /* alternativas em imagem na ficha: a imagem de cada letra (../figuras/banca/), o crédito e,
+       ao lado do gabarito, a imagem da alternativa certa */
+    const altImgOk = f => {
+      const d = Q.find(x => x.id === f.attrs["data-id"]); if (!d || !d.alternativasImagem) return true;
+      const alts = f.querySelector(".alts"), lis = alts ? todos(alts, "li") : [];
+      const com = f.querySelector(".comentario"), ac = com && com.querySelector(".alt-certa"), certa = ac && ac.querySelector("img");
+      return lis.length === 4 && lis.every((li, k) => { const caixa = li.querySelector(".alt-img"), img = caixa && caixa.querySelector("img"); return !!img && img.attrs.src === "../" + d.alternativasImagem[k].src && String(img.attrs.width) === String(d.alternativasImagem[k].w); })
+        && !!f.querySelector(".credito-alts") && !!certa && certa.attrs.src === "../" + d.alternativasImagem[d.correta].src;
+    };
+    exige(qs.every(altImgOk), "alguma ficha com alternativas em imagem não traz a imagem de cada letra (../figuras/banca/), o crédito ou a imagem certa ao lado do gabarito");
     const fontes = qs.map(f => (f.querySelector(".fonte") || {}).textContent || "");
     const fonteOk = (t, i) => { const d = Q.find(x => x.id === qs[i].attrs["data-id"]); return t === `Questão ${dois(d.numero)} · ${FONTES[d.fonte].rotulo}.`; };
     exige(fontes.every(fonteOk), `a linha de fonte da ficha não é "Questão NN · ROTULO." ("${fontes.find((t, i) => !fonteOk(t, i))}")`);

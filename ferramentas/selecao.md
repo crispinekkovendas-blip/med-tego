@@ -9,10 +9,11 @@ cobertura de tema. Ids `<area>NN` na ordem das fontes (`meta.fontes`:
 Ginecologia 2025, Obstetrícia 2025, Ginecologia 2022, Obstetrícia 2022) e,
 dentro da fonte, pelo número da questão.
 
-## Fora do banco (alternativas em imagem)
+## Alternativas em imagem (fora até a sessão 7; no banco desde o lote 3, sessão 8)
 
 - Ginecologia 2022 nº 54 (POP-Q em quadros) e nº 55 (desenhos de cirurgias).
 - Ginecologia 2025 nº 45 (quatro ultrassonografias como alternativas).
+- Ginecologia 2023 nº 1, 11, 18, 27, 57 e 59 (ver a seção da sessão 6).
 
 ## A área de cada questão (mapa em `cadernos/<fonte>-areas.json`)
 
@@ -107,7 +108,7 @@ A prova do TEGO 2023 veio inteira do Guia da Aprovação TEGO 2024 do Estratégi
 - **Reprodução (`repro41`–`repro58`, 18)**: Ginecologia 2023 nº 8, 15, 20, 23, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 39, 41, 49, 52 — contracepção (critérios da OMS), SOP, hirsutismo, amenorreia, insuficiência ovariana, climatério, reprodução assistida, pessoa trans; a nº 41 (insensibilidade androgênica) está aqui, como a 2025 nº 56.
 - **Oncologia (`onco16`–`onco19`, 4)**: Ginecologia 2023 nº 17, 42, 50, 60.
 - **Mastologia (`masto14`–`masto20`, 7)**: Ginecologia 2023 nº 2, 3, 4, 5, 10, 16 e Obstetrícia 2023 nº 3.
-- **Fora (6)**: Ginecologia 2023 nº 1, 11, 18, 27, 57 e 59, com alternativas em imagem.
+- **Fora (6)**: Ginecologia 2023 nº 1, 11, 18, 27, 57 e 59, com alternativas em imagem (entraram no lote 3, sessão 8).
 
 Critério de área, o mesmo das sessões anteriores: contracepção, SOP, hirsutismo, climatério, amenorreia e pessoa trans em Reprodução; SUA, miomas, infecções, uroginecologia e cirurgia em Ginecologia; vacina do HPV e investigação do sangramento pós-menopausa em Oncologia; aborto legal em Obstetrícia. Quarenta e quatro questões trazem a imagem da banca (`figuras/banca/tego2023*`).
 
@@ -119,4 +120,14 @@ Decisão do usuário: antes de buscar outras provas, entra tudo o que as três e
 - **Obstetrícia (`obst111`–`obst175`, 65)**: Obstetrícia 2025 nº 3, 7, 14, 19, 29 e 56 (`obst111`–`obst116`) e Obstetrícia 2022 nº 1–57, 59 e 60 (`obst117`–`obst175`; a nº 58 já estava em Reprodução). Imprime como volume 3 (`caderno-obst-3.pdf`).
 - **Ginecologia (`gine76`–`gine79`, 4)**: Ginecologia 2022 nº 18 (pólipo endometrial, PALM-COEIN), 21 (candidíase × vaginose citolítica), 56 (sling de uretra média) e 58 (profilaxia das IST após violência sexual).
 
-Cada entrada leva `lote: 2`; o `montar.js` ordena por (lote, fonte, número), e as 282 questões anteriores mantêm os ids. Dezoito trazem a imagem da banca (Obstetrícia 2022 nº 10, 16, 19, 20, 22, 23, 24, 34, 35, 39, 43, 44, 51, 55, 56, 57 e 59, e Ginecologia 2022 nº 18). Com isso, as três edições estão inteiras no banco: 351 questões, fora as nove com alternativas em imagem.
+Cada entrada leva `lote: 2`; o `montar.js` ordena por (lote, fonte, número), e as 282 questões anteriores mantêm os ids. Dezoito trazem a imagem da banca (Obstetrícia 2022 nº 10, 16, 19, 20, 22, 23, 24, 34, 35, 39, 43, 44, 51, 55, 56, 57 e 59, e Ginecologia 2022 nº 18). Com isso, as três edições estavam inteiras no banco: 351 questões, fora as nove com alternativas em imagem.
+
+## Lote 3 — as alternativas em imagem (sessão 8, 2026-12-01 — 9 questões: Ginecologia 8 + Reprodução 1)
+
+Decisão do usuário ("do both", depois de conferir que todas as imagens da prova estão nas apostilas): entram as nove questões cujas alternativas são imagens, e as duas tabelas achatadas da Obstetrícia 2023 viram tabelas.
+
+- **Ginecologia (`gine80`–`gine87`, 8)**: Ginecologia 2025 nº 45 (endometrioma em vidro fosco, `gine80`), Ginecologia 2022 nº 54 (POP-Q da cúpula estádio III, `gine81`) e 55 (pessário na incontinência de esforço antes da gestação, `gine82`), Ginecologia 2023 nº 1 (mioma FIGO 6, `gine83`), 11 (FIGO 1 na histeroscopia, `gine84`), 18 (mioma parido, torção pela vagina, `gine85`), 57 (publicidade médica, Resolução CFM 1.974/2011, `gine86`) e 59 (portais da laparoscopia, `gine87`).
+- **Reprodução (`repro59`, 1)**: Ginecologia 2023 nº 27 (SIU de levonorgestrel na anemia falciforme com fluxo volumoso).
+- **Tabelas**: Obstetrícia 2023 nº 30 (`obst80`, metanálise da covid-19 na gestação) e nº 47 (`obst97`, titulações de VDRL por idade gestacional).
+
+Cada entrada leva `lote: 3` e `alternativasImagem` (os arquivos de `figuras/banca/`, de A a D; no guia de 2023 a grade é A C / B D). As 351 anteriores mantêm os ids. Agora as três edições estão inteiras: 360 de 360.

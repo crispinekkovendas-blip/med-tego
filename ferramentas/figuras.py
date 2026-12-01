@@ -385,6 +385,16 @@ CONSULTAS = {
   "gine77": ["Candida albicans", "vaginal candidiasis", "Candida albicans microscopy"],
   "gine78": ["midurethral sling", "tension-free vaginal tape", "female urethra anatomy"],
   "gine79": ["ceftriaxone", "benzathine penicillin", "azithromycin"],
+  # lote 3 (sessão 8): as alternativas em imagem
+  "gine80": ["endometrioma ultrasound", "ovarian endometrioma", "endometriosis ovary"],
+  "gine81": ["pelvic organ prolapse", "uterine prolapse", "vaginal vault prolapse"],
+  "gine82": ["incontinence pessary", "vaginal pessary", "pessary"],
+  "gine83": ["subserosal fibroid", "uterine fibroids laparoscopy", "uterine leiomyoma"],
+  "gine84": ["submucosal fibroid hysteroscopy", "hysteroscopy", "resectoscope"],
+  "gine85": ["prolapsed fibroid", "pedunculated fibroid", "submucosal leiomyoma"],
+  "gine86": ["smartphone social media", "Conselho Federal de Medicina", "physician smartphone"],
+  "gine87": ["laparoscopy trocar", "laparoscopic surgery", "laparoscopic tubal ligation"],
+  "repro59": ["levonorgestrel intrauterine system", "Mirena IUD", "hormonal IUD"],
 }
 
 MIN_LADO = 400

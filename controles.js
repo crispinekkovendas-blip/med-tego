@@ -44,6 +44,9 @@ const Q1 = banco.questoes[0], ID1 = Q1.id;
 const LETRAS = "ABCD";
 const OUTRA = LETRAS.split("").find(L => L !== LETRAS[Q1.correta]);               /* uma letra errada de Q1 */
 const IMG1 = (banco.questoes.find(q => q.imagemBanca) || {}).id;                 /* a primeira com imagem da banca */
+const ALT1 = (banco.questoes.find(q => q.alternativasImagem) || {}).id;          /* a primeira com alternativas em imagem */
+const TXT1 = (banco.questoes.find(q => q.texto) || {}).id;                       /* a primeira com texto de apoio */
+if (!ALT1 || !TXT1) throw new Error("o banco precisa de ao menos uma questão com alternativas em imagem e uma com texto de apoio");
 const REC1 = (banco.questoes.find(q => /<p>Nos recursos, a banca/.test(q.comentario)) || {}).id;
 const SEMREC = (banco.questoes.find(q => !/<p>Nos recursos, a banca/.test(q.comentario)) || {}).id;
 const MULTI = banco.meta.areas.filter(a => banco.questoes.some(q => q.area === a.id)).length > 1;   /* o índice só agrupa por área com mais de uma */
@@ -283,6 +286,21 @@ const controles = [
     txt: o => planta(o, "q.imagemBanca ? q.imagemBanca.map(im => figuraBanca(im)) : null,", "null,"), cita: /alguma ficha não traz a imagem da banca/ },
   { arquivo: "caderno/caderno.css", nome: "caderno.css: a imagem da banca sem limite de altura",
     txt: o => planta(o, "max-height: 70mm;", "max-height: none;"), cita: /limite de altura da imagem da banca/ },
+  /* --- alternativas em imagem e texto de apoio -------------------------- */
+  { nome: `alternativas em imagem: ${ALT1} ganha texto na alternativa A`,
+    txt: o => trocaItem(o, ALT1, "alternativas", 0, () => "xyzzy"), cita: /as alternativas de texto ficam vazias/ },
+  { nome: `alternativas em imagem: ${ALT1} perde alternativasImagem`,
+    txt: o => semCampo(o, ALT1, "alternativasImagem"), cita: /alternativa vazia/ },
+  { nome: `alternativas em imagem: ${ALT1} repete a imagem da A na B`,
+    txt: o => trocaCampo(o, ALT1, "alternativasImagem", v => v.map((im, k) => k === 1 ? v[0] : im)), cita: /alternativasImagem repete uma imagem/ },
+  { nome: `alternativas em imagem: a C de ${ALT1} aponta para a imagem de ${IMG1}`,
+    txt: o => trocaCampo(o, ALT1, "alternativasImagem", v => v.map((im, k) => k === 2 ? Object.assign({}, im, { src: banco.questoes.find(q => q.id === IMG1).imagemBanca[0].src }) : im)), cita: /alternativasImagem\.src precisa ser/ },
+  { arquivo: "app.js", nome: "app: as alternativas em imagem saem como texto vazio",
+    txt: o => planta(o, 'if (!q.alternativasImagem) return h("span", { html: txt });', 'return h("span", { html: txt });'), cita: /as alternativas em imagem não saem/ },
+  { arquivo: "caderno/caderno.js", nome: "caderno: o gabarito da alternativa em imagem sai sem a imagem",
+    txt: o => planta(o, 'q.alternativasImagem ? h("span", { class: "alt-certa" }, altImg(q, q.correta)) : ', ""), cita: /alternativas em imagem não traz/ },
+  { nome: `texto de apoio: um número trocado na tabela de ${TXT1}`,
+    txt: o => trocaCampo(o, TXT1, "texto", s => s.replace(/<td>(\d+)<\/td>/, (m, d) => `<td>${Number(d) + 1}</td>`)), cita: /trecho do texto de apoio não está no caderno/ },
   /* --- recursos ----------------------------------------------------------- */
   ...(REC1 ? [{ nome: `recursos: ${REC1} perde o parágrafo "Nos recursos, a banca"`,
     txt: o => trocaCampo(o, REC1, "comentario", s => s.replace(/<p>Nos recursos, a banca[\s\S]*?<\/p>\s*$/, "")), cita: /a banca respondeu recursos nessa questão/ }] : []),

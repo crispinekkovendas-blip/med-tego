@@ -355,3 +355,12 @@ Toda imagem vem do Wikimedia Commons sob CC0, domínio público, CC BY ou CC BY-
 | gine77 | figuras/gine77.jpg | [File:Candida albicans from a vaginal swab.jpg](https://commons.wikimedia.org/wiki/File:Candida_albicans_from_a_vaginal_swab.jpg) | Dr Graham Beards | CC BY-SA 4.0 | 1400×1330, 171 KB |
 | gine78 | figuras/gine78.jpg | [File:Female and Male Urethra.jpg](https://commons.wikimedia.org/wiki/File:Female_and_Male_Urethra.jpg) | OpenStax College | CC BY 3.0 | 1013×1338, 256 KB |
 | gine79 | figuras/gine79.jpg | [File:Ceftriaxone rocephine im.jpg](https://commons.wikimedia.org/wiki/File:Ceftriaxone_rocephine_im.jpg) | Grook Da Oger | CC BY-SA 3.0 | 1335×1200, 248 KB |
+| gine80 | figuras/gine80.jpg | [File:Endometrioma.jpg](https://commons.wikimedia.org/wiki/File:Endometrioma.jpg) | Mikael Häggström | CC0 | 645×524, 48 KB |
+| gine81 | figuras/gine81.jpg | [File:Prolapsus positions HAS.jpg](https://commons.wikimedia.org/wiki/File:Prolapsus_positions_HAS.jpg) | HAS | Public domain | 1200×600, 58 KB |
+| gine82 | figuras/gine82.jpg | [File:Pessaries.JPG](https://commons.wikimedia.org/wiki/File:Pessaries.JPG) | Huckfinne | Public domain | 1400×1050, 189 KB |
+| gine83 | figuras/gine83.jpg | [File:Sub-serosal uterine fibroid.jpg](https://commons.wikimedia.org/wiki/File:Sub-serosal_uterine_fibroid.jpg) | Narraburra | CC0 | 1400×933, 145 KB |
+| gine84 | figuras/gine84.jpg | [File:Myoma.jpg](https://commons.wikimedia.org/wiki/File:Myoma.jpg) | Hic et nunc | Public domain | 768×576, 47 KB |
+| gine85 | figuras/gine85.jpg | [File:Uterine fibroids.png](https://commons.wikimedia.org/wiki/File:Uterine_fibroids.png) | Hic et nunc | CC BY-SA 3.0 | 923×949, 61 KB |
+| gine86 | figuras/gine86.jpg | [File:Sede do Conselho Federal de Medicina (51687738675).jpg](https://commons.wikimedia.org/wiki/File:Sede_do_Conselho_Federal_de_Medicina_(51687738675).jpg) | CFM Conselho Federal de Medicina | CC BY 2.0 | 1400×933, 204 KB |
+| gine87 | figuras/gine87.jpg | [File:Blausen 0602 Laparoscopy 02.png](https://commons.wikimedia.org/wiki/File:Blausen_0602_Laparoscopy_02.png) | BruceBlaus. When using this image in external sources it can be cited as: Blaus | CC BY 3.0 | 1400×1400, 174 KB |
+| repro59 | figuras/repro59.jpg | [File:Mirena IUD - Roe Becken ap.jpg](https://commons.wikimedia.org/wiki/File:Mirena_IUD_-_Roe_Becken_ap.jpg) | Hellerhoff | CC BY-SA 3.0 | 1400×1130, 185 KB |

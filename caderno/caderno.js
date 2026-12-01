@@ -183,6 +183,10 @@
   const figuraBanca = im => h("figure", { class: "banca" },
     h("img", { src: "../" + im.src, width: im.w, height: im.h, alt: "Imagem da prova" }),
     h("figcaption", null, im.credito));
+  /* alternativa em imagem (alternativasImagem): a imagem da prova no lugar do texto, e de novo,
+     pequena, ao lado do gabarito */
+  const altImg = (q, i) => { const im = q.alternativasImagem[i]; return h("img", { src: "../" + im.src, width: im.w, height: im.h, alt: `Alternativa ${LETRAS[i]}: imagem da prova` }); };
+  const altTxt = (q, i, a) => q.alternativasImagem ? h("span", { class: "txt alt-img" }, altImg(q, i)) : h("span", { class: "txt", html: a });
   /* --- a faixa dos vídeos: três QR codes com os links curtos do site --------
      q = vídeo da questão, m = vídeo da matéria, mais = busca no YouTube pelo
      tema. A url é só o id: quem redireciona é a página /v/ (videos.json), por
@@ -210,10 +214,11 @@
       apoio,
       h("p", { class: "enunciado", html: q.enunciado }),
       q.imagemBanca ? q.imagemBanca.map(im => figuraBanca(im)) : null,
-      h("ol", { class: "alts" }, q.alternativas.map((a, i) => h("li", { class: i === q.correta ? "certa" : "" },
-        h("span", { class: "bolha", "aria-hidden": "true" }), h("span", { class: "letra" }, LETRAS[i]), h("span", { class: "txt", html: a })))),
+      h("ol", { class: "alts" + (q.alternativasImagem ? " em-imagem" : "") }, q.alternativas.map((a, i) => h("li", { class: i === q.correta ? "certa" : "" },
+        h("span", { class: "bolha", "aria-hidden": "true" }), h("span", { class: "letra" }, LETRAS[i]), altTxt(q, i, a)))),
+      q.alternativasImagem ? h("p", { class: "credito-alts" }, "Alternativas: " + q.alternativasImagem[0].credito.replace(/^Imagem da prova/, "imagens da prova")) : null,
       h("div", { class: "comentario", "data-id": q.id, "data-letra": letra },
-        h("div", { class: "gab" }, h("span", { class: "rot" }, "Gabarito"), h("span", { class: "letrao" }, letra), h("span", { class: "alt-certa", html: q.alternativas[q.correta] })),
+        h("div", { class: "gab" }, h("span", { class: "rot" }, "Gabarito"), h("span", { class: "letrao" }, letra), q.alternativasImagem ? h("span", { class: "alt-certa" }, altImg(q, q.correta)) : h("span", { class: "alt-certa", html: q.alternativas[q.correta] })),
         h("div", { class: "texto-comentario", html: q.comentario }),
         /* a figura: caminho relativo a caderno/, com largura e altura (a
            medida da ficha precisa do tamanho antes de a imagem carregar) */
