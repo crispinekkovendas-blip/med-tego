@@ -2,8 +2,9 @@
    com as imagens do caderno em figuras/banca/), o gabarito oficial
    e o que foi escrito à mão (entrada/<area>.js e, se houver, a mini-aula
    "Sobre a matéria" de materia/<area>.js, chave "fonte#numero"). Ids por área, na ordem de
-   meta.areas; dentro da área, na ordem de meta.fontes e depois pelo número
-   da questão na prova. Aborta em qualquer inconsistência — banco.js só
+   meta.areas; dentro da área, pelo lote (1 se a entrada não diz; o lote 2 são
+   as questões que entraram depois que os ids do lote 1 já estavam publicados),
+   depois na ordem de meta.fontes e pelo número da questão na prova. Aborta em qualquer inconsistência — banco.js só
    existe se tudo bateu. Roda: `node ferramentas/montar.js` */
 const fs = require("fs"), path = require("path");
 const RAIZ = path.join(__dirname, "..");
@@ -29,7 +30,10 @@ for (const a of meta.areas) {
      são chaveados por id — na Reprodução, o bloco de Obstetrícia 2025 escrito
      depois do de Ginecologia 2022 deslocou figura e legenda de 20 questões. */
   const antes = entradas.map(e => e.fonte + "#" + e.numero);
-  entradas.sort((x, y) => (ordemFonte[x.fonte] - ordemFonte[y.fonte]) || (x.numero - y.numero));
+  /* o lote vem antes da fonte: as 69 da reserva (2025 e 2022, lote 2) entram depois das de 2023 sem renumerá-las */
+  const lote = e => e.lote === undefined ? 1 : e.lote;
+  for (const e of entradas) if (!Number.isInteger(lote(e)) || lote(e) < 1) throw new Error(`entrada/${a.id}.js ${e.fonte}#${e.numero}: lote inválido (${e.lote})`);
+  entradas.sort((x, y) => (lote(x) - lote(y)) || (ordemFonte[x.fonte] - ordemFonte[y.fonte]) || (x.numero - y.numero));
   const foraDeOrdem = antes.findIndex((c, i) => c !== entradas[i].fonte + "#" + entradas[i].numero);
   if (foraDeOrdem >= 0) {
     throw new Error(`entrada/${a.id}.js fora da ordem de meta.fontes a partir de ${antes[foraDeOrdem]} ` +
@@ -58,6 +62,7 @@ for (const a of meta.areas) {
     if (!Array.isArray(e.referencias) || !e.referencias.length) throw new Error(`${onde}: falta referencias`);
     const fonte = meta.fontes.find(f => f.id === e.fonte);
     const obj = { id: a.id + String(i + 1).padStart(2, "0"), area: a.id, tema: e.tema, fonte: e.fonte, edicao: fonte.edicao, numero: e.numero };
+    if (lote(e) > 1) obj.lote = lote(e);
     if (q.texto) obj.texto = q.texto;       /* texto compartilhado, vindo do caderno */
     if (e.texto) obj.texto = e.texto;       /* ou escrito à mão (tabela em HTML) */
     /* imagem da banca: a questão que no caderno depende de figura traz a(s)

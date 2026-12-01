@@ -35,7 +35,7 @@ Guia 2024 do Estratégia, cadernos da área do candidato, ou outra).
 
 A prova de Obstetrícia de 2025 tem 56 questões obstétricas (as outras quatro
 são de Mastologia — 8 e 21 —, Oncologia — 11 — e Reprodução — 41). Pela regra
-"edição mais nova primeiro", as 50 vêm todas de 2025; ficaram de fora seis que
+"edição mais nova primeiro", as 50 vêm todas de 2025; ficaram de fora (até o lote 2, sessão 7) seis que
 repetiam um tema já coberto por outra questão da mesma prova:
 
 - 3 (fórceps de Simpson que falha — o parto instrumental está nas 9 e 55);
@@ -102,7 +102,7 @@ Todas as questões de mama das quatro provas, na ordem de `meta.fontes`: Ginecol
 
 A prova do TEGO 2023 veio inteira do Guia da Aprovação TEGO 2024 do Estratégia MED (`tego2024-guia-estrategia.pdf`, pp. 5–48; gabarito pp. 49–50), extraída como `tego2023g` e `tego2023o` (ver `cadernos/FONTES.md`). Entrou **tudo o que é aproveitável**, sem seleção por tema, porque o alvo de 250 questões pedia a edição inteira; as duas fontes ficam no fim de `meta.fontes` para não renumerar os ids anteriores.
 
-- **Obstetrícia (`obst51`–`obst110`, 60)**: Ginecologia 2023 nº 36 (aborto legal na adolescente) e a Obstetrícia 2023 nº 1–2 e 4–60 (a nº 3, abscesso mamário puerperal, foi para Mastologia). A Obstetrícia imprime em dois volumes (1–50 e 51–110).
+- **Obstetrícia (`obst51`–`obst110`, 60)**: Ginecologia 2023 nº 36 (aborto legal na adolescente) e a Obstetrícia 2023 nº 1–2 e 4–60 (a nº 3, abscesso mamário puerperal, foi para Mastologia). A Obstetrícia imprime em volumes (1–50 e 51–110; desde o lote 2, também 111–175).
 - **Ginecologia (`gine51`–`gine75`, 25)**: Ginecologia 2023 nº 6, 7, 9, 12, 13, 14, 19, 21, 22, 24, 37, 38, 40, 43, 44, 45, 46, 47, 48, 51, 53, 54, 55, 56, 58 — sangramento, infecções, uroginecologia, cirurgia e dor pélvica.
 - **Reprodução (`repro41`–`repro58`, 18)**: Ginecologia 2023 nº 8, 15, 20, 23, 25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 39, 41, 49, 52 — contracepção (critérios da OMS), SOP, hirsutismo, amenorreia, insuficiência ovariana, climatério, reprodução assistida, pessoa trans; a nº 41 (insensibilidade androgênica) está aqui, como a 2025 nº 56.
 - **Oncologia (`onco16`–`onco19`, 4)**: Ginecologia 2023 nº 17, 42, 50, 60.
@@ -110,3 +110,13 @@ A prova do TEGO 2023 veio inteira do Guia da Aprovação TEGO 2024 do Estratégi
 - **Fora (6)**: Ginecologia 2023 nº 1, 11, 18, 27, 57 e 59, com alternativas em imagem.
 
 Critério de área, o mesmo das sessões anteriores: contracepção, SOP, hirsutismo, climatério, amenorreia e pessoa trans em Reprodução; SUA, miomas, infecções, uroginecologia e cirurgia em Ginecologia; vacina do HPV e investigação do sangramento pós-menopausa em Oncologia; aborto legal em Obstetrícia. Quarenta e quatro questões trazem a imagem da banca (`figuras/banca/tego2023*`).
+
+
+## Lote 2 — a reserva (sessão 7, 2026-11-30 — 69 questões: Obstetrícia 65 + Ginecologia 4)
+
+Decisão do usuário: antes de buscar outras provas, entra tudo o que as três edições ainda tinham de aproveitável — as questões que as seleções das sessões 1 e 2 deixaram de fora por repetir tema e a Obstetrícia 2022 inteira, que nunca tinha entrado.
+
+- **Obstetrícia (`obst111`–`obst175`, 65)**: Obstetrícia 2025 nº 3, 7, 14, 19, 29 e 56 (`obst111`–`obst116`) e Obstetrícia 2022 nº 1–57, 59 e 60 (`obst117`–`obst175`; a nº 58 já estava em Reprodução). Imprime como volume 3 (`caderno-obst-3.pdf`).
+- **Ginecologia (`gine76`–`gine79`, 4)**: Ginecologia 2022 nº 18 (pólipo endometrial, PALM-COEIN), 21 (candidíase × vaginose citolítica), 56 (sling de uretra média) e 58 (profilaxia das IST após violência sexual).
+
+Cada entrada leva `lote: 2`; o `montar.js` ordena por (lote, fonte, número), e as 282 questões anteriores mantêm os ids. Dezoito trazem a imagem da banca (Obstetrícia 2022 nº 10, 16, 19, 20, 22, 23, 24, 34, 35, 39, 43, 44, 51, 55, 56, 57 e 59, e Ginecologia 2022 nº 18). Com isso, as três edições estão inteiras no banco: 351 questões, fora as nove com alternativas em imagem.

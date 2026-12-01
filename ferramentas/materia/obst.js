@@ -4509,4 +4509,2605 @@ module.exports = {
 </ol>
 `,
 
+/* --- Lote 2 (sessão 7, 2026-11-30): Obstetrícia 2025 (reserva) e Obstetrícia 2022 → obst111–obst175 ---------------- */
+"tego2025o#3": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a falha da prova de tração no parto vaginal operatório.</li>
+<li>Explicar por que não se troca de instrumento depois da falha.</li>
+<li>Preparar a cesariana com cabeça impactada e as manobras de desimpactação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Prova de tração</dt>
+<dd>Tentativa de extração com o instrumento bem aplicado; a falha é a ausência de descida progressiva a cada tração.</dd>
+<dt>Instrumentos sequenciais</dt>
+<dd>Uso de um segundo instrumento depois da falha do primeiro; soma lesões fetais, como hemorragia intracraniana.</dd>
+<dt>Cabeça impactada</dt>
+<dd>Polo cefálico profundamente insinuado na pelve, difícil de elevar na cesariana do período expulsivo.</dd>
+<dt>Manobras de desimpactação</dt>
+<dd>Elevação da cabeça pela vagina por um auxiliar, extração pelos pés (pélvica reversa) ou dispositivo de elevação.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O parto vaginal operatório exige condições: dilatação total, bolsa rota, cabeça insinuada, variedade de posição conhecida, bexiga vazia, analgesia e um operador treinado. Mesmo assim, ele pode falhar. A regra é a <strong>descida a cada tração</strong>: sem progresso em três trações bem feitas, ou com o instrumento escapando, o procedimento é abandonado.</p>
+<p>Depois da falha do fórceps, <strong>não se tenta outro instrumento</strong>. O vácuo depois do fórceps, ou outro fórceps de rotação, aumenta a hemorragia intracraniana, o céfalo-hematoma e as lesões do plexo braquial, sem ganho real de sucesso. A conduta é a <strong>cesariana</strong>.</p>
+<p>Essa cesariana é das mais difíceis: a cabeça está baixa e impactada, o segmento é fino e as extensões da histerotomia são comuns. A equipe se prepara antes da incisão, com um auxiliar pronto para elevar a cabeça pela vagina, a opção de extrair o feto pelos pés e o tocolítico para relaxar o útero.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de qualquer parto instrumental, combine com a equipe o plano de saída. Se a tração falhar, a sala de cesariana e o auxiliar para a desimpactação já devem estar prontos.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Condições do parto instrumental conferidas antes de aplicar o instrumento.</li>
+<li>Falha da prova de tração: sem descida em três trações ou instrumento que escapa.</li>
+<li>Não trocar de instrumento: o uso sequencial soma lesões fetais.</li>
+<li>Cesariana com a cabeça impactada: auxiliar para elevar a cabeça, extração pelos pés, tocólise.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta depois da falha do fórceps de Simpson? <details><summary>Resposta</summary>Cesariana, preparada para as manobras de desimpactação da cabeça.</details></li>
+<li>Por que não se aplica o vácuo depois do fórceps? <details><summary>Resposta</summary>Porque o uso sequencial aumenta a hemorragia intracraniana e outras lesões fetais.</details></li>
+</ol>
+`,
+
+"tego2025o#7": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Interpretar a variação de peso no primeiro trimestre.</li>
+<li>Aplicar as metas de ganho de peso pelo IMC pré-gestacional.</li>
+<li>Diferenciar a perda fisiológica da que pede investigação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>IMC pré-gestacional</dt>
+<dd>Peso dividido pela altura ao quadrado antes da gestação; define a meta de ganho de peso.</dd>
+<dt>Eutrofia</dt>
+<dd>IMC entre 18,5 e 24,9 kg/m²; meta de ganho total de 11,5 a 16 kg.</dd>
+<dt>Ganho no primeiro trimestre</dt>
+<dd>Pequeno, de 0,5 a 2 kg; pode haver estabilidade ou discreta perda.</dd>
+<dt>Hiperêmese gravídica</dt>
+<dd>Vômitos com perda de mais de 5% do peso, desidratação e distúrbios eletrolíticos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O ganho de peso da gestação se concentra no segundo e no terceiro trimestres. No primeiro, as náuseas, a mudança de apetite e a aversão a alimentos fazem com que muitas gestantes mantenham o peso ou percam um pouco. As necessidades calóricas adicionais nessa fase são mínimas.</p>
+<p>A avaliação usa o <strong>IMC pré-gestacional</strong>. A gestante eutrófica deve ganhar de 11,5 a 16 kg no total, e uma perda de 1 kg no primeiro trimestre, <strong>sem sintomas</strong>, é compatível com a fisiologia. Não há indicação de dieta especial, de aumento forçado de calorias nem de suplementos além do ácido fólico.</p>
+<p>A perda que preocupa é a que vem com vômitos persistentes, desidratação ou perda acima de 5% do peso, sugerindo hiperêmese, ou a que continua no segundo trimestre. Nesses casos investiga-se a causa e acompanha-se o crescimento fetal.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de prescrever, pergunte o IMC de partida e os sintomas. Uma pequena perda no primeiro trimestre, numa mulher eutrófica e assintomática, pede apenas orientação e tranquilização.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Primeiro trimestre: ganho pequeno, estabilidade ou discreta perda.</li>
+<li>Eutrófica: ganho total de 11,5 a 16 kg ao longo da gestação.</li>
+<li>Perda de 1 kg sem sintomas: normal; orientar e acompanhar.</li>
+<li>Perda acima de 5% com vômitos: pensar em hiperêmese.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o ganho de peso recomendado para a gestante eutrófica? <details><summary>Resposta</summary>De 11,5 a 16 kg na gestação inteira.</details></li>
+<li>Quando a perda de peso no primeiro trimestre pede investigação? <details><summary>Resposta</summary>Quando passa de 5% do peso ou vem com vômitos persistentes e desidratação.</details></li>
+</ol>
+`,
+
+"tego2025o#14": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Explicar as alterações metabólicas causadas pelos vômitos persistentes.</li>
+<li>Reconhecer a alcalose hipoclorêmica, a hipocalemia e a cetose.</li>
+<li>Planejar a reposição hidroeletrolítica na hiperêmese.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Alcalose metabólica hipoclorêmica</dt>
+<dd>Perda de ácido clorídrico pelo vômito, com bicarbonato alto e cloro baixo.</dd>
+<dt>Hipocalemia</dt>
+<dd>Potássio baixo pela perda gástrica e, sobretudo, renal, estimulada pela aldosterona na hipovolemia.</dd>
+<dt>Cetose</dt>
+<dd>Produção de corpos cetônicos pelo jejum prolongado; aparece na urina.</dd>
+<dt>Encefalopatia de Wernicke</dt>
+<dd>Lesão neurológica pela falta de tiamina, precipitada pela glicose sem reposição de vitamina B1.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O vômito retira do corpo o suco gástrico, rico em ácido clorídrico. A perda de hidrogênio e de cloro gera a <strong>alcalose metabólica hipoclorêmica</strong>. A hipovolemia ativa a aldosterona, que retém sódio e elimina potássio pelo rim: daí a <strong>hipocalemia</strong>, que também mantém a alcalose.</p>
+<p>Sem comer, a gestante usa gordura como fonte de energia, e o fígado produz corpos cetônicos: a <strong>cetonúria</strong> é marca da hiperêmese. A desidratação concentra o sangue e pode elevar ureia, creatinina e transaminases, e o hCG alto pode suprimir o TSH, sem hipertireoidismo verdadeiro.</p>
+<p>O tratamento corrige o volume com solução salina, repõe potássio e magnésio pelos exames, dá antiemético venoso e <strong>tiamina antes da glicose</strong>. Perda de peso acima de 5%, desidratação e distúrbios eletrolíticos indicam internação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na gestante que vomita há dias, peça gasometria ou bicarbonato, eletrólitos e cetonúria. O padrão esperado é alcalose com cloro e potássio baixos; acidose sugere outra causa ou gravidade maior.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Vômito: perda de ácido e cloro, alcalose metabólica hipoclorêmica.</li>
+<li>Hipovolemia e aldosterona: perda renal de potássio, hipocalemia.</li>
+<li>Jejum: cetose e cetonúria.</li>
+<li>Tratar com soro salino, potássio, antiemético e tiamina antes da glicose.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual distúrbio ácido-básico é típico da hiperêmese? <details><summary>Resposta</summary>Alcalose metabólica hipoclorêmica, com hipocalemia.</details></li>
+<li>Por que a tiamina vem antes da glicose? <details><summary>Resposta</summary>Porque a glicose sem tiamina pode precipitar a encefalopatia de Wernicke.</details></li>
+</ol>
+`,
+
+"tego2025o#19": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a síndrome de dumping na gestante com bypass gástrico.</li>
+<li>Diferenciar o dumping precoce das complicações cirúrgicas.</li>
+<li>Orientar as medidas dietéticas e evitar a curva glicêmica com glicose.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Dumping precoce</dt>
+<dd>Sintomas 15 a 30 minutos após a refeição, pela chegada rápida de alimento hiperosmolar ao intestino.</dd>
+<dt>Dumping tardio</dt>
+<dd>Hipoglicemia reativa de 1 a 3 horas após carboidratos, pelo pico exagerado de insulina.</dd>
+<dt>Bypass em Y de Roux</dt>
+<dd>Cirurgia que exclui a maior parte do estômago e o duodeno do trânsito alimentar.</dd>
+<dt>Hérnia interna</dt>
+<dd>Complicação do bypass com dor intensa e risco de isquemia; piora com o útero gravídico.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>No bypass gástrico, o alimento passa rapidamente da pequena bolsa gástrica para o jejuno. Os açúcares simples puxam água para a luz intestinal e liberam hormônios intestinais: surgem <strong>cólica, náusea, diarreia, sudorese, taquicardia e tontura</strong> cerca de 30 minutos depois de comer. É o <strong>dumping precoce</strong>.</p>
+<p>O tratamento é dietético: <strong>refeições pequenas e frequentes</strong>, líquidos longe das refeições, menos carboidratos simples e mais proteínas e fibras. Na gestante, a curva com 75 g de glicose para o diabetes gestacional é evitada, porque provoca dumping; usa-se a glicemia capilar.</p>
+<p>A dor abdominal da gestante bariátrica exige afastar a <strong>hérnia interna</strong> e a obstrução, que dão dor intensa e contínua, vômitos e piora progressiva, e são emergências cirúrgicas. A úlcera marginal dá dor epigástrica e sangramento.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na gestante com bypass, sintomas que surgem logo após comer e melhoram sozinhos sugerem dumping. Dor contínua e intensa, sem relação com a refeição, sugere hérnia interna e pede avaliação cirúrgica.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Dumping precoce: cólica, diarreia e sudorese 30 minutos após comer.</li>
+<li>Dieta fracionada, líquidos fora das refeições, menos açúcar simples.</li>
+<li>Rastreio do diabetes gestacional sem a sobrecarga de 75 g de glicose.</li>
+<li>Dor contínua e intensa: afastar hérnia interna e obstrução.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o tratamento do dumping precoce na gestante? <details><summary>Resposta</summary>Fracionar as refeições, separar os líquidos e reduzir os carboidratos simples.</details></li>
+<li>Por que evitar o TOTG com 75 g na gestante bariátrica? <details><summary>Resposta</summary>Porque a sobrecarga de glicose provoca dumping e hipoglicemia reativa.</details></li>
+</ol>
+`,
+
+"tego2025o#29": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Decidir quando tratar as parasitoses intestinais na gestação.</li>
+<li>Escolher o antiparasitário seguro e o momento do tratamento.</li>
+<li>Reconhecer as drogas evitadas na gestante.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Ascaridíase</dt>
+<dd>Infecção pelo Ascaris lumbricoides; geralmente assintomática, pode obstruir o intestino ou as vias biliares.</dd>
+<dt>Mebendazol</dt>
+<dd>Benzimidazol de baixa absorção; 100 mg duas vezes ao dia por três dias, após o primeiro trimestre.</dd>
+<dt>Organogênese</dt>
+<dd>Período de formação dos órgãos, nas primeiras 10 a 12 semanas, em que se evitam medicamentos não essenciais.</dd>
+<dt>Ivermectina</dt>
+<dd>Antiparasitário com poucos dados na gestação; não é a primeira escolha.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As parasitoses intestinais são comuns no pré-natal, sobretudo onde o saneamento é precário. A gestante assintomática com <strong>Ascaris</strong> no exame de fezes deve ser tratada, porque a infestação compete por nutrientes, piora a anemia e pode causar obstrução intestinal ou biliar.</p>
+<p>O tratamento é adiado para <strong>depois do primeiro trimestre</strong>, quando a organogênese terminou. A droga de escolha é o <strong>mebendazol</strong>, 100 mg de 12 em 12 horas por três dias, pouco absorvido e com experiência acumulada na gestação. O albendazol em dose única é uma opção aceita depois do primeiro trimestre.</p>
+<p>O tiabendazol tem muitos efeitos adversos e não se usa em qualquer idade gestacional. O metronidazol trata protozoários, como a giárdia, e não os helmintos. A ivermectina tem poucos dados de segurança na gestação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Com exame de fezes positivo no primeiro trimestre e sem sintomas, programe o tratamento para depois de 12 a 14 semanas e reforce a higiene das mãos e dos alimentos.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Ascaridíase na gestante: tratar, mesmo sem sintomas.</li>
+<li>Momento: depois do primeiro trimestre.</li>
+<li>Droga: mebendazol 100 mg de 12/12 h por três dias.</li>
+<li>Metronidazol é para protozoários; tiabendazol e ivermectina são evitados.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o esquema de mebendazol para ascaridíase? <details><summary>Resposta</summary>100 mg de 12 em 12 horas por três dias.</details></li>
+<li>Quando tratar a parasitose da gestante assintomática? <details><summary>Resposta</summary>Depois do primeiro trimestre, terminada a organogênese.</details></li>
+</ol>
+`,
+
+"tego2025o#56": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a iminência de eclâmpsia no puerpério.</li>
+<li>Indicar o sulfato de magnésio como prioridade.</li>
+<li>Controlar a crise hipertensiva com as drogas adequadas.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Iminência de eclâmpsia</dt>
+<dd>Sinais de irritação do sistema nervoso: cefaleia intensa, escotomas, dor epigástrica, hiper-reflexia.</dd>
+<dt>Sulfato de magnésio</dt>
+<dd>Droga de escolha para prevenir e tratar a convulsão; ataque de 4 a 6 g e manutenção de 1 a 2 g/h.</dd>
+<dt>Pré-eclâmpsia pós-parto</dt>
+<dd>Pode surgir ou piorar até seis semanas depois do parto, sobretudo nos primeiros dias.</dd>
+<dt>Crise hipertensiva</dt>
+<dd>PA sistólica de 160 ou mais, ou diastólica de 110 ou mais; tratar em até 30 a 60 minutos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O parto não encerra a pré-eclâmpsia. Nos primeiros dias do puerpério, a pressão costuma subir com a volta do líquido extravascular, e a convulsão pode acontecer. <strong>Cefaleia intensa e escotomas</strong> com pressão muito alta são sinais de <strong>iminência de eclâmpsia</strong>.</p>
+<p>A prioridade é o <strong>sulfato de magnésio</strong>, que previne a convulsão melhor que qualquer outra droga. A dose de ataque é seguida da manutenção por 24 horas, com vigilância do reflexo patelar, da diurese e da frequência respiratória. O gluconato de cálcio fica à mão para a intoxicação.</p>
+<p>A pressão é tratada junto, com hidralazina venosa, nifedipina oral de liberação imediata ou labetalol. A nifedipina sublingual é proscrita pela queda brusca e imprevisível da pressão. O diazepam não previne a convulsão como o magnésio, e o nitroprussiato fica para a hipertensão refratária em terapia intensiva.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Puérpera com pré-eclâmpsia que se queixa de cefaleia ou de alteração visual: comece o magnésio e trate a pressão. Não atribua os sintomas ao cansaço ou à anestesia sem afastar a eclâmpsia iminente.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>A pré-eclâmpsia pode piorar nos primeiros dias pós-parto.</li>
+<li>Cefaleia e escotomas com PA alta: iminência de eclâmpsia.</li>
+<li>Sulfato de magnésio primeiro; anti-hipertensivo de ação rápida junto.</li>
+<li>Nifedipina sublingual proscrita; diazepam inferior ao magnésio.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta inicial na iminência de eclâmpsia pós-parto? <details><summary>Resposta</summary>Sulfato de magnésio, com controle da pressão por droga de ação rápida.</details></li>
+<li>Por que a nifedipina sublingual é proscrita? <details><summary>Resposta</summary>Porque causa queda brusca e imprevisível da pressão.</details></li>
+</ol>
+`,
+
+"tego2022o#1": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever o mecanismo das trocas gasosas na placenta.</li>
+<li>Explicar o papel da hemoglobina fetal e do efeito Bohr duplo.</li>
+<li>Identificar a camada placentária onde a troca acontece.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Difusão simples</dt>
+<dd>Passagem passiva de moléculas a favor do gradiente de concentração ou de pressão parcial.</dd>
+<dt>Hemoglobina fetal</dt>
+<dd>Hemoglobina com maior afinidade pelo oxigênio que a do adulto, por se ligar menos ao 2,3-DPG.</dd>
+<dt>Sinciciotrofoblasto</dt>
+<dd>Camada externa e contínua das vilosidades, em contato com o sangue materno; local da troca.</dd>
+<dt>Efeito Bohr duplo</dt>
+<dd>O CO2 que passa ao lado materno acidifica o sangue materno e facilita a liberação de oxigênio ao feto.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O oxigênio e o dióxido de carbono atravessam a placenta por <strong>difusão simples</strong>, sem gasto de energia. O que determina a velocidade da troca é a diferença de <strong>pressão parcial</strong> entre o sangue materno do espaço interviloso e o sangue fetal das vilosidades, e o fluxo de sangue dos dois lados.</p>
+<p>A pressão parcial de oxigênio do feto é baixa, mas ele transporta bem o oxigênio porque a <strong>hemoglobina fetal</strong> tem maior afinidade por ele e porque o feto tem mais hemoglobina. O CO2 passa do feto para a mãe com facilidade, e a hiperventilação materna mantém a pressão de CO2 materna baixa, o que amplia o gradiente.</p>
+<p>A barreira é fina no fim da gestação: o <strong>sinciciotrofoblasto</strong>, a membrana basal e o endotélio do capilar fetal. O citotrofoblasto se torna descontínuo no terceiro trimestre e não é o local principal da troca.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Tudo que reduz o fluxo no espaço interviloso, como a hipotensão materna, as contrações excessivas e a insuficiência placentária, reduz a oxigenação fetal. Por isso o decúbito lateral e a correção da hipotensão melhoram traçados alterados.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Oxigênio e CO2: difusão simples, sem transporte ativo.</li>
+<li>Determinantes: gradiente de pressão parcial, fluxo e afinidade da hemoglobina.</li>
+<li>Hemoglobina fetal com maior afinidade pelo oxigênio.</li>
+<li>Troca no sinciciotrofoblasto, numa barreira que afina com a gestação.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Como o oxigênio atravessa a placenta? <details><summary>Resposta</summary>Por difusão simples, a favor do gradiente de pressão parcial.</details></li>
+<li>Por que a hemoglobina fetal capta bem o oxigênio? <details><summary>Resposta</summary>Porque tem maior afinidade por ele, ligando-se menos ao 2,3-DPG.</details></li>
+</ol>
+`,
+
+"tego2022o#2": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever o trajeto do sangue oxigenado na circulação fetal.</li>
+<li>Explicar a função do ducto venoso, do forame oval e do ducto arterioso.</li>
+<li>Relacionar os shunts com o Doppler fetal.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Ducto venoso</dt>
+<dd>Desvia parte do sangue da veia umbilical para a veia cava inferior, poupando o fígado.</dd>
+<dt>Forame oval</dt>
+<dd>Comunicação entre os átrios que leva o sangue mais oxigenado do átrio direito ao esquerdo.</dd>
+<dt>Ducto arterioso</dt>
+<dd>Une o tronco pulmonar à aorta descendente, desviando o sangue dos pulmões.</dd>
+<dt>Crista dividens</dt>
+<dd>Borda do septo atrial que separa o fluxo da cava inferior, dirigindo o sangue oxigenado ao forame oval.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O sangue oxigenado chega ao feto pela <strong>veia umbilical</strong>. Parte dele atravessa o fígado e parte passa pelo <strong>ducto venoso</strong> direto para a veia cava inferior, num jato rápido que entra no átrio direito.</p>
+<p>No átrio direito, esse jato é dirigido pela crista dividens ao <strong>forame oval</strong> e chega ao átrio esquerdo, ao ventrículo esquerdo e à aorta ascendente. Assim, o sangue mais oxigenado vai às <strong>coronárias e às carótidas</strong>, ao coração e ao cérebro. É o forame oval que garante essa preferência.</p>
+<p>O sangue menos oxigenado da cava superior segue para o ventrículo direito e o tronco pulmonar. Como os pulmões estão colapsados, a maior parte passa pelo <strong>ducto arterioso</strong> para a aorta descendente, irrigando a metade inferior do corpo e voltando à placenta pelas artérias umbilicais.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na hipóxia fetal, a resistência cerebral cai e o fluxo para o cérebro aumenta: é a centralização, vista no Doppler da artéria cerebral média. O ducto venoso alterado indica descompensação cardíaca.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Veia umbilical leva o sangue oxigenado ao feto.</li>
+<li>Ducto venoso: da veia umbilical à cava inferior.</li>
+<li>Forame oval: do átrio direito ao esquerdo, rumo ao cérebro e ao coração.</li>
+<li>Ducto arterioso: do tronco pulmonar à aorta descendente.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual estrutura leva o sangue mais oxigenado ao cérebro fetal? <details><summary>Resposta</summary>O forame oval, do átrio direito ao átrio esquerdo.</details></li>
+<li>Qual é a função do ducto arterioso? <details><summary>Resposta</summary>Desviar o sangue do tronco pulmonar para a aorta descendente, poupando os pulmões.</details></li>
+</ol>
+`,
+
+"tego2022o#3": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever as mudanças dos volumes pulmonares na gestação.</li>
+<li>Explicar a hiperventilação fisiológica e a alcalose respiratória compensada.</li>
+<li>Diferenciar a dispneia fisiológica da patológica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Volume corrente</dt>
+<dd>Ar mobilizado em cada respiração; aumenta de 30 a 40% na gestação.</dd>
+<dt>Capacidade residual funcional</dt>
+<dd>Ar que fica nos pulmões ao fim da expiração normal; cai cerca de 20% pela elevação do diafragma.</dd>
+<dt>Volume minuto</dt>
+<dd>Volume corrente vezes a frequência respiratória; aumenta na gestação.</dd>
+<dt>Progesterona</dt>
+<dd>Estimula o centro respiratório e aumenta a sensibilidade ao CO2.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>progesterona</strong> estimula o centro respiratório, e a gestante respira mais fundo, com a frequência quase igual. O <strong>volume corrente aumenta</strong> de 30 a 40%, e com ele o <strong>volume minuto</strong>. A pressão de CO2 cai para cerca de 30 mmHg, e o rim compensa eliminando bicarbonato: é uma alcalose respiratória compensada.</p>
+<p>O útero eleva o diafragma em até 4 cm, mas o tórax se alarga. Por isso caem o volume de reserva expiratório, o volume residual e a <strong>capacidade residual funcional</strong>, enquanto a capacidade pulmonar total quase não muda e a capacidade inspiratória aumenta. A capacidade vital se mantém.</p>
+<p>A menor reserva de oxigênio e o maior consumo fazem a gestante dessaturar depressa na apneia, o que importa na intubação. A <strong>dispneia fisiológica</strong> é comum, gradual e sem outros sinais; a que vem com taquipneia, hipoxemia ou alteração na ausculta pede investigação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Uma gasometria da gestante com pressão de CO2 de 40 mmHg, normal fora da gravidez, indica retenção de CO2. Leia os valores pela fisiologia da gestação.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Volume corrente e volume minuto aumentam.</li>
+<li>Capacidade residual funcional, volume residual e reserva expiratória diminuem.</li>
+<li>Capacidade vital e capacidade pulmonar total quase inalteradas.</li>
+<li>Alcalose respiratória compensada, com pressão de CO2 de cerca de 30 mmHg.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual volume pulmonar aumenta na gestação? <details><summary>Resposta</summary>O volume corrente, de 30 a 40%.</details></li>
+<li>O que acontece com a capacidade residual funcional? <details><summary>Resposta</summary>Diminui cerca de 20%, pela elevação do diafragma.</details></li>
+</ol>
+`,
+
+"tego2022o#4": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Identificar os nutrientes em risco na dieta vegetariana.</li>
+<li>Explicar as consequências da deficiência de vitamina B12 na gestação.</li>
+<li>Orientar a suplementação da gestante vegetariana.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Vitamina B12</dt>
+<dd>Cobalamina, presente quase só em alimentos de origem animal; necessária à síntese de DNA e à mielina.</dd>
+<dt>Dieta vegana</dt>
+<dd>Exclui todos os produtos animais, inclusive leite e ovos; risco maior de deficiência de B12.</dd>
+<dt>Anemia megaloblástica</dt>
+<dd>Anemia macrocítica pela falta de B12 ou de folato.</dd>
+<dt>Defeitos do tubo neural</dt>
+<dd>Malformações associadas à deficiência de folato e também à de B12.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>vitamina B12</strong> vem quase só de carnes, peixes, ovos e leite. A gestante vegetariana estrita, e sobretudo a vegana, tem alto risco de deficiência, porque os vegetais não fornecem B12 utilizável. Os estoques hepáticos duram anos, mas se esgotam na dieta prolongada.</p>
+<p>Na gestação, a deficiência causa <strong>anemia megaloblástica</strong>, aumenta o risco de defeitos do tubo neural e de restrição de crescimento, e o recém-nascido amamentado por mãe deficiente pode ter atraso do desenvolvimento, hipotonia e anemia. O folato abundante na dieta vegetariana pode mascarar a anemia, enquanto a lesão neurológica progride.</p>
+<p>Outros nutrientes merecem atenção: ferro, zinco, cálcio, iodo, vitamina D e ômega 3. Magnésio, vitamina C e selênio costumam ser suficientes numa dieta vegetal variada. A gestante vegetariana deve receber <strong>suplemento de B12</strong> e acompanhamento nutricional.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Pergunte sempre o padrão alimentar na primeira consulta. Na vegetariana estrita, prescreva B12 desde o início e dose a vitamina se houver anemia, macrocitose ou sintomas neurológicos.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>B12 vem de alimentos de origem animal.</li>
+<li>Vegetarianas, sobretudo veganas, têm alto risco de deficiência.</li>
+<li>Deficiência: anemia megaloblástica, defeitos do tubo neural, dano neurológico no bebê.</li>
+<li>Conduta: suplementar B12 e vigiar ferro, zinco, iodo e vitamina D.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual deficiência é mais típica da gestante vegetariana? <details><summary>Resposta</summary>A deficiência de vitamina B12.</details></li>
+<li>Por que o folato pode mascarar a deficiência de B12? <details><summary>Resposta</summary>Porque corrige a anemia, enquanto a lesão neurológica continua.</details></li>
+</ol>
+`,
+
+"tego2022o#5": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o abortamento com instabilidade hemodinâmica.</li>
+<li>Indicar o esvaziamento uterino imediato e o método adequado.</li>
+<li>Conduzir a ressuscitação volêmica em paralelo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Abortamento incompleto</dt>
+<dd>Eliminação parcial do conteúdo uterino, com sangramento e colo frequentemente aberto.</dd>
+<dt>AMIU</dt>
+<dd>Aspiração manual intrauterina; método preferido para esvaziar o útero até 12 semanas.</dd>
+<dt>Choque hemorrágico</dt>
+<dd>Hipotensão, taquicardia e má perfusão por perda de sangue.</dd>
+<dt>Índice de choque</dt>
+<dd>Frequência cardíaca dividida pela pressão sistólica; acima de 1 indica perda importante.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O sangramento do abortamento vem do leito de implantação. Enquanto houver restos ovulares, o útero não se contrai e o sangramento continua. Na mulher <strong>instável</strong>, com hipotensão, taquicardia e anemia, a conduta é a ressuscitação e o <strong>esvaziamento uterino imediato</strong>.</p>
+<p>Até 12 semanas, a <strong>AMIU</strong> é o método de escolha: é rápida, pode ser feita com anestesia local ou sedação, perfura menos e retira menos endométrio que a curetagem cortante. Acima desse limite, ou com muito material, usa-se a aspiração elétrica ou a curetagem. Ocitócicos ajudam a contrair o útero depois do esvaziamento.</p>
+<p>O misoprostol e a conduta expectante são opções para a mulher <strong>estável</strong>. Na instável, atrasam a hemostasia. A ultrassonografia também não deve atrasar o tratamento, e a imunoglobulina anti-D é dada às mulheres Rh negativo.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Abortamento com hipotensão: dois acessos calibrosos, volume, tipagem e sangue, e esvaziamento uterino sem demora. A causa do choque está dentro do útero.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Abortamento com choque: ressuscitar e esvaziar o útero ao mesmo tempo.</li>
+<li>Até 12 semanas: AMIU como método preferido.</li>
+<li>Misoprostol e conduta expectante só para a mulher estável.</li>
+<li>Rh negativo: imunoglobulina anti-D.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta no abortamento com choque hemorrágico? <details><summary>Resposta</summary>Ressuscitação volêmica e esvaziamento uterino imediato.</details></li>
+<li>Qual é o método preferido de esvaziamento até 12 semanas? <details><summary>Resposta</summary>A aspiração manual intrauterina, AMIU.</details></li>
+</ol>
+`,
+
+"tego2022o#6": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a insuficiência istmocervical pelo quadro clínico.</li>
+<li>Diferenciar as indicações de cerclagem por história, ultrassonografia e exame físico.</li>
+<li>Excluir as contraindicações antes da cerclagem de resgate.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Insuficiência istmocervical</dt>
+<dd>Incapacidade do colo de manter a gestação no segundo trimestre, com dilatação indolor.</dd>
+<dt>Cerclagem de resgate</dt>
+<dd>Cerclagem feita com o colo já dilatado, antes da viabilidade.</dd>
+<dt>Colo curto</dt>
+<dd>Comprimento cervical de 25 mm ou menos na ultrassonografia transvaginal antes de 24 semanas.</dd>
+<dt>Progesterona vaginal</dt>
+<dd>Reduz o parto prematuro na gestante com colo curto e gestação única.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>insuficiência istmocervical</strong> se manifesta por <strong>dilatação indolor</strong> do colo no segundo trimestre, sem contrações nem sangramento. O quadro clássico é a perda gestacional de repetição no segundo trimestre, rápida e quase sem dor.</p>
+<p>Há três indicações de cerclagem. Pela <strong>história</strong>, com perdas típicas anteriores, feita entre 12 e 14 semanas. Pela <strong>ultrassonografia</strong>, quando a mulher com parto prematuro anterior tem colo curto. E pelo <strong>exame físico</strong>, a cerclagem de resgate, quando o colo já está dilatado antes da viabilidade.</p>
+<p>Antes da cerclagem de resgate excluem-se as contraindicações: <strong>infecção intra-amniótica</strong>, rotura das membranas, trabalho de parto, sangramento ativo e malformação fetal grave. Quando as membranas protruem, pode-se reduzi-las com o enchimento da bexiga ou com uma sonda com balão.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Toque com colo de 3 cm em gestante de 21 semanas sem contrações: não espere. Investigue infecção e, se estiver afastada, indique a cerclagem de resgate.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Dilatação indolor no segundo trimestre: insuficiência istmocervical.</li>
+<li>Cerclagem por história, por ultrassonografia ou de resgate.</li>
+<li>Resgate: excluir infecção, rotura e trabalho de parto.</li>
+<li>Colo curto sem dilatação: progesterona vaginal.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta no colo dilatado de 21 semanas sem contrações? <details><summary>Resposta</summary>Cerclagem de resgate, depois de excluir infecção intra-amniótica.</details></li>
+<li>Qual é o tratamento do colo curto sem dilatação? <details><summary>Resposta</summary>Progesterona vaginal; cerclagem se houver parto prematuro anterior.</details></li>
+</ol>
+`,
+
+"tego2022o#7": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir o abortamento de repetição.</li>
+<li>Listar os exames com valor na investigação.</li>
+<li>Reconhecer os exames e tratamentos sem evidência.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Abortamento de repetição</dt>
+<dd>Duas ou mais perdas gestacionais; para alguns protocolos, três consecutivas.</dd>
+<dt>Translocação balanceada</dt>
+<dd>Troca de segmentos entre cromossomos sem perda de material; causa gametas desequilibrados.</dd>
+<dt>Síndrome antifosfolípide</dt>
+<dd>Anticorpos antifosfolípides com trombose ou morbidade obstétrica; tratada com AAS e heparina.</dd>
+<dt>Trombofilia hereditária</dt>
+<dd>Mutações como o fator V de Leiden; sem associação consistente com a perda precoce.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A investigação do abortamento de repetição procura causas que mudam a conduta. A <strong>síndrome antifosfolípide</strong> é pesquisada com anticoagulante lúpico, anticardiolipina e anti-beta-2-glicoproteína I, e o tratamento com AAS e heparina melhora o resultado.</p>
+<p>A <strong>anatomia uterina</strong> é avaliada por ultrassonografia 3D, histerossonografia ou histeroscopia, à procura de septo, miomas submucosos e sinéquias. TSH, anticorpos antitireoidianos e glicemia completam. O <strong>cariótipo do casal</strong> encontra translocações balanceadas em 2 a 5% e permite o aconselhamento e o diagnóstico genético pré-implantacional.</p>
+<p>Não têm valor: a pesquisa de compatibilidade HLA e de anticorpos contra o parceiro, a imunização com linfócitos, as trombofilias hereditárias e os testes de reserva ovariana. Metade dos casais não tem causa identificada, e o prognóstico deles é bom, com acompanhamento próximo na gestação seguinte.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Quando possível, peça o cariótipo do material da perda. Uma aneuploidia no produto explica a perda e muda o aconselhamento do casal.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Pesquisar síndrome antifosfolípide, anatomia uterina, tireoide e glicemia.</li>
+<li>Cariótipo do casal: translocações em 2 a 5%.</li>
+<li>Sem valor: HLA, imunização com linfócitos, trombofilias hereditárias.</li>
+<li>Sem causa identificada: bom prognóstico com apoio e acompanhamento.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual alteração o cariótipo do casal pode mostrar? <details><summary>Resposta</summary>Uma translocação balanceada em um dos parceiros.</details></li>
+<li>As trombofilias hereditárias devem ser pesquisadas? <details><summary>Resposta</summary>Não; não têm associação consistente com a perda precoce.</details></li>
+</ol>
+`,
+
+"tego2022o#8": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Comparar salpingostomia e salpingectomia na gravidez ectópica.</li>
+<li>Reconhecer o trofoblasto persistente pelo seguimento do hCG.</li>
+<li>Tratar o trofoblasto persistente com metotrexato.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Salpingostomia</dt>
+<dd>Abertura da tuba para retirar a gravidez, preservando o órgão.</dd>
+<dt>Trofoblasto persistente</dt>
+<dd>Tecido trofoblástico remanescente após cirurgia conservadora, com hCG que não cai.</dd>
+<dt>Metotrexato</dt>
+<dd>Antagonista do folato que destrói o trofoblasto; dose única de 50 mg/m².</dd>
+<dt>Seguimento do hCG</dt>
+<dd>Dosagens semanais até a negativação depois do tratamento conservador.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na gravidez ectópica tubária, a cirurgia pode retirar a tuba, a <strong>salpingectomia</strong>, ou apenas abri-la, a <strong>salpingostomia</strong>. Com a outra tuba normal, as taxas de gestação futura são parecidas, e a salpingectomia é preferida. A salpingostomia é reservada a quem tem a outra tuba doente ou ausente.</p>
+<p>A salpingostomia deixa tecido trofoblástico em 5 a 20% dos casos. Por isso o <strong>hCG é dosado semanalmente</strong> até negativar. Se ele não cai, ou se volta a subir, o diagnóstico é <strong>trofoblasto persistente</strong>.</p>
+<p>Na paciente estável, o tratamento é o <strong>metotrexato</strong> em dose única de 50 mg/m², com hCG nos dias 4 e 7: uma queda de 15% ou mais entre eles indica resposta. A nova cirurgia fica para a instabilidade ou a suspeita de rotura.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Depois da salpingostomia, deixe o seguimento semanal do hCG agendado antes da alta. A paciente que some do seguimento pode voltar com rotura tubária.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Salpingectomia preferida com a outra tuba normal.</li>
+<li>Salpingostomia: risco de trofoblasto persistente de 5 a 20%.</li>
+<li>hCG semanal até negativar.</li>
+<li>hCG estável ou em alta: metotrexato 50 mg/m² se a paciente estiver estável.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Como se diagnostica o trofoblasto persistente? <details><summary>Resposta</summary>Pelo hCG que não cai ou sobe após a salpingostomia.</details></li>
+<li>Qual é o tratamento na paciente estável? <details><summary>Resposta</summary>Metotrexato em dose única de 50 mg/m².</details></li>
+</ol>
+`,
+
+"tego2022o#9": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a gravidez ectópica rota pelo quadro clínico.</li>
+<li>Indicar a cirurgia imediata na paciente instável.</li>
+<li>Escolher entre laparotomia e laparoscopia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Gravidez ectópica rota</dt>
+<dd>Rotura da tuba pela gestação, com hemoperitônio.</dd>
+<dt>Sinal de Kehr</dt>
+<dd>Dor referida no ombro pela irritação do diafragma pelo sangue.</dd>
+<dt>Hemoperitônio</dt>
+<dd>Sangue na cavidade peritoneal; visto como líquido livre na ultrassonografia.</dd>
+<dt>Laparotomia</dt>
+<dd>Abertura da cavidade abdominal; via mais rápida para controlar a hemorragia no choque.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A gravidez ectópica rota se apresenta com <strong>atraso menstrual, dor abdominal súbita</strong>, irritação peritoneal e sinais de hemorragia interna. A dor no ombro (sinal de Kehr) e a tontura ao ficar de pé mostram sangue no abdome e hipovolemia.</p>
+<p>Na paciente <strong>instável</strong>, o diagnóstico é clínico. Ela vai direto ao centro cirúrgico, com dois acessos, volume e sangue, e a <strong>laparotomia</strong> é a via mais rápida para clampear o vaso e retirar a tuba. Exames de hCG e de imagem não devem atrasar a cirurgia.</p>
+<p>Na paciente <strong>estável</strong>, a laparoscopia é a via de escolha, e equipes experientes a usam mesmo com hemoperitônio moderado. Nos casos selecionados, com hCG baixo e sem rotura, pode-se usar metotrexato ou conduta expectante. Rh negativo recebe imunoglobulina anti-D.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Mulher em idade fértil com dor abdominal e choque: pense em ectópica rota até prova em contrário. Um teste de gravidez na urina basta para orientar a ida ao centro cirúrgico.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Atraso, dor súbita, dor no ombro e choque: ectópica rota.</li>
+<li>Instável: laparotomia imediata, sem esperar exames.</li>
+<li>Estável: laparoscopia como via de escolha.</li>
+<li>Rh negativo: imunoglobulina anti-D.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta na ectópica rota com choque? <details><summary>Resposta</summary>Laparotomia imediata com reposição volêmica.</details></li>
+<li>O que é o sinal de Kehr? <details><summary>Resposta</summary>Dor no ombro pela irritação do diafragma pelo sangue.</details></li>
+</ol>
+`,
+
+"tego2022o#10": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a mola hidatiforme na clínica e na ultrassonografia.</li>
+<li>Indicar o esvaziamento por aspiração.</li>
+<li>Planejar o seguimento com hCG e a contracepção.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Mola completa</dt>
+<dd>Sem embrião, cariótipo 46,XX de origem paterna; maior risco de neoplasia.</dd>
+<dt>Mola parcial</dt>
+<dd>Com partes fetais, triploide; risco menor de neoplasia.</dd>
+<dt>Aspiração a vácuo</dt>
+<dd>Método de esvaziamento da mola, elétrico ou manual.</dd>
+<dt>Neoplasia trofoblástica gestacional</dt>
+<dd>Persistência ou elevação do hCG após o esvaziamento; tratada com quimioterapia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A mola hidatiforme se apresenta com <strong>sangramento no primeiro trimestre</strong>, útero maior que o esperado, hiperêmese e hCG muito alto. Pode haver pré-eclâmpsia precoce, hipertireoidismo e cistos tecaluteínicos. Na ultrassonografia, a cavidade aparece cheia de <strong>material ecogênico com múltiplas áreas anecoicas</strong>, sem embrião.</p>
+<p>O tratamento é o <strong>esvaziamento por aspiração</strong>, com o colo dilatado e a ocitocina iniciada só depois do começo da aspiração. O misoprostol e as contrações antes do esvaziamento aumentam a embolização trofoblástica. A curetagem cortante perfura mais o útero amolecido. A avaliação inicial inclui hemograma, tipagem, função tireoidiana e radiografia de tórax.</p>
+<p>O <strong>seguimento com hCG</strong> é semanal até três resultados negativos e depois mensal. O hCG em platô ou em alta define a neoplasia trofoblástica. A mulher usa contracepção hormonal durante o seguimento.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Toda mulher com mola precisa sair do esvaziamento com contracepção e com o seguimento do hCG agendado. Uma nova gestação confunde a leitura do hCG.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Sangramento, útero grande, hCG alto e imagem em flocos de neve: mola.</li>
+<li>Esvaziamento por aspiração; evitar misoprostol antes.</li>
+<li>hCG semanal até três negativos, depois mensal.</li>
+<li>Contracepção hormonal durante o seguimento.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o método de esvaziamento da mola? <details><summary>Resposta</summary>A aspiração a vácuo, elétrica ou manual.</details></li>
+<li>Como se diagnostica a neoplasia trofoblástica após a mola? <details><summary>Resposta</summary>Pelo hCG em platô ou em elevação durante o seguimento.</details></li>
+</ol>
+`,
+
+"tego2022o#11": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Avaliar a gravidade da diarreia parasitária na gestante.</li>
+<li>Indicar a internação pela desidratação e pela perda de peso.</li>
+<li>Escolher o tratamento da giardíase conforme a idade gestacional.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Giardíase</dt>
+<dd>Infecção do intestino delgado pela Giardia lamblia; diarreia, má absorção e perda de peso.</dd>
+<dt>Metronidazol</dt>
+<dd>Nitroimidazol eficaz contra protozoários; usado na gestação, preferencialmente após o primeiro trimestre.</dd>
+<dt>Nitazoxanida</dt>
+<dd>Antiparasitário de amplo espectro, com poucos dados de segurança na gestação.</dd>
+<dt>Desidratação</dt>
+<dd>Perda de água e eletrólitos; na gestante, reduz o fluxo uteroplacentário.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A giardíase pode ser assintomática ou causar <strong>diarreia aquosa, cólica, náusea e má absorção</strong>. Na gestante, a diarreia prolongada com vômitos compromete a hidratação e a nutrição, e o fluxo para a placenta cai com a hipovolemia.</p>
+<p>A gravidade decide o local do tratamento. A gestante com <strong>perda de peso importante, vômitos e desidratação</strong> é internada para hidratação venosa, correção de eletrólitos e suporte nutricional. A forma leve é tratada em casa, com orientação de hidratação oral.</p>
+<p>O tratamento da giardíase sintomática na gestação é o <strong>metronidazol</strong>, de preferência depois do primeiro trimestre. A nitazoxanida e o tinidazol têm menos dados na gestação. No primeiro trimestre, com sintomas leves, pode-se adiar o tratamento e manter a hidratação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na gestante com diarreia, pese a paciente e compare com o peso anterior. Perda de 5% ou mais com vômitos é critério de internação, seja qual for o agente.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Giardíase: diarreia aquosa, má absorção, perda de peso.</li>
+<li>Desidratação e perda de peso importante: internação.</li>
+<li>Tratamento: metronidazol, preferencialmente após o primeiro trimestre.</li>
+<li>Nitazoxanida: poucos dados na gestação.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quando a gestante com giardíase deve ser internada? <details><summary>Resposta</summary>Quando há vômitos, desidratação ou perda de peso importante.</details></li>
+<li>Qual é a droga de escolha na gestação? <details><summary>Resposta</summary>O metronidazol, de preferência após o primeiro trimestre.</details></li>
+</ol>
+`,
+
+"tego2022o#12": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar vacinas inativadas e atenuadas quanto ao uso na gestação.</li>
+<li>Listar as vacinas de rotina da gestante.</li>
+<li>Indicar vacinas em situações especiais, como os surtos.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Vacina inativada</dt>
+<dd>Feita de agente morto ou de partes dele; sem risco teórico ao feto.</dd>
+<dt>Vacina atenuada</dt>
+<dd>Feita de agente vivo enfraquecido; contraindicada na gestação, como a tríplice viral.</dd>
+<dt>Vacina conjugada</dt>
+<dd>Polissacarídeo ligado a uma proteína, com melhor resposta imune e memória.</dd>
+<dt>dTpa</dt>
+<dd>Vacina contra difteria, tétano e coqueluche; dada a partir de 20 semanas em toda gestação.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As <strong>vacinas inativadas</strong> podem ser usadas na gestação quando o benefício justifica. As <strong>atenuadas</strong>, de vírus vivo, como a tríplice viral, a varicela e a febre amarela, são evitadas pelo risco teórico de infecção fetal; a febre amarela pode ser dada em surto, pesando o risco.</p>
+<p>A rotina da gestante inclui a <strong>dTpa</strong> a partir de 20 semanas, a <strong>influenza</strong> na campanha, a hepatite B nas não vacinadas, a covid-19 e, mais recentemente, a vacina contra o vírus sincicial respiratório no terceiro trimestre, conforme o calendário vigente.</p>
+<p>A vacina <strong>meningocócica</strong> não é de rotina, mas pode ser dada na gestação quando há risco real: <strong>surtos</strong>, viagens a áreas de alta incidência, asplenia e deficiência de complemento. Tanto a polissacarídica quanto a conjugada são aceitas, sem idade gestacional mínima.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Diante de uma vacina na gestação, pergunte se ela tem agente vivo. Se não tiver, a decisão é de indicação, não de segurança.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Inativadas: permitidas quando indicadas.</li>
+<li>Atenuadas: evitadas, salvo exceções como a febre amarela em surto.</li>
+<li>Rotina: dTpa, influenza, hepatite B, covid-19.</li>
+<li>Meningocócica: em surtos e grupos de risco, polissacarídica ou conjugada.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>A vacina meningocócica é contraindicada na gestação? <details><summary>Resposta</summary>Não; é inativada e pode ser dada em surtos e situações de risco.</details></li>
+<li>Quais vacinas são evitadas na gestação? <details><summary>Resposta</summary>As de vírus vivo atenuado, como a tríplice viral e a varicela.</details></li>
+</ol>
+`,
+
+"tego2022o#13": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Orientar a atividade física na gestação sem complicações.</li>
+<li>Reconhecer os cuidados com calor, hidratação e intensidade.</li>
+<li>Listar as contraindicações e os sinais para interromper o exercício.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Exercício moderado</dt>
+<dd>Atividade que permite conversar; meta de 150 minutos por semana.</dd>
+<dt>Teste da fala</dt>
+<dd>Controle prático da intensidade: a gestante deve conseguir falar durante o exercício.</dd>
+<dt>Hipertermia</dt>
+<dd>Temperatura corporal elevada; no primeiro trimestre, associada a defeitos do tubo neural.</dd>
+<dt>Escala de Borg</dt>
+<dd>Percepção do esforço; na gestação, de 12 a 14, esforço moderado.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na gestação sem complicações, o exercício é recomendado: pelo menos <strong>150 minutos por semana</strong> de atividade moderada. Ele reduz o diabetes gestacional, a pré-eclâmpsia, o ganho de peso excessivo e a dor lombar, e não aumenta o abortamento nem o parto prematuro.</p>
+<p>A mulher que já treinava pode <strong>manter a sua atividade</strong>, inclusive vigorosa, ajustando a intensidade. Os cuidados são evitar o calor e a umidade excessivos, sobretudo no primeiro trimestre, beber água, evitar esportes de contato e com risco de queda e, depois do primeiro trimestre, longos períodos deitada de costas.</p>
+<p>As contraindicações incluem cardiopatia e pneumopatia graves, colo incompetente, placenta prévia após 26 semanas, sangramento persistente, pré-eclâmpsia, rotura das membranas e trabalho de parto prematuro. Sangramento, contrações dolorosas, perda de líquido, tontura, dor torácica e falta de ar antes do esforço mandam parar.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Pergunte à gestante atleta o que ela fazia antes. A regra é continuar com moderação, e não reduzir tudo a uma caminhada.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Meta: 150 minutos semanais de exercício moderado.</li>
+<li>Treinada: mantém a atividade, ajustando a intensidade.</li>
+<li>Evitar calor excessivo, desidratação e quedas.</li>
+<li>Interromper com sangramento, contrações, perda de líquido ou dor torácica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>A corredora deve parar de correr no primeiro trimestre? <details><summary>Resposta</summary>Não; mantém o treino com moderação, evitando o calor.</details></li>
+<li>Por que evitar o calor no primeiro trimestre? <details><summary>Resposta</summary>Porque a hipertermia se associa a defeitos do tubo neural.</details></li>
+</ol>
+`,
+
+"tego2022o#14": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar a êmese gravídica da hiperêmese.</li>
+<li>Indicar a internação e o tratamento da hiperêmese.</li>
+<li>Prevenir a encefalopatia de Wernicke.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Êmese gravídica</dt>
+<dd>Náuseas e vômitos comuns do primeiro trimestre, sem perda de peso importante.</dd>
+<dt>Hiperêmese gravídica</dt>
+<dd>Vômitos persistentes com perda de mais de 5% do peso, desidratação e cetonúria.</dd>
+<dt>Tiamina</dt>
+<dd>Vitamina B1; reposta antes da glicose para evitar o Wernicke.</dd>
+<dt>Solução glicofisiológica</dt>
+<dd>Soro com glicose e cloreto de sódio; repõe sal e calorias.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As náuseas e os vômitos atingem a maioria das gestantes no primeiro trimestre e melhoram até 16 a 20 semanas. A <strong>êmese</strong> é tratada em casa com refeições pequenas e frequentes, gengibre e antieméticos orais, como a doxilamina com piridoxina e a metoclopramida.</p>
+<p>A <strong>hiperêmese</strong> é a forma grave: perda de mais de 5% do peso, desidratação, cetonúria e distúrbios eletrolíticos. Ela pede <strong>internação</strong>, hidratação venosa com solução salina ou glicofisiológica, reposição de potássio e magnésio, antiemético venoso e <strong>tiamina</strong>.</p>
+<p>A glicose sem tiamina pode precipitar a <strong>encefalopatia de Wernicke</strong>, com confusão, ataxia e alteração dos movimentos oculares. Nos casos refratários, depois de excluir outras causas, usa-se a metilprednisolona, evitada antes de 10 semanas. A nutrição enteral fica para a perda de peso persistente.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Pese a gestante que vomita e compare com o peso de antes da gestação. A perda acima de 5% define a hiperêmese e muda a conduta.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Êmese: tratamento ambulatorial com dieta e antiemético oral.</li>
+<li>Hiperêmese: perda acima de 5%, desidratação, cetonúria.</li>
+<li>Internar, hidratar, repor eletrólitos, antiemético venoso e tiamina.</li>
+<li>Refratária: corticoide depois de excluir outras causas.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que define a hiperêmese gravídica? <details><summary>Resposta</summary>Vômitos persistentes com perda de mais de 5% do peso, desidratação e cetonúria.</details></li>
+<li>Por que repor tiamina na hiperêmese? <details><summary>Resposta</summary>Para prevenir a encefalopatia de Wernicke precipitada pela glicose.</details></li>
+</ol>
+`,
+
+"tego2022o#15": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Listar as condições de aplicabilidade do fórceps.</li>
+<li>Descrever a aplicação do fórceps de Simpson na occipitopúbica.</li>
+<li>Verificar a pega correta e conduzir a tração.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Fórceps de Simpson</dt>
+<dd>Fórceps de curvatura pélvica, usado nas variedades anteriores sem grande rotação.</dd>
+<dt>Pega biparietomalomentoniana</dt>
+<dd>Pega ideal, com as colheres sobre os parietais e as malares, apontando para o mento.</dd>
+<dt>Ramo esquerdo</dt>
+<dd>Aplicado primeiro, pela mão esquerda, do lado esquerdo da mãe.</dd>
+<dt>Eixo de tração</dt>
+<dd>Segue a curvatura da pelve: para baixo e depois para cima, acompanhando a deflexão.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O fórceps exige <strong>dilatação total, bolsa rota, cabeça insinuada</strong>, variedade de posição conhecida, bexiga vazia, analgesia adequada e proporção cefalopélvica. Sem saber a variedade, não se aplica o fórceps.</p>
+<p>Na <strong>occipitopúbica</strong>, a aplicação é a mais simples. O <strong>ramo esquerdo</strong> é empunhado pela mão esquerda e introduzido do lado esquerdo da mãe, protegido pela mão direita na vagina. Depois vem o direito, por cima, e os ramos se articulam. A pega correta é a <strong>biparietomalomentoniana</strong>.</p>
+<p>A pega é conferida antes de tracionar: a sutura sagital no meio e perpendicular ao plano dos pedículos, a pequena fontanela cerca de um dedo acima desse plano, e as fenestras quase sem folga. A tração acompanha o eixo da pelve e é feita durante as contrações, com descida a cada tração.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de tracionar, faça as três checagens da pega. A pega errada lesa a face, o olho e o nervo facial do bebê e falha com mais frequência.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Condições: dilatação total, bolsa rota, cabeça insinuada, variedade conhecida.</li>
+<li>Occipitopúbica: ramo esquerdo primeiro, depois o direito.</li>
+<li>Pega biparietomalomentoniana conferida antes da tração.</li>
+<li>Tração no eixo da pelve, com descida a cada contração.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual ramo do fórceps é aplicado primeiro na occipitopúbica? <details><summary>Resposta</summary>O ramo esquerdo, pela mão esquerda, do lado esquerdo da mãe.</details></li>
+<li>Qual é a pega ideal do fórceps? <details><summary>Resposta</summary>A biparietomalomentoniana.</details></li>
+</ol>
+`,
+
+"tego2022o#16": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Indicar o parto vaginal operatório no período expulsivo.</li>
+<li>Comparar o vácuo-extrator e o fórceps.</li>
+<li>Reconhecer as condutas proscritas no expulsivo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Período expulsivo prolongado</dt>
+<dd>Na multípara, mais de duas horas sem analgesia; na nulípara, mais de três.</dd>
+<dt>Vácuo-extrator</dt>
+<dd>Ventosa aplicada na cabeça fetal; menos trauma materno e pouca necessidade de analgesia.</dd>
+<dt>Bloqueio pudendo</dt>
+<dd>Anestesia do períneo usada no parto instrumental, sobretudo no fórceps.</dd>
+<dt>Manobra de Kristeller</dt>
+<dd>Pressão no fundo uterino; proscrita pelos riscos e pela falta de benefício.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O parto vaginal operatório é indicado no <strong>expulsivo prolongado</strong>, na exaustão materna, em condições maternas que contraindicam o esforço e na <strong>suspeita de comprometimento fetal</strong>, desde que o parto possa ser rápido e seguro.</p>
+<p>O <strong>vácuo-extrator</strong> causa menos lacerações perineais, dispensa a analgesia além da local e se aplica rapidamente. O fórceps tem maior sucesso e é preferido quando a rapidez é crítica com cabeça em plano adequado, mas exige analgesia, com bloqueio pudendo ou de neuroeixo. O vácuo é evitado antes de 34 semanas.</p>
+<p>A <strong>manobra de Kristeller</strong> é proscrita: não há benefício comprovado e há risco de rotura uterina, lesões perineais e trauma fetal. A cesariana com a cabeça muito baixa é demorada e difícil.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Com a cabeça em +3 ou mais e bradicardia fetal, o caminho mais rápido é o instrumento. Escolha o que você domina e prepare o plano de saída.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Indicações: expulsivo prolongado, exaustão, comprometimento fetal.</li>
+<li>Vácuo: menos trauma materno, pouca analgesia.</li>
+<li>Fórceps: exige bloqueio pudendo ou de neuroeixo.</li>
+<li>Kristeller proscrita.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual instrumento é preferido na mulher sem analgesia? <details><summary>Resposta</summary>O vácuo-extrator.</details></li>
+<li>Por que a manobra de Kristeller é proscrita? <details><summary>Resposta</summary>Porque não tem benefício e causa rotura uterina e trauma.</details></li>
+</ol>
+`,
+
+"tego2022o#17": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Explicar o efeito antidiurético da ocitocina em doses altas.</li>
+<li>Reconhecer a intoxicação hídrica na indução.</li>
+<li>Prevenir a hiponatremia dilucional.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Ocitocina</dt>
+<dd>Hormônio que contrai o útero; estrutura parecida com a do hormônio antidiurético.</dd>
+<dt>Intoxicação hídrica</dt>
+<dd>Retenção de água livre com hiponatremia dilucional.</dd>
+<dt>Hiponatremia</dt>
+<dd>Sódio sérico abaixo de 135 mEq/L; abaixo de 120, risco de convulsão.</dd>
+<dt>Solução isotônica</dt>
+<dd>Soro fisiológico ou ringer; diluição preferida para a ocitocina.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A ocitocina se parece com o <strong>hormônio antidiurético</strong>. Em doses altas, sobretudo acima de 20 a 40 mUI/min, ela age no rim e retém água livre. Se a ocitocina é diluída em <strong>soro glicosado</strong> e o volume infundido é grande, a água sem sódio se acumula.</p>
+<p>O resultado é a <strong>intoxicação hídrica</strong>, com <strong>hiponatremia dilucional</strong>: cefaleia, náusea, vômitos, sonolência, confusão e, com o sódio muito baixo, <strong>convulsão</strong> e coma. O risco é maior nas induções longas, como no óbito fetal e no segundo trimestre.</p>
+<p>A prevenção é diluir a ocitocina em <strong>solução isotônica</strong>, usar bombas com volume reduzido, controlar a entrada e a saída de líquidos e dosar o sódio nas induções prolongadas. O tratamento é suspender a ocitocina e os líquidos hipotônicos e corrigir o sódio lentamente.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Gestante em indução longa com dose alta de ocitocina que fica confusa ou convulsiona: peça o sódio. Nem toda convulsão no parto é eclâmpsia.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Ocitocina em dose alta: efeito antidiurético.</li>
+<li>Soro glicosado em grande volume: água livre.</li>
+<li>Intoxicação hídrica: hiponatremia, cefaleia, vômitos, convulsão.</li>
+<li>Prevenir com diluição isotônica e controle de volume.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Por que a ocitocina pode causar hiponatremia? <details><summary>Resposta</summary>Por seu efeito antidiurético em doses altas, retendo água livre.</details></li>
+<li>Como prevenir a intoxicação hídrica? <details><summary>Resposta</summary>Diluindo a ocitocina em solução isotônica e controlando o volume.</details></li>
+</ol>
+`,
+
+"tego2022o#18": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever a assistência ao parto pélvico.</li>
+<li>Aplicar as manobras para a cabeça derradeira.</li>
+<li>Diferenciar as manobras do pélvico das da distocia de ombro.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Cabeça derradeira</dt>
+<dd>A cabeça, última parte a nascer no parto pélvico.</dd>
+<dt>Manobra de Bracht</dt>
+<dd>Elevação do tronco fetal em direção ao abdome materno, com pressão suprapúbica.</dd>
+<dt>Manobra de Mauriceau</dt>
+<dd>Dedos na boca ou nas malares para fletir a cabeça, com tração nos ombros.</dd>
+<dt>Fórceps de Piper</dt>
+<dd>Fórceps próprio para a cabeça derradeira.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>No parto pélvico, a regra é <strong>não tracionar</strong>: o feto nasce pela força das contrações e dos puxos, e a tração prematura deflexiona a cabeça e eleva os braços. O obstetra espera o desprendimento até o umbigo, faz uma alça de cordão e mantém o dorso para a frente. O parto vaginal é oferecido a casos selecionados, com cabeça fletida e peso fetal adequado, e a versão cefálica externa com 36 a 37 semanas reduz a apresentação pélvica no termo.</p>
+<p>Para a cabeça, a manobra inicial é a de <strong>Bracht</strong>: o tronco é elevado em direção ao abdome materno, sem tração, enquanto um auxiliar faz pressão suprapúbica. Se falhar, usa-se a <strong>Mauriceau</strong> e, depois, o <strong>fórceps de Piper</strong>. Braços elevados são desprendidos pela manobra de Rojas ou de Lövset.</p>
+<p>Na <strong>distocia de ombro</strong> da cefálica, as manobras são outras: McRoberts, pressão suprapúbica, rotação interna, retirada do braço posterior e quatro apoios. A Zavanelli é um recurso extremo.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No pélvico, mãos paradas até o umbigo. A pressa de puxar é a principal causa da cabeça derradeira retida.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Parto pélvico: não tracionar; esperar o desprendimento espontâneo.</li>
+<li>Cabeça derradeira: Bracht, depois Mauriceau, depois fórceps de Piper.</li>
+<li>Braços elevados: Rojas ou Lövset.</li>
+<li>Distocia de ombro: McRoberts e manobras próprias.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a primeira manobra para a cabeça derradeira? <details><summary>Resposta</summary>A manobra de Bracht.</details></li>
+<li>Qual fórceps é usado na cabeça derradeira? <details><summary>Resposta</summary>O fórceps de Piper.</details></li>
+</ol>
+`,
+
+"tego2022o#19": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Comparar as curvas de Friedman e de Zhang.</li>
+<li>Definir o início da fase ativa segundo os conceitos atuais.</li>
+<li>Aplicar os critérios atuais de parada de progressão.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Curva de Friedman</dt>
+<dd>Curva clássica dos anos 1950, com fase ativa a partir de 3 a 4 cm e dilatação de 1 cm por hora.</dd>
+<dt>Curvas de Zhang</dt>
+<dd>Curvas de 2010, de mais de 60 mil partos, com progressão mais lenta antes de 6 cm.</dd>
+<dt>Fase ativa</dt>
+<dd>Início em 6 cm para o ACOG e em 5 cm para a OMS.</dd>
+<dt>Parada da dilatação</dt>
+<dd>Na fase ativa, sem mudança por 4 horas com contrações adequadas ou 6 horas com contrações inadequadas.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Friedman descreveu a dilatação como uma curva em S, com fase ativa a partir de 3 a 4 cm e ritmo mínimo de cerca de 1 cm por hora. Essas expectativas levaram muitas mulheres à cesariana por suposta distocia.</p>
+<p><strong>Zhang</strong> estudou partos com resultado normal e mostrou que, entre 4 e 6 cm, a dilatação é <strong>mais lenta</strong> do que se pensava, e que nulíparas e multíparas progridem de forma parecida até cerca de 6 cm. Depois disso, as multíparas aceleram nitidamente. Por isso a fase ativa passou a começar em <strong>6 cm</strong> para o ACOG.</p>
+<p>A consequência prática é a paciência: antes de 6 cm, a dilatação lenta não é distocia. A parada da fase ativa exige 6 cm ou mais, bolsa rota e ausência de mudança por 4 horas com contrações adequadas ou 6 horas com ocitocina. Essas regras reduziram cesarianas sem piorar os resultados.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de indicar cesariana por parada de progressão, confira a dilatação. Com menos de 6 cm, a mulher ainda está na fase latente pelos critérios atuais.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Zhang: dilatação lenta e parecida até 6 cm.</li>
+<li>Multíparas aceleram depois de 6 cm.</li>
+<li>Fase ativa: 6 cm (ACOG) ou 5 cm (OMS).</li>
+<li>Parada: 4 horas com contrações adequadas ou 6 horas com ocitocina.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>A partir de quantos centímetros começa a fase ativa para o ACOG? <details><summary>Resposta</summary>A partir de 6 cm.</details></li>
+<li>O que as curvas de Zhang mostraram antes de 6 cm? <details><summary>Resposta</summary>Uma dilatação mais lenta e parecida em nulíparas e multíparas.</details></li>
+</ol>
+`,
+
+"tego2022o#20": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Classificar as lacerações perineais pela estrutura atingida.</li>
+<li>Reconhecer a lesão do esfíncter anal no parto.</li>
+<li>Descrever o reparo e os cuidados após a lesão do esfíncter.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Primeiro grau</dt>
+<dd>Lesão da pele do períneo ou da mucosa vaginal.</dd>
+<dt>Segundo grau</dt>
+<dd>Atinge os músculos do períneo, sem o esfíncter anal.</dd>
+<dt>Terceiro grau</dt>
+<dd>Lesão do esfíncter anal: 3a, menos de 50% do externo; 3b, mais de 50%; 3c, também o interno.</dd>
+<dt>Quarto grau</dt>
+<dd>Lesão dos esfíncteres e da mucosa anorretal.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>As lacerações perineais são classificadas pela <strong>estrutura mais profunda</strong> atingida. As de terceiro e quarto graus, as lesões obstétricas do esfíncter anal, acontecem em 1 a 6% dos partos vaginais e são a principal causa de incontinência anal na mulher.</p>
+<p>Os fatores de risco são a primiparidade, o feto grande, o parto instrumental (sobretudo o fórceps), a variedade occipitossacra, o expulsivo prolongado e a episiotomia mediana. Todo períneo deve ser examinado depois do parto com <strong>toque retal</strong>, para não deixar passar uma lesão do esfíncter.</p>
+<p>O reparo das lesões de terceiro e quarto graus é feito em <strong>centro cirúrgico</strong>, com boa luz e anestesia. A mucosa anal é suturada com fio absorvível, e os esfíncteres interno e externo são reparados separadamente. Depois vêm o antibiótico, o laxativo, a analgesia e o seguimento da continência, com fisioterapia.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Faça o toque retal em todo períneo lacerado. A lesão de esfíncter não reconhecida é a que deixa sequela.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Classificação pela estrutura mais profunda atingida.</li>
+<li>Terceiro grau: esfíncter anal (3a, 3b, 3c).</li>
+<li>Quarto grau: esfíncteres e mucosa anorretal.</li>
+<li>Reparo em centro cirúrgico, antibiótico e laxativo.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que define a laceração de quarto grau? <details><summary>Resposta</summary>A lesão dos esfíncteres e da mucosa anorretal.</details></li>
+<li>Qual exame não pode faltar na revisão do períneo? <details><summary>Resposta</summary>O toque retal.</details></li>
+</ol>
+`,
+
+"tego2022o#21": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer os sinais da rotura uterina no trabalho de parto.</li>
+<li>Identificar os fatores de risco na prova de trabalho de parto após cesárea.</li>
+<li>Planejar o tratamento e prever as complicações.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Rotura uterina</dt>
+<dd>Solução de continuidade de toda a parede uterina, com risco à mãe e ao feto.</dd>
+<dt>Deiscência</dt>
+<dd>Abertura da cicatriz com a serosa íntegra, geralmente sem sintomas.</dd>
+<dt>Prova de trabalho de parto</dt>
+<dd>Tentativa de parto vaginal após cesárea; sucesso de 60 a 80%.</dd>
+<dt>Sinal de Bandl</dt>
+<dd>Anel entre o corpo e o segmento distendido, sinal de iminência de rotura.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O risco de rotura numa prova de trabalho de parto após uma cesárea segmentar é de cerca de <strong>0,5 a 1%</strong>. Ele aumenta com a indução, sobretudo com prostaglandinas, com mais de uma cesárea, com intervalo curto entre os partos e com cicatriz corporal.</p>
+<p>O <strong>primeiro sinal</strong> costuma ser a alteração da frequência cardíaca fetal: desacelerações e bradicardia. Seguem-se a dor súbita, a <strong>parada das contrações</strong>, a perda da altura da apresentação, as partes fetais palpáveis no abdome e o choque. O sangramento vaginal pode ser pequeno, porque o sangue vai para o abdome.</p>
+<p>O tratamento é a <strong>laparotomia imediata</strong>, com extração fetal e reparo da rotura. Quando a rotura é extensa, atinge vasos ou não pode ser suturada, faz-se a <strong>histerectomia</strong>. Também podem ocorrer lesão de bexiga, hemorragia maciça e morte fetal.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na prova de trabalho de parto após cesárea, monitore o feto continuamente. Bradicardia súbita é rotura até prova em contrário.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Risco de rotura após uma cesárea: 0,5 a 1%.</li>
+<li>Primeiro sinal: alteração da frequência cardíaca fetal.</li>
+<li>Dor súbita, parada das contrações, choque.</li>
+<li>Laparotomia imediata; histerectomia nos casos graves.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o sinal mais precoce da rotura uterina? <details><summary>Resposta</summary>A alteração da frequência cardíaca fetal.</details></li>
+<li>Qual complicação materna é frequente na rotura extensa? <details><summary>Resposta</summary>A histerectomia.</details></li>
+</ol>
+`,
+
+"tego2022o#22": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer os tipos de desaceleração na cardiotocografia.</li>
+<li>Classificar o traçado em três categorias.</li>
+<li>Escolher a conduta conforme a categoria e a fase do parto.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Desaceleração precoce</dt>
+<dd>Espelha a contração; compressão da cabeça, benigna.</dd>
+<dt>Desaceleração tardia</dt>
+<dd>Começa depois do pico da contração e volta lentamente; insuficiência uteroplacentária.</dd>
+<dt>Desaceleração variável</dt>
+<dd>Queda e volta rápidas, em forma de V; compressão do cordão.</dd>
+<dt>Categoria III</dt>
+<dd>Traçado anormal: ausência de variabilidade com desacelerações recorrentes ou bradicardia, ou padrão sinusoidal.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>desaceleração tardia</strong> é a queda gradual da frequência cardíaca fetal que começa depois do pico da contração e volta lentamente. Ela traduz <strong>hipoxemia</strong> por insuficiência da troca placentária durante as contrações.</p>
+<p>O traçado é classificado em três categorias. A <strong>categoria I</strong> é normal. A <strong>II</strong> é indeterminada e pede vigilância e reanimação intrauterina. A <strong>III</strong> inclui a variabilidade ausente com desacelerações tardias recorrentes, variáveis recorrentes ou bradicardia, e o padrão sinusoidal.</p>
+<p>A reanimação intrauterina inclui decúbito lateral, hidratação, suspensão da ocitocina, correção da hipotensão e, se preciso, tocólise aguda. Se a categoria III persiste, o parto deve ser rápido. Longe do expulsivo, a via é a <strong>cesárea de emergência</strong>.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Diante da desaceleração, pergunte quando ela começa em relação à contração. A que vem depois do pico e volta devagar é a que preocupa.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Precoce: compressão da cabeça, benigna.</li>
+<li>Tardia: insuficiência uteroplacentária.</li>
+<li>Variável: compressão do cordão.</li>
+<li>Categoria III persistente: parto imediato, cesárea se o parto estiver distante.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que a desaceleração tardia indica? <details><summary>Resposta</summary>Hipoxemia por insuficiência uteroplacentária.</details></li>
+<li>Qual é a conduta na categoria III com 5 cm de dilatação? <details><summary>Resposta</summary>Reanimação intrauterina e cesárea de emergência.</details></li>
+</ol>
+`,
+
+"tego2022o#23": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Calcular o perfil biofísico fetal.</li>
+<li>Separar os marcadores agudos do marcador crônico.</li>
+<li>Escolher a conduta pelo escore e pela idade gestacional.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Perfil biofísico fetal</dt>
+<dd>Soma de cinco parâmetros de 0 ou 2 pontos; máximo de 10.</dd>
+<dt>Marcadores agudos</dt>
+<dd>Cardiotocografia, movimentos respiratórios, movimentos corpóreos e tônus.</dd>
+<dt>Marcador crônico</dt>
+<dd>Volume de líquido amniótico, reduzido pela hipóxia prolongada.</dd>
+<dt>Maior bolsão vertical</dt>
+<dd>Medida do líquido; abaixo de 2 cm, oligoâmnio.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O perfil biofísico soma cinco parâmetros. Os quatro <strong>agudos</strong> dependem do sistema nervoso central bem oxigenado: <strong>cardiotocografia reativa</strong>, pelo menos um episódio de <strong>movimento respiratório</strong> de 30 segundos, pelo menos três <strong>movimentos corpóreos</strong> e pelo menos um movimento de extensão e flexão para o <strong>tônus</strong>, tudo em 30 minutos.</p>
+<p>O quinto é o <strong>líquido amniótico</strong>, o marcador <strong>crônico</strong>: na hipóxia prolongada, o fluxo é redistribuído, a diurese fetal cai e surge o oligoâmnio. Os parâmetros agudos desaparecem na ordem inversa do surgimento: primeiro a reatividade e a respiração, por último o tônus.</p>
+<p>Escore de 8 ou 10 com líquido normal é tranquilizador. Escore de 6 é duvidoso. Escore de 4 ou menos, ou oligoâmnio, indica comprometimento: <strong>a termo, resolve-se a gestação</strong>. Longe do termo, a decisão pondera a prematuridade.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Leia o perfil em duas partes. Marcadores agudos alterados com líquido normal sugerem hipóxia recente; com oligoâmnio, a hipóxia já é antiga.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Cinco parâmetros, 0 ou 2 pontos cada.</li>
+<li>Agudos: cardiotocografia, respiração, movimentos, tônus.</li>
+<li>Crônico: líquido amniótico.</li>
+<li>Escore de 4 ou menos a termo: resolver a gestação.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o marcador crônico do perfil biofísico? <details><summary>Resposta</summary>O volume de líquido amniótico.</details></li>
+<li>Qual é a conduta com escore de 4 a termo? <details><summary>Resposta</summary>Resolver a gestação.</details></li>
+</ol>
+`,
+
+"tego2022o#24": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o padrão sinusoidal na cardiotocografia.</li>
+<li>Diferenciar o sinusoidal verdadeiro do pseudossinusoidal.</li>
+<li>Relacionar o padrão com a anemia fetal e indicar a conduta.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Padrão sinusoidal</dt>
+<dd>Ondulação regular e lisa da linha de base, de 3 a 5 ciclos por minuto, por 20 minutos ou mais.</dd>
+<dt>Pseudossinusoidal</dt>
+<dd>Ondulação irregular e curta, com variabilidade e acelerações; benigno.</dd>
+<dt>Anemia fetal</dt>
+<dd>Causa principal do sinusoidal: aloimunização, hemorragia feto-materna, vasa prévia rota.</dd>
+<dt>Pico sistólico da artéria cerebral média</dt>
+<dd>Velocidade aumentada no Doppler; marcador não invasivo de anemia fetal.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>padrão sinusoidal</strong> é uma ondulação regular, lisa e uniforme da linha de base, com amplitude de 5 a 15 bpm e frequência de 3 a 5 ciclos por minuto, sem variabilidade verdadeira e sem acelerações, por 20 minutos ou mais. É um traçado de <strong>categoria III</strong>.</p>
+<p>A causa mais típica é a <strong>anemia fetal grave</strong>: aloimunização Rh, hemorragia feto-materna, vasa prévia rota, infecção por parvovírus. Também aparece na hipóxia grave. O <strong>pseudossinusoidal</strong> é irregular, intermitente, com variabilidade e acelerações, e aparece com a sucção do feto ou com opioides; não indica comprometimento.</p>
+<p>Diante do sinusoidal verdadeiro, procura-se a causa e programa-se o nascimento. No trabalho de parto longe do expulsivo, a via é a cesárea, com a neonatologia avisada para a possível anemia e a transfusão.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Gestante sem pré-natal com traçado sinusoidal: pergunte o tipo sanguíneo e peça o Coombs indireto. A aloimunização não diagnosticada ainda acontece.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Sinusoidal: ondulação regular, sem variabilidade, por 20 minutos ou mais.</li>
+<li>Causa típica: anemia fetal grave.</li>
+<li>Pseudossinusoidal: irregular, com variabilidade, benigno.</li>
+<li>Sinusoidal verdadeiro: categoria III, nascimento e preparo neonatal.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a causa típica do padrão sinusoidal? <details><summary>Resposta</summary>A anemia fetal grave.</details></li>
+<li>Como se diferencia o pseudossinusoidal? <details><summary>Resposta</summary>É irregular, intermitente e tem variabilidade e acelerações.</details></li>
+</ol>
+`,
+
+"tego2022o#25": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Avaliar o colo pelo índice de Bishop.</li>
+<li>Escolher o método de preparo cervical na mulher com cesárea anterior.</li>
+<li>Reconhecer a contraindicação do misoprostol na cicatriz uterina.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Índice de Bishop</dt>
+<dd>Soma de dilatação, esvaecimento, altura, consistência e posição; 6 ou menos é desfavorável.</dd>
+<dt>Sonda de Foley</dt>
+<dd>Balão intracervical que amadurece o colo mecanicamente, sem prostaglandina.</dd>
+<dt>Misoprostol</dt>
+<dd>Prostaglandina E1; contraindicada a termo na mulher com cesárea anterior.</dd>
+<dt>Pós-datismo</dt>
+<dd>Gestação de 41 semanas ou mais; indicação de indução.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>índice de Bishop</strong> avalia se o colo está pronto. Com 6 pontos ou menos, ele é desfavorável, e a indução começa pelo <strong>preparo cervical</strong>. Com mais de 8, a ocitocina sozinha tem boa chance de sucesso.</p>
+<p>Na mulher com <strong>cesárea anterior</strong>, o preparo cervical é feito por <strong>método mecânico</strong>: a sonda de Foley intracervical, com o balão insuflado com 30 a 80 mL, mantida até 12 a 24 horas. Ela não aumenta o risco de rotura uterina e pode ser usada em ambiente ambulatorial em casos selecionados.</p>
+<p>O <strong>misoprostol é contraindicado</strong> a termo em quem tem cicatriz uterina: o risco de rotura sobe para alguns por cento. A amniotomia com colo imaturo e cabeça alta arrisca prolapso de cordão, e a ocitocina com colo desfavorável tem baixa eficácia.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de prescrever o misoprostol para induzir, pergunte se há cicatriz uterina. Com cesárea anterior, a opção é a sonda de Foley.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Bishop 6 ou menos: colo desfavorável, preparar antes.</li>
+<li>Cesárea anterior: preparo mecânico com sonda de Foley.</li>
+<li>Misoprostol contraindicado na cicatriz uterina a termo.</li>
+<li>Depois do preparo: ocitocina e amniotomia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual método amadurece o colo na mulher com cesárea anterior? <details><summary>Resposta</summary>A sonda de Foley intracervical.</details></li>
+<li>Por que evitar o misoprostol nesse caso? <details><summary>Resposta</summary>Porque aumenta o risco de rotura uterina.</details></li>
+</ol>
+`,
+
+"tego2022o#26": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Indicar a indução do parto após cesárea.</li>
+<li>Escolher o método conforme o índice de Bishop.</li>
+<li>Monitorar a indução com segurança.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Parto vaginal após cesárea</dt>
+<dd>Sucesso de 60 a 80%; maior com colo favorável e parto vaginal prévio.</dd>
+<dt>Ocitocina</dt>
+<dd>Droga de indução com colo favorável; dose baixa e aumentos graduais.</dd>
+<dt>Colo favorável</dt>
+<dd>Índice de Bishop acima de 6.</dd>
+<dt>Taquissistolia</dt>
+<dd>Mais de cinco contrações em 10 minutos; aumenta o risco de rotura e de hipóxia.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A mulher com <strong>uma cesárea segmentar</strong> anterior pode ter o parto induzido, depois de aconselhada sobre o risco de rotura, que é de cerca de 1% com ocitocina, maior que no trabalho de parto espontâneo e menor que com prostaglandinas.</p>
+<p>Com <strong>colo favorável</strong>, a indução é feita com <strong>ocitocina</strong>, em dose baixa e aumentos graduais, associada à amniotomia. Com colo desfavorável, usa-se antes a sonda de Foley. As prostaglandinas ficam fora, pelo risco de rotura. A indução não é permitida quando a cicatriz anterior é corporal ou em T, depois de rotura uterina prévia ou com contraindicação ao parto vaginal, como a placenta prévia; nesses casos, a via é a cesariana programada.</p>
+<p>A indução após cesárea pede ambiente com cesárea disponível, monitorização fetal contínua e atenção à <strong>taquissistolia</strong>. Os sinais de alarme são as alterações da frequência cardíaca fetal, a dor na cicatriz e a parada súbita das contrações.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Um parto vaginal anterior é o melhor preditor de sucesso da prova após cesárea. Use essa informação no aconselhamento.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Indução após uma cesárea é aceita com aconselhamento.</li>
+<li>Bishop acima de 6: ocitocina e amniotomia.</li>
+<li>Bishop desfavorável: sonda de Foley primeiro.</li>
+<li>Prostaglandinas contraindicadas; monitorização contínua.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual droga induz o parto após cesárea com colo favorável? <details><summary>Resposta</summary>A ocitocina.</details></li>
+<li>Qual é o risco de rotura com ocitocina após uma cesárea? <details><summary>Resposta</summary>Cerca de 1%.</details></li>
+</ol>
+`,
+
+"tego2022o#27": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Listar as contraindicações à amamentação.</li>
+<li>Prescrever a inibição da lactação com cabergolina.</li>
+<li>Diferenciar a inibição da supressão da lactação estabelecida.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Cabergolina</dt>
+<dd>Agonista dopaminérgico de meia-vida longa que inibe a prolactina.</dd>
+<dt>Inibição da lactação</dt>
+<dd>Impedir o início da produção de leite: 1 mg em dose única no primeiro dia pós-parto.</dd>
+<dt>Supressão da lactação</dt>
+<dd>Interromper a lactação já estabelecida: 0,25 mg de 12 em 12 horas por dois dias.</dd>
+<dt>Bromocriptina</dt>
+<dd>Agonista dopaminérgico antigo; abandonado no puerpério por efeitos cardiovasculares e neurológicos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A amamentação é contraindicada na mãe com <strong>HIV</strong> ou <strong>HTLV</strong>, em uso de algumas drogas, como quimioterápicos e radiofármacos, e no recém-nascido com galactosemia clássica. Nesses casos, a lactação é inibida, e o bebê recebe fórmula infantil, garantida pelo serviço de saúde.</p>
+<p>A droga de escolha é a <strong>cabergolina</strong>. Para <strong>inibir</strong> a lactação que ainda não começou, usa-se <strong>1 mg em dose única</strong>, de preferência no primeiro dia pós-parto. Para <strong>suprimir</strong> a lactação já estabelecida, usa-se 0,25 mg de 12 em 12 horas por dois dias. O enfaixamento das mamas sem compressão excessiva complementa.</p>
+<p>A <strong>bromocriptina</strong> deixou de ser usada no puerpério, por associação com convulsões, acidente vascular cerebral e infarto. Os agonistas dopaminérgicos devem ser evitados na puérpera com hipertensão não controlada ou pré-eclâmpsia.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na mãe com HIV, deixe a cabergolina prescrita para a sala de parto. Quanto antes a dose, menor a chance de apojadura.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Contraindicações: HIV, HTLV, algumas drogas, galactosemia no bebê.</li>
+<li>Inibição: cabergolina 1 mg em dose única.</li>
+<li>Supressão: cabergolina 0,25 mg de 12/12 h por dois dias.</li>
+<li>Bromocriptina abandonada; cuidado com a hipertensão.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a dose de cabergolina para inibir a lactação? <details><summary>Resposta</summary>1 mg em dose única, no primeiro dia pós-parto.</details></li>
+<li>Por que a bromocriptina não é mais usada? <details><summary>Resposta</summary>Por associação com convulsões, AVC e infarto no puerpério.</details></li>
+</ol>
+`,
+
+"tego2022o#28": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Descrever as fases da lactação.</li>
+<li>Explicar o controle local da produção de leite.</li>
+<li>Orientar a mãe com percepção de pouco leite.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Lactogênese I</dt>
+<dd>Diferenciação da glândula na gestação; produção de colostro.</dd>
+<dt>Lactogênese II</dt>
+<dd>Apojadura, de dois a cinco dias pós-parto, com a queda da progesterona.</dd>
+<dt>Lactopoese</dt>
+<dd>Manutenção da produção, dependente do esvaziamento da mama.</dd>
+<dt>Reflexo de ejeção</dt>
+<dd>Liberação de ocitocina com a sucção, que contrai as células mioepiteliais.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na <strong>lactogênese I</strong>, a mama se prepara e produz colostro. Na <strong>lactogênese II</strong>, a saída da placenta derruba a progesterona, e a prolactina inicia a produção abundante: é a apojadura, entre o segundo e o quinto dia.</p>
+<p>A partir daí começa a <strong>lactopoese</strong>, em que o volume de leite depende da <strong>retirada</strong>. O leite parado na mama contém um fator que inibe a produção, e a sucção gera picos de prolactina. Por isso mamadas frequentes e eficazes aumentam a produção. A ocitocina liberada na sucção não produz leite: ela o ejeta, contraindo as células mioepiteliais, e a dor, o estresse e a ansiedade podem inibi-la.</p>
+<p>Diante da queixa de pouco leite, verificam-se a <strong>pega</strong>, a posição, a frequência das mamadas e o ganho de peso do bebê. A conduta é aumentar a frequência e a duração das mamadas e esvaziar bem a mama. Galactagogos, como a domperidona, só depois de otimizada a retirada.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de qualquer remédio, observe uma mamada. A pega errada é a causa mais comum de pouco leite e de fissura.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Lactogênese I: colostro na gestação.</li>
+<li>Lactogênese II: apojadura de dois a cinco dias pós-parto.</li>
+<li>Lactopoese: produção proporcional ao esvaziamento.</li>
+<li>Pouco leite: corrigir a pega e aumentar as mamadas.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Em que fase está a lactação no 14º dia? <details><summary>Resposta</summary>Na lactopoese, a fase de manutenção.</details></li>
+<li>Qual é a conduta para a baixa produção nessa fase? <details><summary>Resposta</summary>Aumentar a frequência e a duração das mamadas, com boa pega.</details></li>
+</ol>
+`,
+
+"tego2022o#29": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a síndrome do choque tóxico no puerpério.</li>
+<li>Escolher o esquema antibiótico com ação antitoxina.</li>
+<li>Conduzir o suporte e a busca do foco.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Síndrome do choque tóxico</dt>
+<dd>Febre, hipotensão, exantema e falência de órgãos por toxinas bacterianas.</dd>
+<dt>Superantígeno</dt>
+<dd>Toxina que ativa maciçamente os linfócitos T e libera citocinas.</dd>
+<dt>Clindamicina</dt>
+<dd>Inibe a síntese proteica bacteriana e reduz a produção de toxina.</dd>
+<dt>Clindamicina com gentamicina</dt>
+<dd>Esquema clássico da infecção puerperal, com cobertura de gram-negativos e anaeróbios.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>síndrome do choque tóxico</strong> é causada por toxinas do <em>Staphylococcus aureus</em> ou do <em>Streptococcus pyogenes</em>. No puerpério, o foco pode ser a ferida operatória, o endométrio ou as mamas. O quadro tem <strong>febre alta, hipotensão, exantema eritematoso difuso com descamação</strong>, vômitos, diarreia e falência de órgãos.</p>
+<p>O tratamento combina suporte hemodinâmico, busca e drenagem do foco e antibiótico. A <strong>clindamicina</strong> é essencial, porque <strong>bloqueia a produção de toxina</strong>. O esquema clássico da infecção puerperal é clindamicina com <strong>gentamicina</strong>, e a vancomicina é acrescentada se houver risco de estafilococo resistente.</p>
+<p>Os betalactâmicos isolados não reduzem a síntese de toxina. Na fasciite necrosante e na infecção estreptocócica invasiva, o desbridamento cirúrgico precoce é decisivo, e a imunoglobulina venosa é considerada nos casos graves.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Puérpera com febre, hipotensão e manchas vermelhas difusas: pense em choque tóxico. Inclua a clindamicina e procure o foco sem demora.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Febre, hipotensão e exantema com descamação: choque tóxico.</li>
+<li>Agentes: estafilococo e estreptococo produtores de toxina.</li>
+<li>Clindamicina bloqueia a toxina; gentamicina completa.</li>
+<li>Suporte, foco e desbridamento quando necessário.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Por que a clindamicina é essencial no choque tóxico? <details><summary>Resposta</summary>Porque inibe a síntese de toxina pela bactéria.</details></li>
+<li>Qual é o esquema clássico da infecção puerperal? <details><summary>Resposta</summary>Clindamicina com gentamicina.</details></li>
+</ol>
+`,
+
+"tego2022o#30": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Indicar a tocólise no trabalho de parto prematuro.</li>
+<li>Comparar os tocolíticos quanto a eficácia e efeitos adversos.</li>
+<li>Reconhecer as contraindicações de cada droga.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Tocólise</dt>
+<dd>Inibição das contrações por até 48 horas, para o corticoide e a transferência.</dd>
+<dt>Nifedipina</dt>
+<dd>Bloqueador de cálcio; efeitos maternos de hipotensão, rubor e cefaleia.</dd>
+<dt>Indometacina</dt>
+<dd>Inibidor da cicloxigenase; constrição do ducto arterioso após 32 semanas e oligoâmnio.</dd>
+<dt>Atosibano</dt>
+<dd>Antagonista do receptor de ocitocina; poucos efeitos adversos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A tocólise é usada entre a viabilidade e 34 semanas, por até <strong>48 horas</strong>, para completar o <strong>corticoide</strong>, fazer o sulfato de magnésio para neuroproteção antes de 32 semanas e transferir a gestante. Ela não melhora sozinha o resultado neonatal.</p>
+<p>A <strong>nifedipina</strong> é a droga mais usada, e os efeitos são maternos: hipotensão, taquicardia, rubor e cefaleia. O <strong>atosibano</strong> tem poucos efeitos adversos e custo maior. A <strong>indometacina</strong> é eficaz antes de 32 semanas, mas pode fechar o <strong>ducto arterioso</strong> e reduzir a diurese fetal.</p>
+<p>A indometacina é contraindicada na <strong>hipersensibilidade ao AAS</strong> e a outros anti-inflamatórios, na úlcera péptica, na disfunção plaquetária, na doença renal ou hepática e no oligoâmnio. Os betamiméticos foram abandonados pelos efeitos cardiovasculares.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de prescrever a indometacina, pergunte sobre asma induzida por aspirina e alergia a anti-inflamatórios. E confira a idade gestacional: depois de 32 semanas, ela não é usada.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Tocólise por 48 horas, para corticoide, magnésio e transferência.</li>
+<li>Nifedipina: efeitos maternos, como hipotensão.</li>
+<li>Indometacina: antes de 32 semanas; fecha o ducto arterioso.</li>
+<li>Alergia a AAS contraindica a indometacina.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual tocolítico é contraindicado na alergia ao AAS? <details><summary>Resposta</summary>A indometacina.</details></li>
+<li>Qual estrutura fetal a indometacina pode fechar? <details><summary>Resposta</summary>O ducto arterioso.</details></li>
+</ol>
+`,
+
+"tego2022o#31": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Escolher a via de parto na gestação gemelar.</li>
+<li>Conduzir o segundo gemelar em apresentação não cefálica.</li>
+<li>Descrever a versão podálica interna e a extração pélvica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Gestação dicoriônica</dt>
+<dd>Cada feto com sua placenta; permite parto vaginal se o primeiro for cefálico.</dd>
+<dt>Versão podálica interna</dt>
+<dd>A mão do obstetra entra no útero, apreende os pés e transforma a situação em pélvica.</dd>
+<dt>Extração pélvica</dt>
+<dd>Retirada do feto pelos pés, seguida das manobras do parto pélvico.</dd>
+<dt>Relaxamento uterino</dt>
+<dd>Obtido com anestesia geral inalatória ou nitroglicerina.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na gestação gemelar com o <strong>primeiro feto cefálico</strong>, o parto vaginal é uma opção segura a partir de 32 semanas, qualquer que seja a apresentação do segundo, desde que haja equipe treinada. Com o primeiro não cefálico, a via costuma ser a cesariana.</p>
+<p>Depois do nascimento do primeiro, o segundo pode estar em situação transversa. Com a bolsa rota e o colo totalmente dilatado, a conduta é a <strong>versão podálica interna seguida de extração pélvica</strong>, com o útero relaxado por <strong>anestesia geral inalatória</strong> ou nitroglicerina. Com a bolsa íntegra, pode-se tentar a versão externa.</p>
+<p>A cesariana do segundo gemelar, depois do parto vaginal do primeiro, soma a morbidade dos dois partos e fica para a falha das manobras ou para o sofrimento fetal sem condições de extração rápida.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No parto gemelar, deixe a ultrassonografia na sala e o anestesista pronto. A apresentação do segundo pode mudar depois do nascimento do primeiro.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Primeiro cefálico: parto vaginal possível.</li>
+<li>Segundo em situação transversa: versão interna e extração pélvica.</li>
+<li>Relaxamento uterino com anestesia inalatória ou nitroglicerina.</li>
+<li>Cesariana do segundo: reservada à falha das manobras.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta no segundo gemelar transverso com bolsa rota? <details><summary>Resposta</summary>Versão podálica interna seguida de extração pélvica.</details></li>
+<li>Como se obtém o relaxamento uterino para a manobra? <details><summary>Resposta</summary>Com anestesia geral inalatória ou nitroglicerina.</details></li>
+</ol>
+`,
+
+"tego2022o#32": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Planejar a profilaxia da aloimunização Rh.</li>
+<li>Interpretar o Coombs indireto depois da imunoglobulina anti-D.</li>
+<li>Indicar a dose pós-parto e o ajuste pelo volume de hemorragia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Imunoglobulina anti-D</dt>
+<dd>Anticorpo que remove hemácias Rh positivas antes da sensibilização materna.</dd>
+<dt>Coombs indireto</dt>
+<dd>Pesquisa de anticorpos contra hemácias no soro materno.</dd>
+<dt>Anti-D passivo</dt>
+<dd>Anticorpo injetado, detectável em título baixo por até 12 semanas.</dd>
+<dt>Kleihauer-Betke</dt>
+<dd>Teste que estima o volume de sangue fetal na circulação materna.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A gestante Rh negativo com <strong>Coombs indireto negativo</strong> recebe imunoglobulina anti-D com <strong>28 semanas</strong>, nos eventos com risco de hemorragia feto-materna (sangramento, procedimentos invasivos, trauma) e <strong>até 72 horas depois do parto</strong> de recém-nascido Rh positivo.</p>
+<p>A imunoglobulina dá uma imunidade <strong>passiva</strong>. O anti-D injetado pode tornar o Coombs indireto positivo em <strong>título baixo</strong>, em geral até 1:4, por semanas. Isso <strong>não é aloimunização</strong> e não muda a conduta. A sensibilização verdadeira tem título mais alto ou crescente, sem relação com a dose.</p>
+<p>No parto, passa o maior volume de sangue fetal, e a dose pós-parto é dada mesmo com Coombs positivo em título baixo. O teste de Kleihauer-Betke indica se a dose padrão de 300 mcg basta, já que cada dose cobre cerca de 30 mL de sangue fetal.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes de chamar de aloimunizada uma gestante com Coombs positivo, pergunte se ela recebeu anti-D nas últimas semanas. Título baixo após a profilaxia é esperado.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Anti-D com 28 semanas, nos eventos de risco e até 72 horas pós-parto.</li>
+<li>Coombs positivo em título baixo após a dose: anti-D passivo.</li>
+<li>Dose pós-parto mantida, mesmo com Coombs baixo.</li>
+<li>Kleihauer-Betke ajusta a dose à hemorragia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que significa Coombs indireto 1:4 após anti-D com 28 semanas? <details><summary>Resposta</summary>Anti-D passivo da profilaxia, não aloimunização.</details></li>
+<li>A dose pós-parto deve ser dada nesse caso? <details><summary>Resposta</summary>Sim, até 72 horas depois do parto de recém-nascido Rh positivo.</details></li>
+</ol>
+`,
+
+"tego2022o#33": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer o descolamento prematuro da placenta grave.</li>
+<li>Identificar e tratar a coagulopatia de consumo.</li>
+<li>Escolher a via de parto com o feto morto.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Descolamento prematuro da placenta</dt>
+<dd>Separação da placenta antes do parto; dor, hipertonia e sangramento.</dd>
+<dt>Fibrinogênio</dt>
+<dd>Abaixo de 200 mg/dL, preditor de hemorragia grave no parto.</dd>
+<dt>Crioprecipitado</dt>
+<dd>Hemocomponente rico em fibrinogênio, usado na hipofibrinogenemia.</dd>
+<dt>Amniotomia</dt>
+<dd>Rotura das membranas; acelera o parto e reduz a pressão intrauterina.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O descolamento prematuro da placenta se apresenta com <strong>dor, hipertonia e sangramento</strong>, e o sangue retido pode ser maior que o exteriorizado. A forma grave, com <strong>óbito fetal</strong>, tem alto risco de <strong>coagulopatia</strong>, porque a tromboplastina liberada consome os fatores de coagulação.</p>
+<p>O <strong>fibrinogênio</strong> é o melhor marcador: abaixo de 200 mg/dL, prevê hemorragia grave. A reposição é feita com <strong>concentrado de hemácias, crioprecipitado</strong> ou concentrado de fibrinogênio e plasma, evitando grandes volumes de cristaloide, que diluem os fatores. O protocolo de transfusão maciça é ativado cedo.</p>
+<p>Com o feto morto, a via preferida é a <strong>vaginal</strong>, acelerada pela <strong>amniotomia</strong> e pela ocitocina. A cesariana numa mulher com coagulopatia aumenta a perda de sangue e fica para a hemorragia incontrolável ou para outra indicação obstétrica.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No descolamento com feto morto, peça o fibrinogênio na chegada. Se estiver baixo, o crioprecipitado entra antes de o sangramento ficar incontrolável.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Dor, hipertonia e sangramento: descolamento prematuro da placenta.</li>
+<li>Feto morto: alto risco de coagulopatia.</li>
+<li>Fibrinogênio abaixo de 200: repor hemácias e crioprecipitado.</li>
+<li>Via vaginal com amniotomia; cesariana só em exceções.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a via de parto no descolamento com feto morto? <details><summary>Resposta</summary>A vaginal, acelerada pela amniotomia.</details></li>
+<li>Qual hemocomponente repõe o fibrinogênio? <details><summary>Resposta</summary>O crioprecipitado.</details></li>
+</ol>
+`,
+
+"tego2022o#34": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Identificar os fatores de risco do espectro do acretismo placentário.</li>
+<li>Reconhecer os sinais ultrassonográficos de invasão.</li>
+<li>Planejar o parto com cesariana-histerectomia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Placenta acreta</dt>
+<dd>Vilosidades aderidas ao miométrio, sem decídua basal entre eles.</dd>
+<dt>Placenta increta</dt>
+<dd>Vilosidades que invadem o miométrio.</dd>
+<dt>Placenta percreta</dt>
+<dd>Vilosidades que atravessam a serosa e podem invadir a bexiga.</dd>
+<dt>Cesariana-histerectomia</dt>
+<dd>Cesariana seguida de histerectomia sem retirar a placenta.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O maior fator de risco do acretismo é a <strong>placenta prévia com cesárea anterior</strong>, e o risco cresce com o número de cesáreas. Outros fatores são as curetagens, a miomectomia e a idade materna.</p>
+<p>A ultrassonografia com Doppler mostra a perda da zona hipoecoica entre placenta e miométrio, lacunas placentárias, adelgaçamento do miométrio, interrupção da interface com a bexiga e <strong>hipervascularização uterovesical</strong>. A ressonância ajuda a avaliar a extensão.</p>
+<p>O parto é planejado entre <strong>34 e 35 semanas</strong>, em centro de referência, com equipe multidisciplinar e sangue disponível. A histerotomia é feita longe da placenta, que <strong>não é retirada</strong>, e segue-se a histerectomia. Com invasão da bexiga, pode ser necessária a cistectomia parcial. A tentativa de descolar a placenta provoca hemorragia maciça.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Toda placenta prévia anterior em mulher com cesárea prévia deve ser examinada à procura de acretismo. O diagnóstico antes do parto reduz muito a hemorragia.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Risco principal: placenta prévia com cesárea anterior.</li>
+<li>Doppler: lacunas e hipervascularização uterovesical.</li>
+<li>Parto programado entre 34 e 35 semanas em centro de referência.</li>
+<li>Não retirar a placenta; histerectomia, com cistectomia se preciso.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o principal fator de risco do acretismo? <details><summary>Resposta</summary>A placenta prévia em mulher com cesárea anterior.</details></li>
+<li>Por que não tentar retirar a placenta acreta? <details><summary>Resposta</summary>Porque não há plano de clivagem, e a tentativa provoca hemorragia maciça.</details></li>
+</ol>
+`,
+
+"tego2022o#35": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a placenta prévia pela clínica e pela ultrassonografia.</li>
+<li>Diferenciar o sangramento da placenta prévia do descolamento.</li>
+<li>Planejar a conduta expectante e o momento da cesariana.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Placenta prévia</dt>
+<dd>Placenta que recobre o orifício interno do colo depois de 16 semanas.</dd>
+<dt>Placenta de inserção baixa</dt>
+<dd>Borda a menos de 2 cm do orifício interno, sem recobri-lo.</dd>
+<dt>Ultrassonografia transvaginal</dt>
+<dd>Exame de escolha para localizar a placenta; seguro mesmo com sangramento.</dd>
+<dt>Migração placentária</dt>
+<dd>Afastamento aparente da placenta do colo com o crescimento do segmento inferior.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O sangramento da <strong>placenta prévia</strong> é <strong>indolor, vermelho vivo</strong>, súbito e recorrente, muitas vezes durante o sono, com útero relaxado e feto bem. O toque vaginal é evitado até que a ultrassonografia afaste a placenta prévia. No descolamento prematuro, ao contrário, há dor, hipertonia e frequentemente sofrimento fetal.</p>
+<p>A <strong>ultrassonografia transvaginal</strong> mede a distância da borda placentária ao orifício interno. Placentas baixas diagnosticadas no segundo trimestre costumam migrar, e o exame é repetido com 32 semanas.</p>
+<p>Com sangramento pequeno e mãe estável, a conduta é <strong>expectante</strong>: corticoide se houver risco de parto antes de 34 semanas, imunoglobulina anti-D na Rh negativo e orientação. O parto é uma <strong>cesariana programada entre 36 e 37 semanas e 6 dias</strong>. Sangramento importante ou instabilidade indicam cesariana imediata em qualquer idade gestacional.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Gestante com sangramento no terceiro trimestre: não toque antes de saber onde está a placenta. Na placenta prévia, o toque pode desencadear hemorragia grave.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Sangramento indolor e vermelho vivo, útero relaxado: placenta prévia.</li>
+<li>Diagnóstico pela ultrassonografia transvaginal.</li>
+<li>Estável: conduta expectante, corticoide, anti-D.</li>
+<li>Cesariana programada entre 36 e 37 semanas e 6 dias.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Como é o sangramento típico da placenta prévia? <details><summary>Resposta</summary>Indolor, vermelho vivo, súbito e recorrente.</details></li>
+<li>Quando programar a cesariana na placenta prévia estável? <details><summary>Resposta</summary>Entre 36 e 37 semanas e 6 dias.</details></li>
+</ol>
+`,
+
+"tego2022o#36": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir a crise hipertensiva na gestação.</li>
+<li>Escolher o anti-hipertensivo de ação rápida e a dose.</li>
+<li>Diferenciar o papel do sulfato de magnésio e dos anti-hipertensivos.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Crise hipertensiva</dt>
+<dd>PA sistólica de 160 ou mais, ou diastólica de 110 ou mais, confirmada em 15 minutos.</dd>
+<dt>Hidralazina</dt>
+<dd>Vasodilatador venoso; 5 mg a cada 20 minutos, até 30 mg.</dd>
+<dt>Nifedipina de liberação imediata</dt>
+<dd>10 mg por via oral a cada 20 a 30 minutos; não sublingual.</dd>
+<dt>Meta pressórica</dt>
+<dd>Reduzir para 140 a 150 por 90 a 100, sem quedas bruscas.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na pré-eclâmpsia, a pressão de <strong>160 por 110 ou mais</strong> é uma emergência: o risco é o <strong>acidente vascular cerebral hemorrágico</strong>, principal causa de morte materna nessa doença. O tratamento deve começar em até 30 a 60 minutos.</p>
+<p>O <strong>sulfato de magnésio não baixa a pressão</strong>: ele previne e trata a convulsão. Por isso a crise exige um anti-hipertensivo de ação rápida. As opções de primeira linha são a <strong>hidralazina venosa</strong>, 5 mg a cada 20 minutos, a <strong>nifedipina oral de liberação imediata</strong>, 10 mg a cada 20 a 30 minutos, e o labetalol venoso.</p>
+<p>A meta é uma queda gradual, para cerca de <strong>140 a 150 por 90 a 100</strong>, porque a queda brusca reduz o fluxo placentário e pode causar sofrimento fetal. A nifedipina retard e a metildopa são drogas de manutenção, de efeito lento.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Depois do magnésio, meça a pressão de novo. Se ela continua em 160 por 110 ou mais, o anti-hipertensivo de ação rápida não pode esperar.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Crise: 160 por 110 ou mais; tratar em até 60 minutos.</li>
+<li>Magnésio não é anti-hipertensivo.</li>
+<li>Hidralazina 5 mg venosa, nifedipina oral de liberação imediata ou labetalol.</li>
+<li>Meta: 140 a 150 por 90 a 100, sem queda brusca.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a dose inicial de hidralazina na crise hipertensiva? <details><summary>Resposta</summary>5 mg por via venosa, repetida a cada 20 minutos.</details></li>
+<li>O sulfato de magnésio controla a pressão? <details><summary>Resposta</summary>Não; ele previne a convulsão, e a pressão exige anti-hipertensivo.</details></li>
+</ol>
+`,
+
+"tego2022o#37": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Prescrever o sulfato de magnésio nos esquemas de Zuspan e de Pritchard.</li>
+<li>Conduzir a convulsão recorrente durante a sulfatação.</li>
+<li>Monitorar e tratar a intoxicação por magnésio.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Esquema de Zuspan</dt>
+<dd>Ataque de 4 g venoso e manutenção de 1 g/h em bomba.</dd>
+<dt>Esquema de Pritchard</dt>
+<dd>Ataque de 4 g venoso e 10 g intramuscular; manutenção de 5 g intramuscular a cada 4 horas.</dd>
+<dt>Convulsão recorrente</dt>
+<dd>Tratada com 2 g venosos adicionais e aumento da manutenção para 2 g/h.</dd>
+<dt>Gluconato de cálcio</dt>
+<dd>Antídoto da intoxicação por magnésio; 1 g venoso lento.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>sulfato de magnésio</strong> é a droga de escolha para prevenir e tratar a eclâmpsia. No esquema de <strong>Zuspan</strong>, o ataque é de 4 g venosos e a manutenção de 1 g/h; no de <strong>Pritchard</strong>, a manutenção é intramuscular. A sulfatação dura 24 horas depois do parto ou da última convulsão.</p>
+<p>Se a paciente <strong>convulsiona de novo</strong> durante a manutenção, ela recebe <strong>2 g venosos</strong> em bolus lento e a manutenção sobe para <strong>2 g/h</strong>. Convulsões que persistem apesar disso exigem outra droga, como o benzodiazepínico, e investigação por imagem de outra causa.</p>
+<p>A vigilância é clínica: <strong>reflexo patelar presente</strong>, diurese acima de 25 mL/h e frequência respiratória acima de 12. A perda do reflexo é o primeiro sinal de intoxicação; a depressão respiratória vem depois. O tratamento é suspender o magnésio e dar <strong>gluconato de cálcio</strong>.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na insuficiência renal, o magnésio se acumula. Reduza a manutenção e acompanhe a magnesemia e o reflexo patelar com mais frequência.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Zuspan: 4 g de ataque e 1 g/h; Pritchard: manutenção intramuscular.</li>
+<li>Nova convulsão: 2 g venosos e manutenção de 2 g/h.</li>
+<li>Vigiar reflexo patelar, diurese e respiração.</li>
+<li>Intoxicação: suspender e dar gluconato de cálcio.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a conduta na nova convulsão durante o magnésio? <details><summary>Resposta</summary>2 g venosos adicionais e manutenção aumentada para 2 g/h.</details></li>
+<li>Qual é o primeiro sinal de intoxicação por magnésio? <details><summary>Resposta</summary>A perda do reflexo patelar.</details></li>
+</ol>
+`,
+
+"tego2022o#38": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Identificar as gestantes de alto risco para pré-eclâmpsia.</li>
+<li>Prescrever a profilaxia com ácido acetilsalicílico e cálcio.</li>
+<li>Planejar a gestação da mulher hipertensa crônica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Fatores de alto risco</dt>
+<dd>Pré-eclâmpsia prévia, hipertensão crônica, diabetes, doença renal, lúpus, síndrome antifosfolípide, gestação múltipla.</dd>
+<dt>AAS em dose baixa</dt>
+<dd>100 a 150 mg à noite, de 12 a 16 semanas até 36 semanas.</dd>
+<dt>Cálcio</dt>
+<dd>1 a 2 g ao dia para gestantes com baixa ingestão.</dd>
+<dt>Consulta pré-concepcional</dt>
+<dd>Momento de ajustar drogas e controlar doenças antes da gestação.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A pré-eclâmpsia pode ser parcialmente prevenida. As gestantes com <strong>um fator de alto risco</strong>, como <strong>pré-eclâmpsia prévia</strong> ou <strong>hipertensão crônica</strong>, ou com dois ou mais fatores moderados, recebem <strong>AAS em dose baixa</strong>, que reduz a pré-eclâmpsia pré-termo em até 60% quando iniciado cedo.</p>
+<p>O AAS é dado à noite, de <strong>12 a 16 semanas</strong> até 36 semanas. O <strong>cálcio</strong> é associado nas mulheres com baixa ingestão. A heparina não previne a pré-eclâmpsia, salvo na síndrome antifosfolípide, e o Doppler das artérias uterinas não é necessário quando a história já define o risco.</p>
+<p>A hipertensa crônica deve planejar a gestação: trocar inibidores da enzima de conversão e bloqueadores do receptor da angiotensina, que são teratogênicos, por metildopa, nifedipina ou labetalol, controlar a pressão e avaliar a função renal.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na primeira consulta, marque os fatores de risco para pré-eclâmpsia. Se houver indicação, prescreva o AAS antes de 16 semanas, não depois do primeiro sinal da doença.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Pré-eclâmpsia prévia e hipertensão crônica: alto risco.</li>
+<li>AAS 100 a 150 mg à noite, de 12 a 16 até 36 semanas.</li>
+<li>Cálcio na baixa ingestão; heparina não previne.</li>
+<li>Hipertensa: trocar IECA e BRA antes de engravidar.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quando iniciar o AAS para prevenir a pré-eclâmpsia? <details><summary>Resposta</summary>Entre 12 e 16 semanas, mantido até 36 semanas.</details></li>
+<li>A heparina previne a pré-eclâmpsia? <details><summary>Resposta</summary>Não, exceto na síndrome antifosfolípide.</details></li>
+</ol>
+`,
+
+"tego2022o#39": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir a restrição de crescimento fetal precoce e tardia.</li>
+<li>Interpretar a relação cerebroplacentária.</li>
+<li>Decidir o momento e a via do parto na restrição tardia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Restrição de crescimento fetal</dt>
+<dd>Peso ou circunferência abdominal abaixo do percentil 3, ou abaixo do 10 com Doppler alterado.</dd>
+<dt>Relação cerebroplacentária</dt>
+<dd>Índice de pulsatilidade da artéria cerebral média dividido pelo da umbilical.</dd>
+<dt>Centralização</dt>
+<dd>Redistribuição do fluxo para o cérebro na hipóxia; relação cerebroplacentária abaixo do normal.</dd>
+<dt>Ducto venoso</dt>
+<dd>Doppler que orienta o parto na restrição precoce, antes de 32 semanas.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A restrição de crescimento é <strong>precoce</strong> quando diagnosticada antes de 32 semanas e <strong>tardia</strong> depois. Na precoce, a insuficiência placentária é grave, a artéria umbilical se altera e o ducto venoso orienta o momento do parto. Na tardia, a umbilical costuma ser normal, e o sinal de hipóxia é a <strong>centralização</strong>.</p>
+<p>O peso fetal <strong>abaixo do percentil 3</strong> define a restrição por si só. A <strong>relação cerebroplacentária</strong> baixa indica que o feto desvia sangue para o cérebro e se associa a sofrimento no parto e a resultados neonatais piores.</p>
+<p>Na restrição tardia com centralização ou abaixo do p3, o parto é indicado com <strong>37 semanas</strong>. A via é obstétrica: a <strong>indução</strong> com monitorização contínua é possível quando a cardiotocografia e o líquido estão normais, com cesariana diante de sinais de sofrimento.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>No feto pequeno a termo, peça sempre a artéria cerebral média junto com a umbilical. A umbilical normal não garante um feto bem oxigenado.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Precoce: antes de 32 semanas, guiada pela umbilical e pelo ducto venoso.</li>
+<li>Tardia: umbilical normal, centralização como sinal de hipóxia.</li>
+<li>Abaixo do p3 ou centralizado: parto com 37 semanas.</li>
+<li>Indução com monitorização contínua é possível.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que indica a relação cerebroplacentária abaixo de 1? <details><summary>Resposta</summary>Centralização do fluxo, sinal de hipóxia fetal.</details></li>
+<li>Qual é a via de parto na restrição tardia com cardiotocografia normal? <details><summary>Resposta</summary>A indução com monitorização contínua.</details></li>
+</ol>
+`,
+
+"tego2022o#40": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Aplicar o protocolo brasileiro de rastreamento do diabetes na gestação.</li>
+<li>Interpretar a glicemia de jejum e o TOTG de 75 g.</li>
+<li>Diferenciar o diabetes gestacional do diabetes prévio.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Glicemia de jejum inicial</dt>
+<dd>Na primeira consulta: de 92 a 125 mg/dL indica diabetes gestacional; 126 ou mais, diabetes prévio.</dd>
+<dt>TOTG de 75 g</dt>
+<dd>Entre 24 e 28 semanas, com jejum, uma e duas horas.</dd>
+<dt>Critérios da IADPSG</dt>
+<dd>Jejum de 92, uma hora de 180 e duas horas de 153 mg/dL; um valor alterado basta.</dd>
+<dt>Diabetes prévio</dt>
+<dd>Diabetes já existente, identificado na gestação; jejum de 126 ou mais, ou glicada de 6,5% ou mais.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>No protocolo brasileiro com viabilidade técnica total, toda gestante faz a <strong>glicemia de jejum</strong> na primeira consulta. Valores de 92 a 125 mg/dL fecham o diagnóstico de diabetes gestacional; de 126 ou mais, de diabetes prévio à gestação.</p>
+<p>Se a glicemia inicial é normal, faz-se o <strong>TOTG com 75 g</strong> entre <strong>24 e 28 semanas</strong>, quando a resistência à insulina induzida pelos hormônios placentários já se manifesta. Os limites são <strong>92, 180 e 153 mg/dL</strong>, e um valor alterado basta. A gestante que chega depois de 28 semanas faz o TOTG imediatamente.</p>
+<p>A hemoglobina glicada ajuda a identificar o diabetes prévio, mas não diagnostica o gestacional. Onde o TOTG não está disponível, usa-se a glicemia de jejum entre 24 e 28 semanas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Gestante com 21 semanas e sem exames: peça a glicemia de jejum agora e agende o TOTG para 24 a 28 semanas.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Primeira consulta: glicemia de jejum.</li>
+<li>TOTG de 75 g entre 24 e 28 semanas.</li>
+<li>Limites 92, 180 e 153; um valor alterado basta.</li>
+<li>Glicada não diagnostica o diabetes gestacional.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quando se faz o TOTG de 75 g? <details><summary>Resposta</summary>Entre 24 e 28 semanas.</details></li>
+<li>Quais são os limites do TOTG na gestação? <details><summary>Resposta</summary>Jejum 92, uma hora 180 e duas horas 153 mg/dL.</details></li>
+</ol>
+`,
+
+"tego2022o#41": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conduzir o tratamento do diabetes gestacional no pós-parto.</li>
+<li>Reclassificar a mulher com o TOTG pós-parto.</li>
+<li>Orientar o seguimento de longo prazo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Diabetes gestacional</dt>
+<dd>Hiperglicemia que surge na gestação e geralmente desaparece após o parto.</dd>
+<dt>TOTG pós-parto</dt>
+<dd>Teste com 75 g entre 4 e 12 semanas após o parto, com critérios de não gestante.</dd>
+<dt>Pré-diabetes</dt>
+<dd>Jejum de 100 a 125 ou duas horas de 140 a 199 mg/dL.</dd>
+<dt>Risco futuro</dt>
+<dd>Até metade das mulheres terá diabetes tipo 2 nos anos seguintes.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O diabetes gestacional é causado pela <strong>resistência à insulina</strong> que os hormônios placentários provocam. Com a saída da placenta, a glicemia volta ao normal em horas ou dias. Por isso a <strong>insulina é suspensa</strong> depois do parto, e a glicemia capilar de jejum é acompanhada até a alta.</p>
+<p>A reclassificação é feita com o <strong>TOTG de 75 g</strong> entre <strong>4 e 12 semanas</strong> pós-parto, em geral com seis semanas, usando os critérios de fora da gestação. A amamentação reduz o risco de diabetes futuro e deve ser estimulada.</p>
+<p>Até metade dessas mulheres desenvolve <strong>diabetes tipo 2</strong>. O seguimento inclui a glicemia a cada um a três anos, o controle do peso e a atividade física. No diabetes <strong>prévio</strong>, a insulina não é suspensa: a dose cai pela metade no pós-parto.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Antes da alta, entregue o pedido do TOTG de seis semanas. Muitas mulheres não voltam se o exame não sai marcado da maternidade.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Diabetes gestacional: suspender a insulina após o parto.</li>
+<li>Glicemia capilar de jejum até a alta.</li>
+<li>TOTG de 75 g entre 4 e 12 semanas.</li>
+<li>Seguimento anual a trienal pelo risco de diabetes tipo 2.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que fazer com a insulina do diabetes gestacional após o parto? <details><summary>Resposta</summary>Suspender, acompanhando a glicemia até a alta.</details></li>
+<li>Quando reavaliar com o TOTG? <details><summary>Resposta</summary>Entre 4 e 12 semanas após o parto, em geral com seis semanas.</details></li>
+</ol>
+`,
+
+"tego2022o#42": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir a via de parto da gestante com HIV pela carga viral.</li>
+<li>Indicar a zidovudina venosa no parto.</li>
+<li>Planejar os cuidados com o recém-nascido.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Carga viral</dt>
+<dd>Quantidade de RNA do HIV no plasma; avaliada a partir de 34 semanas para decidir a via.</dd>
+<dt>Zidovudina venosa</dt>
+<dd>Dada no parto quando a carga viral é detectável ou desconhecida.</dd>
+<dt>Cesariana eletiva</dt>
+<dd>Antes do trabalho de parto e com bolsa íntegra; indicada com carga de 1.000 cópias ou mais ou desconhecida.</dd>
+<dt>Profilaxia do recém-nascido</dt>
+<dd>Antirretroviral oral nas primeiras horas de vida, conforme o risco.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>terapia antirretroviral</strong> com carga viral suprimida reduz a transmissão vertical a menos de 1%. A via de parto é decidida pela carga viral a partir de <strong>34 semanas</strong>: abaixo de 1.000 cópias, a via é obstétrica; com 1.000 ou mais, ou desconhecida, faz-se a <strong>cesariana eletiva</strong> com 38 semanas.</p>
+<p>A <strong>zidovudina venosa</strong> no parto é indicada quando a carga viral é detectável ou desconhecida. Com carga <strong>abaixo de 50 cópias</strong> e boa adesão, o protocolo brasileiro a dispensa. A terapia oral é mantida no horário de sempre, inclusive no dia do parto.</p>
+<p>No parto vaginal, evitam-se a amniotomia, os procedimentos invasivos e o trabalho de parto prolongado com bolsa rota. O recém-nascido recebe a profilaxia oral, e a <strong>amamentação é contraindicada</strong>, com inibição da lactação pela cabergolina.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na admissão da gestante com HIV, a primeira pergunta é a carga viral mais recente. Ela decide a via de parto e o uso da zidovudina venosa.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Carga viral a partir de 34 semanas decide a via.</li>
+<li>Abaixo de 1.000: via obstétrica; 1.000 ou mais: cesariana eletiva.</li>
+<li>Zidovudina venosa só com carga detectável ou desconhecida.</li>
+<li>Recém-nascido: profilaxia oral; amamentação contraindicada.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quando a zidovudina venosa é dispensada no parto? <details><summary>Resposta</summary>Com carga viral abaixo de 50 cópias após 34 semanas e boa adesão.</details></li>
+<li>Quando a cesariana eletiva é indicada? <details><summary>Resposta</summary>Com carga viral de 1.000 cópias ou mais, ou desconhecida.</details></li>
+</ol>
+`,
+
+"tego2022o#43": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer as manifestações da sífilis em cada fase.</li>
+<li>Interpretar os testes treponêmicos e não treponêmicos.</li>
+<li>Tratar a sífilis na gestante e prevenir a forma congênita.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Sífilis primária</dt>
+<dd>Cancro duro: úlcera única, indolor, de fundo limpo, no local de inoculação.</dd>
+<dt>Sífilis secundária</dt>
+<dd>Disseminação: exantema palmoplantar, placas mucosas, alopecia, condiloma plano, febre.</dd>
+<dt>VDRL</dt>
+<dd>Teste não treponêmico, quantitativo; usado no seguimento do tratamento.</dd>
+<dt>Penicilina benzatina</dt>
+<dd>Única droga que trata o feto; 2,4 milhões UI por dose.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>sífilis secundária</strong> aparece semanas depois do cancro. O <em>Treponema pallidum</em> se dissemina e produz <strong>exantema maculopapular</strong> que atinge <strong>palmas e plantas</strong>, febre, linfadenopatia, <strong>placas mucosas</strong> na boca e nos genitais, <strong>alopecia em clareira</strong> e condiloma plano. As lesões úmidas são muito contagiosas.</p>
+<p>O diagnóstico usa um teste <strong>treponêmico</strong>, como o teste rápido, e um <strong>não treponêmico</strong>, como o VDRL, que tem títulos altos nessa fase e serve para o seguimento. Na gestante, o teste rápido positivo já autoriza o tratamento, sem esperar o segundo exame.</p>
+<p>O tratamento é a <strong>penicilina benzatina</strong>: dose única de 2,4 milhões UI na sífilis recente e três doses semanais na tardia ou de duração ignorada. O parceiro é tratado, e o VDRL é repetido mensalmente na gestação. A alergia à penicilina pede dessensibilização.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Exantema que pega a palma da mão numa gestante: peça o teste rápido de sífilis na hora. O tratamento no mesmo dia previne a sífilis congênita.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Secundária: exantema palmoplantar, placas mucosas, alopecia.</li>
+<li>Diagnóstico: treponêmico e VDRL.</li>
+<li>Penicilina benzatina: única droga que trata o feto.</li>
+<li>Tratar o parceiro e seguir com VDRL mensal.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual lesão de mucosa é típica da sífilis secundária? <details><summary>Resposta</summary>As placas mucosas, ricas em treponemas.</details></li>
+<li>Por que só a penicilina é aceita na gestante? <details><summary>Resposta</summary>Porque é a única droga que trata o feto.</details></li>
+</ol>
+`,
+
+"tego2022o#44": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Interpretar as sorologias de toxoplasmose na gestação.</li>
+<li>Usar o teste de avidez de IgG para datar a infecção.</li>
+<li>Indicar o tratamento e a investigação fetal.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>IgM residual</dt>
+<dd>IgM que persiste por meses ou anos após a infecção; não indica infecção recente.</dd>
+<dt>Avidez de IgG</dt>
+<dd>Força de ligação do anticorpo; alta indica infecção há mais de 3 a 4 meses.</dd>
+<dt>Espiramicina</dt>
+<dd>Reduz a transmissão para o feto; usada na infecção materna aguda.</dd>
+<dt>Amniocentese com PCR</dt>
+<dd>Pesquisa do parasita no líquido amniótico, a partir de 18 semanas.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A gestante com <strong>IgG reagente e IgM não reagente</strong> está imune. Com <strong>IgG e IgM negativas</strong>, é suscetível e recebe orientação de prevenção e repetição da sorologia. Com <strong>IgM reagente</strong>, a infecção pode ser recente ou antiga, porque a IgM pode persistir por muito tempo.</p>
+<p>O <strong>teste de avidez</strong> resolve. A <strong>avidez alta</strong> indica infecção há mais de 3 a 4 meses. Se o exame foi colhido antes de 16 semanas, a infecção é anterior à gestação, e o pré-natal segue sem tratamento. A <strong>avidez baixa</strong> sugere infecção recente, embora possa persistir, e pede espiramicina.</p>
+<p>Na infecção aguda materna, a <strong>espiramicina</strong> é iniciada logo, e a amniocentese com PCR investiga o feto. Se o feto está infectado, troca-se pelo esquema tríplice com sulfadiazina, pirimetamina e ácido folínico, a partir do segundo trimestre.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>IgM reagente no primeiro trimestre: peça a avidez na mesma amostra. A resposta rápida evita tratamento e ansiedade desnecessários.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>IgM pode persistir; não data a infecção sozinha.</li>
+<li>Avidez alta antes de 16 semanas: infecção prévia à gestação.</li>
+<li>Avidez baixa: possível infecção recente, espiramicina.</li>
+<li>Feto infectado: sulfadiazina, pirimetamina e ácido folínico.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que indica a avidez alta com 12 semanas? <details><summary>Resposta</summary>Infecção anterior à gestação, sem risco fetal.</details></li>
+<li>Qual droga reduz a transmissão na infecção aguda? <details><summary>Resposta</summary>A espiramicina.</details></li>
+</ol>
+`,
+
+"tego2022o#45": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Classificar a síndrome gripal na gestante quanto à gravidade.</li>
+<li>Reconhecer os sinais de alerta que indicam internação.</li>
+<li>Escolher o exame diagnóstico conforme o tempo de sintomas.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Síndrome gripal</dt>
+<dd>Febre com tosse, dor de garganta ou coriza.</dd>
+<dt>Síndrome respiratória aguda grave</dt>
+<dd>Síndrome gripal com dispneia, saturação abaixo de 95% ou desconforto respiratório.</dd>
+<dt>RT-PCR</dt>
+<dd>Detecta o RNA viral; exame de escolha na primeira semana de sintomas.</dd>
+<dt>Sorologia</dt>
+<dd>Detecta anticorpos a partir da segunda semana; não serve para a fase aguda.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A gestante e a puérpera são grupo de risco para as formas graves da influenza e da Covid-19. A síndrome gripal é avaliada pelos <strong>sinais vitais</strong>: frequência respiratória acima de 24, saturação abaixo de 95%, hipotensão, taquicardia, alteração do nível de consciência e piora progressiva indicam gravidade.</p>
+<p>A gestante com sinais de alerta é <strong>internada</strong> em isolamento, mesmo com bom estado geral, porque a piora pode ser rápida. A forma leve, com sinais vitais normais, é acompanhada em casa, com contato frequente com a unidade de saúde.</p>
+<p>Na primeira semana, o diagnóstico é feito pelo <strong>RT-PCR</strong> ou pelo teste rápido de antígeno, menos sensível. A sorologia não serve para a fase aguda. Na suspeita de influenza com sinais de gravidade, o oseltamivir é iniciado sem esperar o resultado.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Conte a frequência respiratória da gestante gripada. Acima de 24, mesmo com saturação normal, ela não deve ir para casa.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Gestante: grupo de risco para síndrome gripal grave.</li>
+<li>Alerta: FR acima de 24, saturação abaixo de 95%, hipotensão.</li>
+<li>Com alerta: internar em isolamento.</li>
+<li>Diagnóstico agudo: RT-PCR; sorologia não serve.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quais sinais indicam internar a gestante com síndrome gripal? <details><summary>Resposta</summary>Taquipneia, saturação baixa, hipotensão ou piora clínica.</details></li>
+<li>Qual exame confirma a Covid-19 no terceiro dia de sintomas? <details><summary>Resposta</summary>O RT-PCR.</details></li>
+</ol>
+`,
+
+"tego2022o#46": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Conduzir a gestante internada com Covid-19 moderada ou grave.</li>
+<li>Indicar a oxigenoterapia e a tromboprofilaxia.</li>
+<li>Decidir sobre a interrupção da gestação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Saturação-alvo</dt>
+<dd>95% ou mais na gestante, para proteger a oxigenação fetal.</dd>
+<dt>Tromboprofilaxia</dt>
+<dd>Heparina de baixo peso molecular profilática em toda gestante internada com Covid-19.</dd>
+<dt>D-dímero</dt>
+<dd>Normalmente elevado na gestação; não orienta a profilaxia.</dd>
+<dt>Corticoide</dt>
+<dd>Dexametasona ou equivalente na gestante que precisa de oxigênio.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A gestante com Covid-19 e <strong>dispneia, saturação abaixo de 95%</strong> ou taquipneia tem forma moderada a grave e é <strong>internada</strong>. A gestação, a imobilidade e a inflamação da Covid-19 somam o risco de trombose.</p>
+<p>O tratamento inclui <strong>oxigênio</strong> por cateter nasal para manter a saturação em 95% ou mais, posição prona ou lateral quando ajuda, <strong>heparina profilática</strong> sem depender do D-dímero e corticoide quando há necessidade de oxigênio. A vitalidade fetal é avaliada conforme a idade gestacional e a gravidade.</p>
+<p>A <strong>interrupção da gestação</strong> não melhora a função respiratória por si e se faz por indicação obstétrica, por sofrimento fetal ou pela insuficiência respiratória refratária. A vacinação é a melhor proteção e é recomendada em qualquer fase da gestação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Toda gestante internada com Covid-19 sai da admissão com a heparina profilática prescrita, salvo sangramento ou outra contraindicação.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Dispneia e saturação abaixo de 95%: internar.</li>
+<li>Oxigênio para saturação de 95% ou mais.</li>
+<li>Heparina profilática sem depender do D-dímero.</li>
+<li>Parto por indicação obstétrica ou falência respiratória refratária.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>A heparina na gestante internada com Covid-19 depende do D-dímero? <details><summary>Resposta</summary>Não; é dada a todas, salvo contraindicação.</details></li>
+<li>Qual é a saturação-alvo na gestante? <details><summary>Resposta</summary>95% ou mais.</details></li>
+</ol>
+`,
+
+"tego2022o#47": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar bacteriúria assintomática, cistite e pielonefrite na gestação.</li>
+<li>Escolher o antibiótico seguro pelo antibiograma.</li>
+<li>Indicar a profilaxia na infecção urinária de repetição.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Bacteriúria assintomática</dt>
+<dd>Urocultura positiva sem sintomas; tratada na gestação para prevenir a pielonefrite.</dd>
+<dt>Cistite</dt>
+<dd>Disúria, polaciúria e urgência, sem febre nem dor lombar.</dd>
+<dt>Pielonefrite</dt>
+<dd>Febre, dor lombar e Giordano positivo; internação e antibiótico venoso.</dd>
+<dt>Profilaxia</dt>
+<dd>Nitrofurantoína ou cefalexina em dose baixa à noite após infecções de repetição.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na gestação, a progesterona dilata os ureteres e o útero comprime as vias urinárias, e a infecção sobe com facilidade. Por isso a <strong>bacteriúria assintomática</strong> é rastreada com urocultura e tratada, e a <strong>cistite</strong> é tratada pelo antibiograma, com drogas seguras: amoxicilina, ampicilina, cefalexina, nitrofurantoína e fosfomicina.</p>
+<p>A <strong>pielonefrite</strong> pede internação, hidratação e antibiótico venoso, como a ceftriaxona, até 48 horas sem febre, completando 10 a 14 dias por via oral. As <strong>quinolonas</strong> são evitadas pelo efeito sobre a cartilagem observado em animais.</p>
+<p>Depois de <strong>duas ou mais</strong> infecções na gestação, ou de uma pielonefrite, indica-se a <strong>profilaxia</strong> com nitrofurantoína ou cefalexina em dose baixa à noite até o fim da gestação ou o puerpério, evitando a nitrofurantoína perto do termo. A urocultura de controle é repetida.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Depois de tratar a infecção urinária da gestante, peça a urocultura de controle. A bacteriúria persistente é o que leva à pielonefrite.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Bacteriúria assintomática e cistite: tratar pelo antibiograma.</li>
+<li>Pielonefrite: internar e antibiótico venoso.</li>
+<li>Quinolonas evitadas na gestação.</li>
+<li>Repetição: profilaxia com nitrofurantoína ou cefalexina.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Quando indicar profilaxia da infecção urinária na gestação? <details><summary>Resposta</summary>Após duas ou mais infecções ou após uma pielonefrite.</details></li>
+<li>Por que evitar o norfloxacino na gestante? <details><summary>Resposta</summary>Porque as quinolonas afetam a cartilagem em crescimento em animais.</details></li>
+</ol>
+`,
+
+"tego2022o#48": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer os riscos da doença falciforme na gestação.</li>
+<li>Ajustar as medicações e as vacinas no pré-natal.</li>
+<li>Planejar a vigilância materna e fetal.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Hidroxiureia</dt>
+<dd>Aumenta a hemoglobina fetal e reduz as crises; teratogênica em animais, suspensa na gestação.</dd>
+<dt>Asplenia funcional</dt>
+<dd>Perda da função do baço por infartos; risco de infecção por germes encapsulados.</dd>
+<dt>Síndrome torácica aguda</dt>
+<dd>Dor torácica, febre e infiltrado pulmonar; complicação grave.</dd>
+<dt>Aloimunização</dt>
+<dd>Anticorpos contra hemácias, comuns nas politransfundidas.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A gestação na <strong>doença falciforme</strong> tem mais crises dolorosas, síndrome torácica aguda, infecções, trombose, pré-eclâmpsia, restrição de crescimento, prematuridade e morte materna. O pré-natal é de alto risco, com hematologista.</p>
+<p>A <strong>hidroxiureia</strong> é suspensa idealmente três meses antes da concepção e, na gestação não planejada, assim que a gestação é diagnosticada. O <strong>ácido fólico</strong> em dose alta começa desde o início. O ferro só é dado com deficiência comprovada, pelo risco de sobrecarga.</p>
+<p>A <strong>asplenia funcional</strong> exige vacinas em dia: <strong>pneumocócica</strong>, meningocócica, Haemophilus, influenza e hepatite B. A pesquisa de anticorpos irregulares é feita na primeira consulta, pela história de transfusões. O AAS em dose baixa reduz a pré-eclâmpsia, e a heparina profilática é considerada nas internações.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Gestante falciforme com dor torácica e febre: pense em síndrome torácica aguda. Oxigênio, analgesia, antibiótico e transfusão não podem atrasar.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Suspender a hidroxiureia na gestação.</li>
+<li>Ácido fólico em dose alta desde o início; ferro só se faltar.</li>
+<li>Vacinas pela asplenia, incluindo a pneumocócica.</li>
+<li>Anticorpos irregulares na primeira consulta; AAS em dose baixa.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que fazer com a hidroxiureia ao diagnosticar a gestação? <details><summary>Resposta</summary>Suspender imediatamente.</details></li>
+<li>Por que vacinar contra o pneumococo? <details><summary>Resposta</summary>Pela asplenia funcional, com risco de infecção grave.</details></li>
+</ol>
+`,
+
+"tego2022o#49": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a anemia na gestação pelos limites próprios.</li>
+<li>Diferenciar as anemias pelo VCM e pela ferritina.</li>
+<li>Prescrever as doses profilática e terapêutica de ferro.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Anemia na gestação</dt>
+<dd>Hemoglobina abaixo de 11 g/dL.</dd>
+<dt>Ferritina</dt>
+<dd>Reflete os estoques de ferro; abaixo de 30 ng/mL indica deficiência.</dd>
+<dt>Dose profilática</dt>
+<dd>30 a 60 mg de ferro elementar ao dia para toda gestante.</dd>
+<dt>Dose terapêutica</dt>
+<dd>120 a 180 mg de ferro elementar ao dia na anemia ferropriva.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na gestação, o volume plasmático aumenta mais que a massa de hemácias, e a hemoglobina cai: é a hemodiluição. A anemia é definida por <strong>hemoglobina abaixo de 11 g/dL</strong>. A causa mais comum é a <strong>deficiência de ferro</strong>, pela demanda do feto, da placenta e da expansão da massa eritrocitária.</p>
+<p>A <strong>anemia ferropriva</strong> é microcítica e hipocrômica, com <strong>ferritina baixa</strong>. A talassemia também é microcítica, mas com ferritina normal e diagnóstico pela eletroforese de hemoglobina. A megaloblástica é macrocítica.</p>
+<p>Toda gestante recebe a <strong>dose profilática</strong> de ferro. Na anemia, usa-se a <strong>dose terapêutica de 120 a 180 mg</strong> de ferro elementar ao dia, longe das refeições, com controle em quatro a oito semanas. O ferro venoso é indicado na intolerância, na falta de resposta ou na anemia grave no terceiro trimestre.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Anemia que não melhora com ferro oral: confira a adesão, a forma de tomar e a ferritina. Se tudo estiver certo, pense em talassemia ou em perda de sangue.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Anemia: hemoglobina abaixo de 11 g/dL.</li>
+<li>Ferropriva: microcítica, ferritina baixa.</li>
+<li>Profilaxia de 30 a 60 mg; tratamento de 120 a 180 mg ao dia.</li>
+<li>Ferro venoso na intolerância ou na anemia grave tardia.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a dose terapêutica de ferro elementar? <details><summary>Resposta</summary>De 120 a 180 mg ao dia.</details></li>
+<li>Como diferenciar ferropriva de talassemia? <details><summary>Resposta</summary>Pela ferritina, baixa na ferropriva e normal na talassemia.</details></li>
+</ol>
+`,
+
+"tego2022o#50": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Explicar por que a asma deve ser bem controlada na gestação.</li>
+<li>Tratar a crise de asma na gestante.</li>
+<li>Manter o tratamento de controle com segurança.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Salbutamol</dt>
+<dd>Broncodilatador de ação curta; até três doses na primeira hora da crise.</dd>
+<dt>Corticoide inalatório</dt>
+<dd>Base do controle da asma; a budesonida tem mais dados na gestação.</dd>
+<dt>Corticoide sistêmico</dt>
+<dd>Usado na crise que não responde bem ao broncodilatador.</dd>
+<dt>Hipoxemia materna</dt>
+<dd>Reduz a oxigenação fetal; mais perigosa que os medicamentos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>Na gestação, a asma melhora em um terço das mulheres, piora em um terço e fica igual no restante. A asma <strong>mal controlada</strong> aumenta a pré-eclâmpsia, a prematuridade e a restrição de crescimento. O risco dos remédios é muito menor que o da hipóxia.</p>
+<p>Na <strong>crise</strong>, o tratamento é o mesmo de fora da gestação. O <strong>salbutamol inalatório</strong>, com espaçador ou nebulização, é repetido <strong>até três vezes na primeira hora</strong>, com oxigênio para saturação de 95% ou mais e corticoide sistêmico se a resposta for incompleta. A aminofilina não é usada.</p>
+<p>O controle usa o <strong>corticoide inalatório</strong>, de preferência a budesonida, e, se necessário, o broncodilatador de ação longa associado. A gestante não deve suspender a medicação de controle por medo, e a vacina da influenza é indicada.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Muitas gestantes param a bombinha de controle por medo. Pergunte a adesão e explique que a crise faz mais mal ao bebê que o remédio.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Asma mal controlada: mais complicações maternas e fetais.</li>
+<li>Crise: salbutamol até três doses na primeira hora.</li>
+<li>Oxigênio para saturação de 95% ou mais; corticoide sistêmico se preciso.</li>
+<li>Controle com corticoide inalatório, sem suspender.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o tratamento inicial da crise de asma na gestante? <details><summary>Resposta</summary>Salbutamol inalatório, até três doses na primeira hora.</details></li>
+<li>A gestante deve suspender o corticoide inalatório? <details><summary>Resposta</summary>Não; o controle da asma protege a mãe e o feto.</details></li>
+</ol>
+`,
+
+"tego2022o#51": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Listar as dermatoses específicas da gestação.</li>
+<li>Diferenciá-las pela época, pela localização e pelo tipo de lesão.</li>
+<li>Reconhecer as que trazem risco fetal.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Erupção polimórfica da gravidez</dt>
+<dd>Pápulas e placas urticariformes nas estrias, no fim da gestação; sem risco fetal.</dd>
+<dt>Penfigoide gestacional</dt>
+<dd>Doença autoimune com vesículas e bolhas que começam em torno do umbigo.</dd>
+<dt>Erupção atópica da gravidez</dt>
+<dd>Eczema ou pápulas pruriginosas mais cedo, em quem tem atopia.</dd>
+<dt>Colestase intra-hepática</dt>
+<dd>Prurido sem lesões primárias, com ácidos biliares elevados; risco fetal.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>erupção polimórfica da gravidez</strong> é a dermatose específica mais comum. Aparece no <strong>terceiro trimestre</strong>, sobretudo na primigesta e na gestação múltipla, com pápulas e placas muito pruriginosas que começam <strong>nas estrias</strong> e poupam o umbigo. Não traz risco ao feto e é tratada com corticoide tópico, emolientes e anti-histamínico.</p>
+<p>O <strong>penfigoide gestacional</strong> começa em torno do <strong>umbigo</strong> e evolui com <strong>vesículas e bolhas tensas</strong>. É autoimune, pede corticoide sistêmico e se associa a prematuridade e restrição de crescimento. A <strong>erupção atópica</strong> aparece mais cedo, nas dobras, em quem tem história de atopia.</p>
+<p>A <strong>colestase</strong> dá prurido intenso nas palmas e plantas, sem lesões primárias, e exige dosar os ácidos biliares. A psoríase pustulosa tem pústulas com febre e mal-estar e pede corticoide sistêmico e suporte.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Olhe o umbigo. Lesões nas estrias que poupam o umbigo sugerem erupção polimórfica; lesões que começam nele sugerem penfigoide.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Polimórfica: estrias, terceiro trimestre, sem risco fetal.</li>
+<li>Penfigoide: umbigo, bolhas, corticoide sistêmico, risco fetal.</li>
+<li>Atópica: mais cedo, dobras, história de atopia.</li>
+<li>Prurido sem lesão: pensar em colestase.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Onde começa a erupção polimórfica da gravidez? <details><summary>Resposta</summary>Nas estrias do abdome, poupando o umbigo.</details></li>
+<li>Qual dermatose tem bolhas periumbilicais? <details><summary>Resposta</summary>O penfigoide gestacional.</details></li>
+</ol>
+`,
+
+"tego2022o#52": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Interpretar a função tireoidiana no primeiro trimestre.</li>
+<li>Diferenciar a tireotoxicose gestacional transitória da doença de Graves.</li>
+<li>Conduzir a tireotoxicose transitória.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Tireotoxicose gestacional transitória</dt>
+<dd>TSH suprimido e T4 livre alto pelo estímulo do hCG; resolve até 14 a 18 semanas.</dd>
+<dt>hCG</dt>
+<dd>Hormônio placentário parecido com o TSH; pico entre 10 e 12 semanas.</dd>
+<dt>TRAb</dt>
+<dd>Anticorpo contra o receptor do TSH; positivo na doença de Graves.</dd>
+<dt>Propiltiouracil</dt>
+<dd>Antitireoidiano preferido no primeiro trimestre da doença de Graves; risco de hepatotoxicidade.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>hCG</strong> estimula o receptor do TSH. No primeiro trimestre, quando o hCG está no pico, o TSH cai, e em algumas gestantes o T4 livre sobe. Nos estados de hCG muito alto, como a <strong>hiperêmese</strong>, a gestação múltipla e a mola, surge a <strong>tireotoxicose gestacional transitória</strong>.</p>
+<p>Ela não é autoimune: não há bócio, oftalmopatia nem TRAb, e os sintomas são leves. A conduta é <strong>observar</strong>, tratar os vômitos, usar betabloqueador por pouco tempo se houver palpitações e <strong>repetir TSH e T4 livre em duas a três semanas</strong>. O quadro some com a queda do hCG.</p>
+<p>A <strong>doença de Graves</strong> tem história prévia, bócio, oftalmopatia e TRAb positivo. Ela é tratada com antitireoidiano: propiltiouracil no primeiro trimestre e metimazol depois.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>TSH suprimido com hiperêmese no primeiro trimestre: não comece antitireoidiano. Procure sinais de Graves e repita os exames depois do pico do hCG.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>hCG alto estimula a tireoide no primeiro trimestre.</li>
+<li>Transitória: sem bócio, sem oftalmopatia, TRAb negativo.</li>
+<li>Observar e repetir os exames em duas a três semanas.</li>
+<li>Graves: antitireoidiano, propiltiouracil no primeiro trimestre.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual hormônio causa a tireotoxicose gestacional transitória? <details><summary>Resposta</summary>O hCG, pela semelhança com o TSH.</details></li>
+<li>Qual é a conduta nesse quadro? <details><summary>Resposta</summary>Observar e repetir TSH e T4 livre em duas a três semanas.</details></li>
+</ol>
+`,
+
+"tego2022o#53": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Usar os limites de TSH próprios da gestação.</li>
+<li>Indicar o tratamento do hipotireoidismo franco e do subclínico.</li>
+<li>Ajustar a levotiroxina ao longo da gestação.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Limite de TSH no primeiro trimestre</dt>
+<dd>4,0 mU/L quando não há referência local própria.</dd>
+<dt>Hipotireoidismo franco</dt>
+<dd>TSH elevado com T4 livre baixo; sempre tratado.</dd>
+<dt>Hipotireoidismo subclínico</dt>
+<dd>TSH elevado com T4 livre normal; tratamento conforme o TSH e o anti-TPO.</dd>
+<dt>Anti-TPO</dt>
+<dd>Anticorpo antitireoidiano; quando positivo, aumenta o risco de perda gestacional.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>No primeiro trimestre, o feto depende do <strong>T4 materno</strong> para o desenvolvimento do sistema nervoso, porque a tireoide fetal só começa a funcionar por volta de 12 semanas. O hipotireoidismo materno se associa a abortamento, parto prematuro, pré-eclâmpsia e pior desenvolvimento neurológico.</p>
+<p>O <strong>hipotireoidismo franco</strong>, com TSH alto e T4 livre baixo, é sempre tratado. No <strong>subclínico</strong>, trata-se com TSH acima de 10 mU/L, ou acima do limite com anti-TPO positivo, e considera-se o tratamento nas demais situações, sobretudo com perdas anteriores.</p>
+<p>A dose inicial no quadro leve é de <strong>50 mcg/dia de levotiroxina</strong>; no franco, de cerca de 1,6 mcg/kg/dia. O TSH é medido a cada quatro semanas até a 20ª semana, com alvo abaixo de 2,5 mU/L. A hipotireoidea que engravida aumenta a dose em 20 a 30% logo que confirma a gestação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Oriente a mulher em uso de levotiroxina a tomar dois comprimidos extras por semana assim que o teste de gravidez der positivo, e a procurar o pré-natal para ajustar a dose.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Primeiro trimestre: feto depende do T4 materno.</li>
+<li>Franco: tratar sempre.</li>
+<li>Subclínico: tratar com TSH acima de 10 ou anti-TPO positivo; considerar nos demais.</li>
+<li>Levotiroxina 50 mcg/dia no quadro leve; TSH a cada quatro semanas.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o limite de TSH no primeiro trimestre sem referência local? <details><summary>Resposta</summary>4,0 mU/L.</details></li>
+<li>Qual é o alvo de TSH na gestante tratada? <details><summary>Resposta</summary>Abaixo de 2,5 mU/L.</details></li>
+</ol>
+`,
+
+"tego2022o#54": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diagnosticar a colestase intra-hepática da gestação.</li>
+<li>Estratificar o risco pelo nível dos ácidos biliares.</li>
+<li>Definir o tratamento e o momento do parto.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Colestase intra-hepática da gestação</dt>
+<dd>Prurido sem lesões primárias com ácidos biliares acima de 10 µmol/L.</dd>
+<dt>Ácidos biliares</dt>
+<dd>Marcador diagnóstico e de risco; 100 µmol/L ou mais, risco alto de óbito fetal.</dd>
+<dt>Ácido ursodesoxicólico</dt>
+<dd>Melhora o prurido e as provas hepáticas.</dd>
+<dt>GGT</dt>
+<dd>Normal na maioria dos casos; elevada sugere outra doença hepática.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A colestase intra-hepática aparece no <strong>terceiro trimestre</strong>, com <strong>prurido nas palmas e plantas</strong>, pior à noite, sem lesões de pele além das escoriações. Os <strong>ácidos biliares</strong> acima de 10 µmol/L confirmam o diagnóstico, e as transaminases podem subir. A gestação múltipla, a fertilização e a história familiar são fatores de risco.</p>
+<p>O risco fetal (óbito, prematuridade, mecônio) cresce com os ácidos biliares. Abaixo de 40 µmol/L, ele é baixo; acima de 100, alto. O tratamento é o <strong>ácido ursodesoxicólico</strong>, com <strong>seguimento ambulatorial</strong> e dosagem seriada dos ácidos biliares.</p>
+<p>O parto é planejado pelo pico dos ácidos biliares: <strong>com 100 ou mais, entre 35 e 36 semanas</strong>; com valores menores, mais perto do termo, considerando a gestação gemelar. O prurido some em dias após o parto, e as provas hepáticas são repetidas no puerpério.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Gestante com coceira nas mãos e nos pés e pele normal: peça ácidos biliares e transaminases. Hidratante e anti-histamínico não substituem o diagnóstico.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Prurido palmoplantar noturno sem lesões no terceiro trimestre.</li>
+<li>Ácidos biliares acima de 10 confirmam.</li>
+<li>Ursodesoxicólico e seguimento ambulatorial nos casos leves.</li>
+<li>100 ou mais: parto entre 35 e 36 semanas.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual exame confirma a colestase gestacional? <details><summary>Resposta</summary>Os ácidos biliares séricos acima de 10 µmol/L.</details></li>
+<li>Quando antecipar o parto para 35 a 36 semanas? <details><summary>Resposta</summary>Com ácidos biliares de 100 µmol/L ou mais.</details></li>
+</ol>
+`,
+
+"tego2022o#55": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer as obstruções gastrintestinais fetais na ultrassonografia.</li>
+<li>Relacionar a atresia duodenal com o polidrâmnio e a trissomia do 21.</li>
+<li>Planejar a investigação e o parto.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Dupla bolha</dt>
+<dd>Estômago e duodeno dilatados no abdome fetal; sinal da atresia duodenal.</dd>
+<dt>Polidrâmnio</dt>
+<dd>Excesso de líquido amniótico; maior bolsão acima de 8 cm ou índice acima de 24 cm.</dd>
+<dt>Atresia de esôfago</dt>
+<dd>Suspeitada pelo estômago pequeno ou ausente com polidrâmnio.</dd>
+<dt>Hérnia diafragmática</dt>
+<dd>Vísceras abdominais no tórax, com desvio do coração.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O feto engole o líquido amniótico, que é absorvido no intestino. As <strong>obstruções altas</strong> impedem essa absorção e causam <strong>polidrâmnio</strong>, em geral depois de 24 semanas. A <strong>atresia duodenal</strong> aparece como a <strong>dupla bolha</strong>: o estômago e o duodeno dilatados, comunicados pelo piloro.</p>
+<p>Cerca de 30% dos fetos com atresia duodenal têm <strong>trissomia do 21</strong>, e anomalias cardíacas, vertebrais e renais são frequentes. A investigação inclui o cariótipo ou o microarray, a ecocardiografia fetal e a revisão da anatomia. O diagnóstico diferencial inclui a hérnia diafragmática, com o estômago no tórax, e o cisto de colédoco, uma imagem cística única no hipocôndrio direito, separada do estômago.</p>
+<p>O polidrâmnio pode causar parto prematuro e desconforto materno. O parto é planejado em centro com <strong>cirurgia pediátrica</strong>, e o recém-nascido é operado nos primeiros dias, com bom prognóstico quando a anomalia é isolada.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Polidrâmnio sem causa materna: procure o estômago fetal. Estômago ausente sugere atresia de esôfago; duas bolhas, atresia duodenal.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Obstrução alta: polidrâmnio.</li>
+<li>Dupla bolha: atresia duodenal.</li>
+<li>30% com trissomia do 21: oferecer cariótipo.</li>
+<li>Parto em centro com cirurgia pediátrica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual sinal ultrassonográfico indica atresia duodenal? <details><summary>Resposta</summary>A dupla bolha.</details></li>
+<li>Qual aneuploidia se associa à atresia duodenal? <details><summary>Resposta</summary>A trissomia do 21.</details></li>
+</ol>
+`,
+
+"tego2022o#56": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Interpretar a translucência nucal no rastreamento do primeiro trimestre.</li>
+<li>Diferenciar exames de rastreamento e diagnósticos.</li>
+<li>Escolher o exame invasivo pela idade gestacional.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Translucência nucal</dt>
+<dd>Espaço sob a pele da nuca medido entre 11 e 14 semanas; 3,5 mm ou mais indica teste diagnóstico.</dd>
+<dt>Biópsia de vilo corial</dt>
+<dd>Coleta de tecido placentário entre 11 e 14 semanas para cariótipo e microarray.</dd>
+<dt>Amniocentese</dt>
+<dd>Coleta de líquido amniótico a partir de 15 semanas.</dd>
+<dt>NIPT</dt>
+<dd>DNA fetal livre no sangue materno; rastreamento de alta sensibilidade, não diagnóstico.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O rastreamento do primeiro trimestre combina a idade materna, a <strong>translucência nucal</strong>, a frequência cardíaca fetal e, no teste combinado, a PAPP-A e o beta-hCG livre. A translucência de <strong>3,5 mm ou mais</strong> indica diretamente um <strong>teste diagnóstico</strong>, porque se associa a aneuploidias, cardiopatias e síndromes genéticas.</p>
+<p>Os testes diagnósticos são invasivos. A <strong>biópsia de vilo corial</strong>, de 11 a 14 semanas, dá o resultado mais cedo; a <strong>amniocentese</strong>, a partir de 15 semanas. O <strong>microarray</strong> detecta alterações menores que o cariótipo não vê. O risco de perda é baixo nos dois procedimentos.</p>
+<p>O <strong>NIPT</strong> é rastreamento: alterado, precisa de confirmação; normal, não exclui as alterações associadas à translucência aumentada. A <strong>ecocardiografia fetal</strong> entre 18 e 22 semanas completa a investigação, mesmo com cariótipo normal.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Com translucência de 3,5 mm ou mais, ofereça o exame invasivo e agende a ecocardiografia fetal. Não substitua a biópsia pelo NIPT.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Translucência de 3,5 mm ou mais: teste diagnóstico.</li>
+<li>Biópsia de vilo corial: 11 a 14 semanas.</li>
+<li>Amniocentese: a partir de 15 semanas.</li>
+<li>NIPT é rastreamento; ecocardiografia fetal sempre.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual exame invasivo pode ser feito com 12 semanas? <details><summary>Resposta</summary>A biópsia de vilo corial.</details></li>
+<li>O NIPT normal exclui alterações com translucência de 3,7 mm? <details><summary>Resposta</summary>Não; ele é rastreamento e não detecta todas as anomalias associadas.</details></li>
+</ol>
+`,
+
+"tego2022o#57": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Reconhecer a artéria umbilical única na ultrassonografia.</li>
+<li>Relacionar o achado com malformações e restrição de crescimento.</li>
+<li>Planejar a investigação escalonada.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Artéria umbilical única</dt>
+<dd>Cordão com dois vasos, uma veia e uma artéria; 0,5 a 1% das gestações.</dd>
+<dt>Achado isolado</dt>
+<dd>Sem outras anomalias na ultrassonografia morfológica.</dd>
+<dt>Ultrassonografia morfológica</dt>
+<dd>Avaliação detalhada da anatomia fetal, entre 20 e 24 semanas.</dd>
+<dt>Doppler colorido da bexiga</dt>
+<dd>Mostra as artérias umbilicais contornando a bexiga fetal; com uma só, confirma o achado.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O cordão normal tem <strong>três vasos</strong>: duas artérias e uma veia. A <strong>artéria umbilical única</strong> é vista no corte transversal do cordão ou com o Doppler colorido ao lado da bexiga fetal. É mais comum na gestação múltipla, no diabetes materno e nas aneuploidias.</p>
+<p>O achado se associa a <strong>malformações renais e cardíacas</strong>, e por isso o passo seguinte é a <strong>ultrassonografia morfológica</strong> detalhada. A ecocardiografia fetal é feita quando há suspeita cardíaca ou conforme o protocolo do serviço.</p>
+<p>Quando o achado é <strong>isolado</strong>, o risco de aneuploidia não aumenta de forma relevante, e não se indica teste invasivo. O seguimento inclui o <strong>crescimento fetal</strong>, pela associação com a restrição. Com outras anomalias, oferece-se o cariótipo ou o microarray.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Ao encontrar dois vasos no cordão, examine com calma os rins e o coração. Se estiverem normais, tranquilize a gestante e acompanhe o crescimento.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Cordão com dois vasos: artéria umbilical única.</li>
+<li>Associação com malformações renais e cardíacas.</li>
+<li>Próximo passo: ultrassonografia morfológica.</li>
+<li>Isolada: sem teste invasivo; acompanhar o crescimento.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é o exame seguinte à artéria umbilical única? <details><summary>Resposta</summary>A ultrassonografia morfológica.</details></li>
+<li>O achado isolado indica cariótipo? <details><summary>Resposta</summary>Não; só se houver outras anomalias.</details></li>
+</ol>
+`,
+
+"tego2022o#59": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Ler um gráfico de floresta de metanálise.</li>
+<li>Interpretar o intervalo de confiança e a linha de nulidade.</li>
+<li>Explicar a lição histórica do logotipo da Cochrane.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Metanálise</dt>
+<dd>Combinação estatística dos resultados de vários estudos.</dd>
+<dt>Gráfico de floresta</dt>
+<dd>Cada estudo é uma linha horizontal; o resultado combinado é um losango.</dd>
+<dt>Intervalo de confiança</dt>
+<dd>Faixa de valores compatíveis com os dados; quanto mais curta, mais precisa.</dd>
+<dt>Linha de nulidade</dt>
+<dd>Linha vertical em que o efeito é nulo, com razão de chances igual a 1.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>No <strong>gráfico de floresta</strong>, cada estudo aparece como uma linha horizontal, que é o seu intervalo de confiança, com um ponto ou quadrado no centro. A <strong>linha vertical</strong> marca a ausência de efeito. Se a linha do estudo cruza a vertical, o resultado não é estatisticamente significativo.</p>
+<p>O <strong>losango</strong> mostra o resultado combinado: o centro é a estimativa, e a largura, o intervalo de confiança. Se o losango fica inteiramente de um lado da vertical, o efeito é significativo. Na razão de chances de um desfecho ruim, como a morte, o lado esquerdo indica benefício.</p>
+<p>O logotipo da <strong>Cochrane</strong> é a metanálise dos estudos de <strong>corticoide antenatal</strong> nos prematuros. A maioria dos estudos, sozinha, era inconclusiva, mas o losango à esquerda mostrou a redução da mortalidade neonatal. O benefício demorou anos a ser adotado porque ninguém tinha somado os estudos.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Ao ler uma metanálise, olhe primeiro o losango e depois a dispersão das linhas. Estudos pequenos e inconclusivos podem, juntos, dar uma resposta clara.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Linha horizontal: um estudo e seu intervalo de confiança.</li>
+<li>Linha vertical: ausência de efeito.</li>
+<li>Losango: resultado combinado.</li>
+<li>Logotipo da Cochrane: corticoide antenatal reduz a mortalidade neonatal.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>O que o losango representa no gráfico de floresta? <details><summary>Resposta</summary>O resultado combinado da metanálise.</details></li>
+<li>O que significa uma linha que cruza a vertical? <details><summary>Resposta</summary>Um estudo sem resultado estatisticamente significativo.</details></li>
+</ol>
+`,
+
+"tego2022o#60": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Definir o near miss materno.</li>
+<li>Aplicar os critérios clínicos, laboratoriais e de manejo da OMS.</li>
+<li>Explicar o uso do near miss como indicador de qualidade.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Near miss materno</dt>
+<dd>Mulher que quase morreu por complicação da gestação, do parto ou até 42 dias depois, e sobreviveu.</dd>
+<dt>Condição potencialmente ameaçadora da vida</dt>
+<dd>Complicação grave sem disfunção orgânica, como a pré-eclâmpsia grave e a hemorragia grave.</dd>
+<dt>Critérios de manejo</dt>
+<dd>Histerectomia por infecção ou hemorragia, transfusão de 5 ou mais unidades, intubação, diálise, reanimação.</dd>
+<dt>Razão de near miss</dt>
+<dd>Número de casos por mil nascidos vivos.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O <strong>near miss materno</strong> é a mulher que teve uma complicação grave, com disfunção orgânica, e sobreviveu. A OMS define os casos por critérios <strong>clínicos</strong>, como o choque, a cianose aguda e a perda de consciência por 12 horas ou mais; <strong>laboratoriais</strong>, como as plaquetas abaixo de 50.000, a saturação abaixo de 90% e a creatinina de 3,5 mg/dL ou mais; e de <strong>manejo</strong>.</p>
+<p>Os critérios de manejo incluem a <strong>histerectomia por infecção ou hemorragia</strong>, a transfusão de <strong>cinco ou mais unidades</strong> de concentrado de hemácias, a intubação não relacionada à anestesia, a diálise na insuficiência renal aguda e a reanimação cardiopulmonar.</p>
+<p>O near miss é mais frequente que a morte materna e permite estudar, com as próprias sobreviventes, as <strong>demoras e falhas da assistência</strong>. Por isso é usado como indicador de qualidade dos serviços obstétricos.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Cada caso de near miss merece uma revisão da equipe. As mesmas falhas que quase mataram uma mulher podem matar a próxima.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Near miss: complicação grave com disfunção orgânica e sobrevivência.</li>
+<li>Critérios clínicos, laboratoriais e de manejo da OMS.</li>
+<li>Histerectomia por infecção ou hemorragia é critério de manejo.</li>
+<li>Indicador de qualidade da assistência obstétrica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>A partir de quantas unidades a transfusão define near miss? <details><summary>Resposta</summary>Cinco ou mais unidades de concentrado de hemácias.</details></li>
+<li>Qual é o limite de plaquetas no critério laboratorial? <details><summary>Resposta</summary>Abaixo de 50.000 por milímetro cúbico.</details></li>
+</ol>
+`,
+
 };

@@ -29,8 +29,7 @@ const exige = (c, m) => { n++; if (!c) erro(m); };
 
 /* quantas questões cada área deve ter: 1 no esboço; a tarefa de conteúdo de
    cada área sobe para o número final dela */
-const ESPERADO = { obst: 110, gine: 75, repro: 58, onco: 19, masto: 20 };   /* 2025 + 2022 + 2023 (tudo o que as três edições rendem) */
-const DUAS_APOSTILAS = 100;   /* área com mais de 100 questões sai em dois PDFs (vol. 1 = 01–50, vol. 2 = 51 em diante), como no SUS-SP */
+const ESPERADO = { obst: 175, gine: 79, repro: 58, onco: 19, masto: 20 };   /* 2025 + 2022 + 2023, inteiras (lote 2: a reserva de Obstetrícia 2025/2022 e de Ginecologia 2022) */
 /* "Sobre a matéria": opcional enquanto a primeira área está sendo escrita;
    vira obrigatória (true) a partir da primeira área completa */
 const EXIGE_MATERIA = true;
@@ -81,10 +80,19 @@ for (const a of AREAS) {
 const ordemArea = Q.map(q => IDS_AREA.indexOf(q.area));
 exige(ordemArea.every((v, i) => i === 0 || v >= ordemArea[i - 1]), "as questões não estão agrupadas por área na ordem de meta.areas");
 const ordemFonte = Object.fromEntries(B.meta.fontes.map((f, i) => [f.id, i]));
+/* lote: ausente = 1; o lote 2 (a reserva) vem depois do 1 sem renumerá-lo */
+const loteDe = q => q.lote === undefined ? 1 : q.lote;
+for (const q of Q) exige(q.lote === undefined || (Number.isInteger(q.lote) && q.lote >= 2), `${q.id}: lote deve faltar (lote 1) ou ser um inteiro ≥ 2 (é ${q.lote})`);
 for (let i = 1; i < Q.length; i++) {
   const a = Q[i - 1], b = Q[i];
   if (a.area !== b.area) continue;
-  exige(ordemFonte[a.fonte] < ordemFonte[b.fonte] || (ordemFonte[a.fonte] === ordemFonte[b.fonte] && a.numero < b.numero), `${b.id}: fora da ordem (fonte, número) dentro da área`);
+  exige(loteDe(a) < loteDe(b) || (loteDe(a) === loteDe(b) && (ordemFonte[a.fonte] < ordemFonte[b.fonte] || (ordemFonte[a.fonte] === ordemFonte[b.fonte] && a.numero < b.numero))), `${b.id}: fora da ordem (lote, fonte, número) dentro da área`);
+}
+/* volumes impressos: meta.volumes[area] = cortes crescentes, cada um menor que o total da área */
+const VOLUMES = B.meta.volumes || {};
+for (const [a, cortes] of Object.entries(VOLUMES)) {
+  const total = Q.filter(q => q.area === a).length;
+  exige(IDS_AREA.includes(a) && Array.isArray(cortes) && cortes.length >= 1 && cortes.every((c, i) => Number.isInteger(c) && c > (i ? cortes[i - 1] : 0) && c < total), `meta.volumes.${a}: cortes ${JSON.stringify(cortes)} precisam ser crescentes e menores que as ${total} questões da área`);
 }
 
 /* --- cadernos e gabaritos das fontes ------------------------------------ */
@@ -658,8 +666,8 @@ const todos = (el, sel) => el.querySelectorAll(sel);
        Completo — nada de URL crua nem vírgula (filhos aninhados em h() pedem flat(Infinity)) */
     const pdfs = app.querySelector(".pdfs");
     const linksPdf = pdfs ? todos(pdfs, "a") : [];
-    /* um link por área e, na área com mais de DUAS_APOSTILAS questões, um segundo link "(vol. 2)" para caderno-<area>-2.pdf */
-    const linksEsperados = AREAS.flatMap(a => Q.filter(q => q.area === a.id).length > DUAS_APOSTILAS ? [[a.nome, `../pdf/caderno-${a.id}.pdf`], [a.nome + " (vol. 2)", `../pdf/caderno-${a.id}-2.pdf`]] : [[a.nome, `../pdf/caderno-${a.id}.pdf`]]);
+    /* um link por área e, na área com volumes (meta.volumes), um link "(vol. N)" para caderno-<area>-N.pdf a partir do 2 */
+    const linksEsperados = AREAS.flatMap(a => Array.from({ length: (VOLUMES[a.id] || []).length + 1 }, (_, i) => i === 0 ? [a.nome, `../pdf/caderno-${a.id}.pdf`] : [`${a.nome} (vol. ${i + 1})`, `../pdf/caderno-${a.id}-${i + 1}.pdf`]));
     exige(!!pdfs && linksPdf.length === linksEsperados.length && linksEsperados.every(([t, href], i) => linksPdf[i].textContent === t && linksPdf[i].attrs.href === href) && !/Completo|completo/.test(pdfs.textContent), 'a linha "PDF pronto" do painel não traz um link com o nome de cada área mais o Completo');
     exige(!!pdfs && !/\.pdf|http|object/.test(pdfs.textContent), 'a linha "PDF pronto" do painel vaza texto cru (URL ou objeto): filhos aninhados sem flat(Infinity)');
     exige(!!todos(app, "a").find(a => a.attrs.href === "../videos/" && a.textContent.includes("revisão")), "o painel do caderno não tem o link para a página de revisão dos vídeos");

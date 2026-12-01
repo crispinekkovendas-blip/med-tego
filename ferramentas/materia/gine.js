@@ -2993,4 +2993,165 @@ module.exports = {
 </ol>
 `,
 
+/* --- Lote 2 (sessão 7, 2026-11-30): Ginecologia 2022 (reserva) → gine76–gine79 ------------------------------------- */
+"tego2022g#18": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Aplicar a classificação PALM-COEIN ao sangramento uterino anormal.</li>
+<li>Reconhecer o pólipo endometrial na ultrassonografia.</li>
+<li>Indicar a confirmação e o tratamento do pólipo.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>PALM-COEIN</dt>
+<dd>Classificação da FIGO: causas estruturais (pólipo, adenomiose, leiomioma, malignidade) e não estruturais.</dd>
+<dt>Pólipo endometrial</dt>
+<dd>Crescimento localizado do endométrio, com pedículo vascular; geralmente benigno.</dd>
+<dt>Histerossonografia</dt>
+<dd>Ultrassonografia com soro na cavidade, que delimita lesões intracavitárias.</dd>
+<dt>Polipectomia histeroscópica</dt>
+<dd>Retirada do pólipo sob visão direta, com estudo histológico.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A FIGO classifica as causas do sangramento uterino anormal na sigla <strong>PALM-COEIN</strong>. As estruturais são o pólipo, a adenomiose, o leiomioma e a malignidade ou hiperplasia. As não estruturais são a coagulopatia, a disfunção ovulatória, a causa endometrial, a iatrogênica e as não classificadas.</p>
+<p>O <strong>pólipo endometrial</strong> causa sangramento intermenstrual, aumento do fluxo e infertilidade. Na ultrassonografia transvaginal, é uma <strong>imagem ecogênica, focal e bem delimitada</strong> dentro da cavidade, contornada pelo eco endometrial, com um <strong>vaso nutridor</strong> único no Doppler. A histerossonografia e a histeroscopia confirmam.</p>
+<p>O tratamento é a <strong>polipectomia histeroscópica</strong>, com estudo histológico. O risco de malignidade é baixo na mulher jovem e maior na pós-menopausa com sangramento, em que o pólipo sempre é retirado.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na mulher com sangramento e imagem focal na cavidade, peça a histeroscopia. Ela diagnostica e trata no mesmo procedimento.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>PALM: causas estruturais; COEIN: não estruturais.</li>
+<li>Pólipo: imagem focal ecogênica com vaso nutridor.</li>
+<li>Confirmar por histerossonografia ou histeroscopia.</li>
+<li>Tratar por polipectomia histeroscópica.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual sinal do Doppler sugere pólipo? <details><summary>Resposta</summary>Um vaso nutridor único no pedículo.</details></li>
+<li>Qual é o tratamento do pólipo endometrial? <details><summary>Resposta</summary>A polipectomia histeroscópica.</details></li>
+</ol>
+`,
+
+"tego2022g#21": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar as vulvovaginites pelo pH e pelo teste das aminas.</li>
+<li>Interpretar a bacterioscopia do conteúdo vaginal.</li>
+<li>Distinguir a candidíase da vaginose citolítica.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Candidíase vulvovaginal</dt>
+<dd>Prurido, ardência e corrimento branco; pH abaixo de 4,5; hifas e esporos.</dd>
+<dt>Vaginose bacteriana</dt>
+<dd>Corrimento com odor; pH acima de 4,5, aminas positivas, células-guia.</dd>
+<dt>Tricomoníase</dt>
+<dd>Corrimento amarelo-esverdeado bolhoso; pH alto, protozoários móveis.</dd>
+<dt>Vaginose citolítica</dt>
+<dd>Excesso de lactobacilos com destruição das células intermediárias e núcleos desnudos, sem inflamação.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O primeiro passo é o <strong>pH vaginal</strong>. Acima de 4,5, as hipóteses são a <strong>vaginose bacteriana</strong> e a <strong>tricomoníase</strong>, e o teste das aminas costuma ser positivo. Abaixo de 4,5, com aminas negativas, as hipóteses são a <strong>candidíase</strong> e a <strong>vaginose citolítica</strong>.</p>
+<p>As duas causam prurido e ardência, pioram na fase lútea e têm muitos lactobacilos. A <strong>bacterioscopia</strong> decide. Na citolítica, as células intermediárias aparecem destruídas, com <strong>núcleos desnudos</strong>, e <strong>não há inflamação</strong>. Na candidíase, há <strong>leucócitos</strong>, as células estão íntegras e aparecem <strong>hifas e esporos</strong>, melhor vistos com hidróxido de potássio.</p>
+<p>A candidíase é tratada com azólicos tópicos ou fluconazol oral. A citolítica é tratada com duchas de bicarbonato, que elevam o pH, e o uso de antifúngico nesse caso piora os sintomas.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Candidíase de repetição que não melhora com antifúngico: peça a bacterioscopia. Pode ser vaginose citolítica tratada como fungo.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>pH acima de 4,5: vaginose bacteriana ou tricomoníase.</li>
+<li>pH abaixo de 4,5: candidíase ou vaginose citolítica.</li>
+<li>Citolítica: núcleos desnudos, sem leucócitos.</li>
+<li>Candidíase: leucócitos, células íntegras, hifas.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual achado afasta a vaginose citolítica? <details><summary>Resposta</summary>Muitos leucócitos com células intermediárias íntegras.</details></li>
+<li>Como se trata a vaginose citolítica? <details><summary>Resposta</summary>Com duchas de bicarbonato, que elevam o pH vaginal.</details></li>
+</ol>
+`,
+
+"tego2022g#56": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Diferenciar a incontinência de esforço, de urgência e mista.</li>
+<li>Indicar o tratamento conservador de primeira linha.</li>
+<li>Indicar o sling de uretra média e preparar a cirurgia.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Incontinência de esforço</dt>
+<dd>Perda de urina com tosse, espirro ou esforço físico.</dd>
+<dt>Bexiga hiperativa</dt>
+<dd>Urgência, com ou sem incontinência, aumento da frequência e noctúria.</dd>
+<dt>Treinamento do assoalho pélvico</dt>
+<dd>Primeira linha na incontinência de esforço; exercícios supervisionados por três meses.</dd>
+<dt>Sling de uretra média</dt>
+<dd>Fita sob a uretra média, retropúbica ou transobturatória; padrão cirúrgico.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>A <strong>incontinência de esforço</strong> é a perda de urina com o aumento da pressão abdominal, por deficiência do suporte uretral ou do esfíncter. A <strong>urgência</strong> se deve às contrações involuntárias do detrusor. A anamnese separa os tipos: perda ao tossir indica esforço; vontade súbita e noctúria indicam urgência.</p>
+<p>A primeira linha na incontinência de esforço é o <strong>treinamento do assoalho pélvico</strong>, com perda de peso e controle da tosse. Se falhar, a cirurgia padrão é o <strong>sling de uretra média</strong>, com cura em 80 a 90%. O estudo urodinâmico não é obrigatório nos casos não complicados.</p>
+<p>Antes da cirurgia, a perda aos esforços deve ser demonstrada com a <strong>bexiga confortavelmente cheia</strong>, e o resíduo pós-miccional, medido. As medidas comportamentais e os antimuscarínicos, como a oxibutinina, tratam a bexiga hiperativa, não a de esforço.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Exame normal com bexiga vazia não afasta a incontinência de esforço. Repita a manobra de tosse com a bexiga cheia.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Esforço: perda com tosse; urgência: vontade súbita e noctúria.</li>
+<li>Primeira linha: treinamento do assoalho pélvico.</li>
+<li>Falha: sling de uretra média.</li>
+<li>Oxibutinina e medidas comportamentais: bexiga hiperativa.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a cirurgia padrão para a incontinência de esforço? <details><summary>Resposta</summary>O sling de uretra média.</details></li>
+<li>A urodinâmica é obrigatória antes do sling? <details><summary>Resposta</summary>Não, nos casos de incontinência de esforço não complicada.</details></li>
+</ol>
+`,
+
+"tego2022g#58": `
+<h4>Objetivos de aprendizagem</h4>
+<ul>
+<li>Organizar o atendimento à vítima de violência sexual.</li>
+<li>Prescrever a profilaxia das infecções virais e não virais.</li>
+<li>Indicar a contracepção de emergência e o seguimento.</li>
+</ul>
+<h4>Termos-chave</h4>
+<dl>
+<dt>Profilaxia pós-exposição ao HIV</dt>
+<dd>Antirretrovirais iniciados até 72 horas e mantidos por 28 dias.</dd>
+<dt>IST não virais</dt>
+<dd>Sífilis, gonorreia, clamídia e tricomoníase; profilaxia em dose única.</dd>
+<dt>Contracepção de emergência</dt>
+<dd>Levonorgestrel 1,5 mg até cinco dias, mais eficaz quanto antes.</dd>
+<dt>Notificação compulsória</dt>
+<dd>Registro obrigatório da violência sexual no sistema de saúde.</dd>
+</dl>
+<h4>O essencial</h4>
+<p>O atendimento à violência sexual começa pelo <strong>acolhimento</strong>, pelo registro e pelo exame, sem exigir boletim de ocorrência. A notificação é compulsória. Inclui a coleta de material quando possível, a avaliação das lesões e a profilaxia de gestação e de infecções.</p>
+<p>A profilaxia das <strong>infecções não virais</strong> segue o protocolo brasileiro: <strong>penicilina benzatina 2,4 milhões UI</strong> para a sífilis, <strong>ceftriaxona 500 mg</strong> para a gonorreia, <strong>azitromicina 1 g</strong> para a clamídia e <strong>metronidazol 2 g</strong> para a tricomoníase, que pode ser adiado se houver intolerância. A profilaxia viral inclui a do HIV até 72 horas, a vacina e a imunoglobulina da hepatite B e a vacina do HPV.</p>
+<p>A <strong>contracepção de emergência</strong> é oferecida a quem não usa método eficaz. O seguimento repete as sorologias, oferece apoio psicológico e informa sobre o direito ao aborto legal em caso de gestação.</p>
+<div class="ponto">
+<h4>Ponto clínico</h4>
+<p>Na vítima de violência sexual, o tempo conta. Comece as profilaxias na primeira consulta, sem esperar exames ou documentos.</p>
+</div>
+<h4>Resumo</h4>
+<ul>
+<li>Acolher, examinar e notificar, sem exigir boletim.</li>
+<li>Não virais: penicilina 2,4 MUI, ceftriaxona 500 mg, azitromicina 1 g, metronidazol 2 g.</li>
+<li>Virais: HIV até 72 horas, hepatite B, HPV.</li>
+<li>Contracepção de emergência e apoio psicológico.</li>
+</ul>
+<h4>Verifique o que aprendeu</h4>
+<ol>
+<li>Qual é a dose de ceftriaxona na profilaxia após violência sexual? <details><summary>Resposta</summary>500 mg intramuscular em dose única.</details></li>
+<li>Até quando iniciar a profilaxia do HIV? <details><summary>Resposta</summary>Até 72 horas após a exposição.</details></li>
+</ol>
+`,
+
 };

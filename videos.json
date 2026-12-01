@@ -879,6 +879,526 @@
   "m": null,
   "busca": "Corioamnionite a termo com colo imaturo — antibiótico e misoprostol"
  },
+ "obst111": {
+  "fonte": "tego2025o",
+  "numero": 3,
+  "tema": "Falha do fórceps — cesariana pronta para a desimpactação cefálica",
+  "q": null,
+  "m": null,
+  "busca": "Falha do fórceps — cesariana pronta para a desimpactação cefálica"
+ },
+ "obst112": {
+  "fonte": "tego2025o",
+  "numero": 7,
+  "tema": "Perda de 1 kg no primeiro trimestre em gestante eutrófica",
+  "q": null,
+  "m": null,
+  "busca": "Perda de 1 kg no primeiro trimestre em gestante eutrófica"
+ },
+ "obst113": {
+  "fonte": "tego2025o",
+  "numero": 14,
+  "tema": "Hiperêmese gravídica — alcalose hipoclorêmica, hipocalemia e cetose",
+  "q": null,
+  "m": null,
+  "busca": "Hiperêmese gravídica — alcalose hipoclorêmica, hipocalemia e cetose"
+ },
+ "obst114": {
+  "fonte": "tego2025o",
+  "numero": 19,
+  "tema": "Síndrome de dumping precoce na gestante após bypass gástrico",
+  "q": null,
+  "m": null,
+  "busca": "Síndrome de dumping precoce na gestante após bypass gástrico"
+ },
+ "obst115": {
+  "fonte": "tego2025o",
+  "numero": 29,
+  "tema": "Ascaridíase na gestação — mebendazol depois do primeiro trimestre",
+  "q": null,
+  "m": null,
+  "busca": "Ascaridíase na gestação — mebendazol depois do primeiro trimestre"
+ },
+ "obst116": {
+  "fonte": "tego2025o",
+  "numero": 56,
+  "tema": "Iminência de eclâmpsia no puerpério — sulfato de magnésio",
+  "q": null,
+  "m": null,
+  "busca": "Iminência de eclâmpsia no puerpério — sulfato de magnésio"
+ },
+ "obst117": {
+  "fonte": "tego2022o",
+  "numero": 1,
+  "tema": "Trocas gasosas na placenta — pressão parcial e afinidade da Hb",
+  "q": null,
+  "m": null,
+  "busca": "Trocas gasosas na placenta — pressão parcial e afinidade da Hb"
+ },
+ "obst118": {
+  "fonte": "tego2022o",
+  "numero": 2,
+  "tema": "Circulação fetal — o forame oval leva o sangue oxigenado ao cérebro",
+  "q": null,
+  "m": null,
+  "busca": "Circulação fetal — o forame oval leva o sangue oxigenado ao cérebro"
+ },
+ "obst119": {
+  "fonte": "tego2022o",
+  "numero": 3,
+  "tema": "Fisiologia respiratória na gestação — aumento do volume corrente",
+  "q": null,
+  "m": null,
+  "busca": "Fisiologia respiratória na gestação — aumento do volume corrente"
+ },
+ "obst120": {
+  "fonte": "tego2022o",
+  "numero": 4,
+  "tema": "Dieta vegetariana na gestação — deficiência de vitamina B12",
+  "q": null,
+  "m": null,
+  "busca": "Dieta vegetariana na gestação — deficiência de vitamina B12"
+ },
+ "obst121": {
+  "fonte": "tego2022o",
+  "numero": 5,
+  "tema": "Abortamento com choque hemorrágico — AMIU imediata",
+  "q": null,
+  "m": null,
+  "busca": "Abortamento com choque hemorrágico — AMIU imediata"
+ },
+ "obst122": {
+  "fonte": "tego2022o",
+  "numero": 6,
+  "tema": "Colo dilatado no segundo trimestre — cerclagem de resgate",
+  "q": null,
+  "m": null,
+  "busca": "Colo dilatado no segundo trimestre — cerclagem de resgate"
+ },
+ "obst123": {
+  "fonte": "tego2022o",
+  "numero": 7,
+  "tema": "Abortamento de repetição — cariótipo do casal",
+  "q": null,
+  "m": null,
+  "busca": "Abortamento de repetição — cariótipo do casal"
+ },
+ "obst124": {
+  "fonte": "tego2022o",
+  "numero": 8,
+  "tema": "Trofoblasto persistente após salpingostomia — metotrexato",
+  "q": null,
+  "m": null,
+  "busca": "Trofoblasto persistente após salpingostomia — metotrexato"
+ },
+ "obst125": {
+  "fonte": "tego2022o",
+  "numero": 9,
+  "tema": "Ectópica rota com choque — laparotomia imediata",
+  "q": null,
+  "m": null,
+  "busca": "Ectópica rota com choque — laparotomia imediata"
+ },
+ "obst126": {
+  "fonte": "tego2022o",
+  "numero": 10,
+  "tema": "Mola hidatiforme — aspiração uterina e seguimento com hCG",
+  "q": null,
+  "m": null,
+  "busca": "Mola hidatiforme — aspiração uterina e seguimento com hCG"
+ },
+ "obst127": {
+  "fonte": "tego2022o",
+  "numero": 11,
+  "tema": "Giardíase grave na gestante — internação e metronidazol",
+  "q": null,
+  "m": null,
+  "busca": "Giardíase grave na gestante — internação e metronidazol"
+ },
+ "obst128": {
+  "fonte": "tego2022o",
+  "numero": 12,
+  "tema": "Vacina meningocócica na gestação — permitida em surtos",
+  "q": null,
+  "m": null,
+  "busca": "Vacina meningocócica na gestação — permitida em surtos"
+ },
+ "obst129": {
+  "fonte": "tego2022o",
+  "numero": 13,
+  "tema": "Corredora no início da gestação — manter o treino com moderação",
+  "q": null,
+  "m": null,
+  "busca": "Corredora no início da gestação — manter o treino com moderação"
+ },
+ "obst130": {
+  "fonte": "tego2022o",
+  "numero": 14,
+  "tema": "Hiperêmese gravídica — internação, soro, antiemético e tiamina",
+  "q": null,
+  "m": null,
+  "busca": "Hiperêmese gravídica — internação, soro, antiemético e tiamina"
+ },
+ "obst131": {
+  "fonte": "tego2022o",
+  "numero": 15,
+  "tema": "Fórceps na occipitopúbica — ramo esquerdo primeiro, pega biparietal",
+  "q": null,
+  "m": null,
+  "busca": "Fórceps na occipitopúbica — ramo esquerdo primeiro, pega biparietal"
+ },
+ "obst132": {
+  "fonte": "tego2022o",
+  "numero": 16,
+  "tema": "Período expulsivo prolongado com bradicardia — vácuo-extrator",
+  "q": null,
+  "m": null,
+  "busca": "Período expulsivo prolongado com bradicardia — vácuo-extrator"
+ },
+ "obst133": {
+  "fonte": "tego2022o",
+  "numero": 17,
+  "tema": "Ocitocina em dose alta e soro glicosado — hiponatremia dilucional",
+  "q": null,
+  "m": null,
+  "busca": "Ocitocina em dose alta e soro glicosado — hiponatremia dilucional"
+ },
+ "obst134": {
+  "fonte": "tego2022o",
+  "numero": 18,
+  "tema": "Parto pélvico com cabeça derradeira retida — manobra de Bracht",
+  "q": null,
+  "m": null,
+  "busca": "Parto pélvico com cabeça derradeira retida — manobra de Bracht"
+ },
+ "obst135": {
+  "fonte": "tego2022o",
+  "numero": 19,
+  "tema": "Curvas de Zhang — nulíparas e multíparas iguais até 6 cm",
+  "q": null,
+  "m": null,
+  "busca": "Curvas de Zhang — nulíparas e multíparas iguais até 6 cm"
+ },
+ "obst136": {
+  "fonte": "tego2022o",
+  "numero": 20,
+  "tema": "Laceração perineal que atinge a mucosa anal — quarto grau",
+  "q": null,
+  "m": null,
+  "busca": "Laceração perineal que atinge a mucosa anal — quarto grau"
+ },
+ "obst137": {
+  "fonte": "tego2022o",
+  "numero": 21,
+  "tema": "Rotura uterina na cicatriz de cesárea — risco de histerectomia",
+  "q": null,
+  "m": null,
+  "busca": "Rotura uterina na cicatriz de cesárea — risco de histerectomia"
+ },
+ "obst138": {
+  "fonte": "tego2022o",
+  "numero": 22,
+  "tema": "Desacelerações tardias recorrentes no início do parto — cesárea",
+  "q": null,
+  "m": null,
+  "busca": "Desacelerações tardias recorrentes no início do parto — cesárea"
+ },
+ "obst139": {
+  "fonte": "tego2022o",
+  "numero": 23,
+  "tema": "Perfil biofísico fetal de 4 — asfixia aguda e crônica",
+  "q": null,
+  "m": null,
+  "busca": "Perfil biofísico fetal de 4 — asfixia aguda e crônica"
+ },
+ "obst140": {
+  "fonte": "tego2022o",
+  "numero": 24,
+  "tema": "Padrão sinusoidal na cardiotocografia — cesárea",
+  "q": null,
+  "m": null,
+  "busca": "Padrão sinusoidal na cardiotocografia — cesárea"
+ },
+ "obst141": {
+  "fonte": "tego2022o",
+  "numero": 25,
+  "tema": "Indução com cesárea anterior e colo desfavorável — sonda de Foley",
+  "q": null,
+  "m": null,
+  "busca": "Indução com cesárea anterior e colo desfavorável — sonda de Foley"
+ },
+ "obst142": {
+  "fonte": "tego2022o",
+  "numero": 26,
+  "tema": "Cesárea anterior e colo favorável — indução com ocitocina",
+  "q": null,
+  "m": null,
+  "busca": "Cesárea anterior e colo favorável — indução com ocitocina"
+ },
+ "obst143": {
+  "fonte": "tego2022o",
+  "numero": 27,
+  "tema": "Inibição da lactação antes de amamentar — cabergolina 1 mg",
+  "q": null,
+  "m": null,
+  "busca": "Inibição da lactação antes de amamentar — cabergolina 1 mg"
+ },
+ "obst144": {
+  "fonte": "tego2022o",
+  "numero": 28,
+  "tema": "Pouco leite no 14º dia — lactopoese e mamadas mais frequentes",
+  "q": null,
+  "m": null,
+  "busca": "Pouco leite no 14º dia — lactopoese e mamadas mais frequentes"
+ },
+ "obst145": {
+  "fonte": "tego2022o",
+  "numero": 29,
+  "tema": "Síndrome do choque tóxico pós-cesárea — clindamicina e gentamicina",
+  "q": null,
+  "m": null,
+  "busca": "Síndrome do choque tóxico pós-cesárea — clindamicina e gentamicina"
+ },
+ "obst146": {
+  "fonte": "tego2022o",
+  "numero": 30,
+  "tema": "Tocólise — alergia ao AAS contraindica a indometacina",
+  "q": null,
+  "m": null,
+  "busca": "Tocólise — alergia ao AAS contraindica a indometacina"
+ },
+ "obst147": {
+  "fonte": "tego2022o",
+  "numero": 31,
+  "tema": "Segundo gemelar em situação transversa — versão interna e extração",
+  "q": null,
+  "m": null,
+  "busca": "Segundo gemelar em situação transversa — versão interna e extração"
+ },
+ "obst148": {
+  "fonte": "tego2022o",
+  "numero": 32,
+  "tema": "Coombs indireto 1:4 após anti-D com 28 semanas — repetir no pós-parto",
+  "q": null,
+  "m": null,
+  "busca": "Coombs indireto 1:4 após anti-D com 28 semanas — repetir no pós-parto"
+ },
+ "obst149": {
+  "fonte": "tego2022o",
+  "numero": 33,
+  "tema": "DPP com feto morto e hipofibrinogenemia — sangue, crio e amniotomia",
+  "q": null,
+  "m": null,
+  "busca": "DPP com feto morto e hipofibrinogenemia — sangue, crio e amniotomia"
+ },
+ "obst150": {
+  "fonte": "tego2022o",
+  "numero": 34,
+  "tema": "Placenta percreta com invasão da bexiga — histerectomia programada",
+  "q": null,
+  "m": null,
+  "busca": "Placenta percreta com invasão da bexiga — histerectomia programada"
+ },
+ "obst151": {
+  "fonte": "tego2022o",
+  "numero": 35,
+  "tema": "Placenta prévia com pouco sangramento — cesárea com 36 a 37 semanas",
+  "q": null,
+  "m": null,
+  "busca": "Placenta prévia com pouco sangramento — cesárea com 36 a 37 semanas"
+ },
+ "obst152": {
+  "fonte": "tego2022o",
+  "numero": 36,
+  "tema": "Pressão de 180 x 110 após o magnésio — hidralazina venosa",
+  "q": null,
+  "m": null,
+  "busca": "Pressão de 180 x 110 após o magnésio — hidralazina venosa"
+ },
+ "obst153": {
+  "fonte": "tego2022o",
+  "numero": 37,
+  "tema": "Nova convulsão com magnésio em curso — 2 g em bolus e 2 g/h",
+  "q": null,
+  "m": null,
+  "busca": "Nova convulsão com magnésio em curso — 2 g em bolus e 2 g/h"
+ },
+ "obst154": {
+  "fonte": "tego2022o",
+  "numero": 38,
+  "tema": "Pré-eclâmpsia prévia e hipertensão crônica — profilaxia com AAS",
+  "q": null,
+  "m": null,
+  "busca": "Pré-eclâmpsia prévia e hipertensão crônica — profilaxia com AAS"
+ },
+ "obst155": {
+  "fonte": "tego2022o",
+  "numero": 39,
+  "tema": "Feto abaixo do p3 e centralizado com 37 semanas — indução",
+  "q": null,
+  "m": null,
+  "busca": "Feto abaixo do p3 e centralizado com 37 semanas — indução"
+ },
+ "obst156": {
+  "fonte": "tego2022o",
+  "numero": 40,
+  "tema": "Rastreio do diabetes gestacional com 21 semanas — TOTG entre 24 e 28",
+  "q": null,
+  "m": null,
+  "busca": "Rastreio do diabetes gestacional com 21 semanas — TOTG entre 24 e 28"
+ },
+ "obst157": {
+  "fonte": "tego2022o",
+  "numero": 41,
+  "tema": "Diabetes gestacional no puerpério — sem insulina, TOTG em 6 semanas",
+  "q": null,
+  "m": null,
+  "busca": "Diabetes gestacional no puerpério — sem insulina, TOTG em 6 semanas"
+ },
+ "obst158": {
+  "fonte": "tego2022o",
+  "numero": 42,
+  "tema": "HIV indetectável em trabalho de parto — via vaginal, sem AZT venoso",
+  "q": null,
+  "m": null,
+  "busca": "HIV indetectável em trabalho de parto — via vaginal, sem AZT venoso"
+ },
+ "obst159": {
+  "fonte": "tego2022o",
+  "numero": 43,
+  "tema": "Exantema palmoplantar, alopecia e placas mucosas — sífilis secundária",
+  "q": null,
+  "m": null,
+  "busca": "Exantema palmoplantar, alopecia e placas mucosas — sífilis secundária"
+ },
+ "obst160": {
+  "fonte": "tego2022o",
+  "numero": 44,
+  "tema": "Toxoplasmose com IgM reagente e avidez alta no 1º trimestre",
+  "q": null,
+  "m": null,
+  "busca": "Toxoplasmose com IgM reagente e avidez alta no 1º trimestre"
+ },
+ "obst161": {
+  "fonte": "tego2022o",
+  "numero": 45,
+  "tema": "Síndrome gripal na gestante com taquipneia e hipotensão — internar",
+  "q": null,
+  "m": null,
+  "busca": "Síndrome gripal na gestante com taquipneia e hipotensão — internar"
+ },
+ "obst162": {
+  "fonte": "tego2022o",
+  "numero": 46,
+  "tema": "Covid-19 moderada na gestante — internação, oxigênio e heparina",
+  "q": null,
+  "m": null,
+  "busca": "Covid-19 moderada na gestante — internação, oxigênio e heparina"
+ },
+ "obst163": {
+  "fonte": "tego2022o",
+  "numero": 47,
+  "tema": "Infecção urinária de repetição na gestação — tratar e fazer profilaxia",
+  "q": null,
+  "m": null,
+  "busca": "Infecção urinária de repetição na gestação — tratar e fazer profilaxia"
+ },
+ "obst164": {
+  "fonte": "tego2022o",
+  "numero": 48,
+  "tema": "Anemia falciforme na gestação — suspender hidroxiureia e vacinar",
+  "q": null,
+  "m": null,
+  "busca": "Anemia falciforme na gestação — suspender hidroxiureia e vacinar"
+ },
+ "obst165": {
+  "fonte": "tego2022o",
+  "numero": 49,
+  "tema": "Anemia ferropriva na gestação — ferro elementar de 120 a 180 mg",
+  "q": null,
+  "m": null,
+  "busca": "Anemia ferropriva na gestação — ferro elementar de 120 a 180 mg"
+ },
+ "obst166": {
+  "fonte": "tego2022o",
+  "numero": 50,
+  "tema": "Crise de asma na gestante — salbutamol inalatório",
+  "q": null,
+  "m": null,
+  "busca": "Crise de asma na gestante — salbutamol inalatório"
+ },
+ "obst167": {
+  "fonte": "tego2022o",
+  "numero": 51,
+  "tema": "Pápulas pruriginosas nas estrias — erupção polimórfica da gravidez",
+  "q": null,
+  "m": null,
+  "busca": "Pápulas pruriginosas nas estrias — erupção polimórfica da gravidez"
+ },
+ "obst168": {
+  "fonte": "tego2022o",
+  "numero": 52,
+  "tema": "Tireotoxicose gestacional — observar e repetir em 2 a 3 semanas",
+  "q": null,
+  "m": null,
+  "busca": "Tireotoxicose gestacional — observar e repetir em 2 a 3 semanas"
+ },
+ "obst169": {
+  "fonte": "tego2022o",
+  "numero": 53,
+  "tema": "TSH de 5,1 no primeiro trimestre — levotiroxina 50 mcg/dia",
+  "q": null,
+  "m": null,
+  "busca": "TSH de 5,1 no primeiro trimestre — levotiroxina 50 mcg/dia"
+ },
+ "obst170": {
+  "fonte": "tego2022o",
+  "numero": 54,
+  "tema": "Colestase gestacional com ácidos biliares de 17 — ursodesoxicólico",
+  "q": null,
+  "m": null,
+  "busca": "Colestase gestacional com ácidos biliares de 17 — ursodesoxicólico"
+ },
+ "obst171": {
+  "fonte": "tego2022o",
+  "numero": 55,
+  "tema": "Dupla bolha e polidrâmnio — atresia duodenal",
+  "q": null,
+  "m": null,
+  "busca": "Dupla bolha e polidrâmnio — atresia duodenal"
+ },
+ "obst172": {
+  "fonte": "tego2022o",
+  "numero": 56,
+  "tema": "Translucência nucal de 3,76 mm com 12 semanas — biópsia de vilo corial",
+  "q": null,
+  "m": null,
+  "busca": "Translucência nucal de 3,76 mm com 12 semanas — biópsia de vilo corial"
+ },
+ "obst173": {
+  "fonte": "tego2022o",
+  "numero": 57,
+  "tema": "Artéria umbilical única — ultrassonografia morfológica",
+  "q": null,
+  "m": null,
+  "busca": "Artéria umbilical única — ultrassonografia morfológica"
+ },
+ "obst174": {
+  "fonte": "tego2022o",
+  "numero": 59,
+  "tema": "Logotipo da Cochrane — o losango é o resultado da metanálise",
+  "q": null,
+  "m": null,
+  "busca": "Logotipo da Cochrane — o losango é o resultado da metanálise"
+ },
+ "obst175": {
+  "fonte": "tego2022o",
+  "numero": 60,
+  "tema": "Near miss materno — histerectomia por infecção puerperal",
+  "q": null,
+  "m": null,
+  "busca": "Near miss materno — histerectomia por infecção puerperal"
+ },
  "gine01": {
   "fonte": "tego2025g",
   "numero": 1,
@@ -1478,6 +1998,38 @@
   "q": null,
   "m": null,
   "busca": "Jejum no ERAS — sólidos até 6 horas, líquidos claros até 2 horas"
+ },
+ "gine76": {
+  "fonte": "tego2022g",
+  "numero": 18,
+  "tema": "Imagem intracavitária focal no sangramento anormal — SUA-P",
+  "q": null,
+  "m": null,
+  "busca": "Imagem intracavitária focal no sangramento anormal — SUA-P"
+ },
+ "gine77": {
+  "fonte": "tego2022g",
+  "numero": 21,
+  "tema": "pH 4,0, aminas negativas e muitos leucócitos — candidíase",
+  "q": null,
+  "m": null,
+  "busca": "pH 4,0, aminas negativas e muitos leucócitos — candidíase"
+ },
+ "gine78": {
+  "fonte": "tego2022g",
+  "numero": 56,
+  "tema": "Incontinência de esforço sem melhora com fisioterapia — sling",
+  "q": null,
+  "m": null,
+  "busca": "Incontinência de esforço sem melhora com fisioterapia — sling"
+ },
+ "gine79": {
+  "fonte": "tego2022g",
+  "numero": 58,
+  "tema": "Violência sexual — profilaxia das IST não virais",
+  "q": null,
+  "m": null,
+  "busca": "Violência sexual — profilaxia das IST não virais"
  },
  "repro01": {
   "fonte": "tego2025g",

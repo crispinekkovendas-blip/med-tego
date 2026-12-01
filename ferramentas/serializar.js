@@ -1,7 +1,7 @@
 /* Escreve banco.js a partir do objeto: chaves sem aspas, strings em JSON,
    campos na ordem fixa, uma questão por bloco, um cabeçalho por área. Só o
    montar.js chama isto; banco.js nunca é editado como texto. */
-const CAMPOS = ["id", "area", "tema", "fonte", "edicao", "numero", "texto", "imagemBanca", "enunciado", "alternativas", "correta", "referencias", "comentario", "simples", "materia", "figura"];
+const CAMPOS = ["id", "area", "tema", "fonte", "edicao", "numero", "lote", "texto", "imagemBanca", "enunciado", "alternativas", "correta", "referencias", "comentario", "simples", "materia", "figura"];
 const CABECALHO = `/* ============================================================================
    BANCO DE QUESTÕES COMENTADAS — TEGO · FEBRASGO · título de especialista em GO
 

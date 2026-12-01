@@ -41,7 +41,15 @@ def servidor():
         except OSError: time.sleep(0.1)
     p.kill(); raise SystemExit("o http.server não subiu")
 
-DUAS_APOSTILAS = 100   # área com mais de 100 questões sai em dois PDFs: caderno-<area>.pdf (vol. 1, ids 01–50) e caderno-<area>-2.pdf (vol. 2, 51 em diante)
+def meta_js():
+    import json
+    m = subprocess.run(["node", "-e", "console.log(JSON.stringify(require(%s)))" % json.dumps(os.path.join(RAIZ, "ferramentas", "meta.js"))], capture_output=True, text=True, encoding="utf-8")
+    return json.loads(m.stdout)
+# volumes impressos: meta.volumes[area] = cortes (o último número de cada volume); vol. 1 = caderno-<area>.pdf,
+# vol. N = caderno-<area>-N.pdf; a área sem cortes sai inteira em caderno-<area>.pdf
+CORTES = meta_js().get("volumes", {})
+def volume_de(q):
+    return 1 + sum(1 for c in CORTES.get(q["area"], []) if numero_na_area(q) > c)
 def numero_na_area(q):
     return int(q["id"][len(q["area"]):])
 
@@ -51,12 +59,11 @@ def questoes_da_area(area):
     return [q for q in json.loads(r.stdout) if q["area"] == area]
 
 def rotulos(area, volume=None):
-    """as etiquetas de origem das fichas da área (ou só do volume: 1 = ids 01–50, 2 = 51 em diante), na ordem do caderno"""
+    """as etiquetas de origem das fichas da área (ou só do volume N, pelos cortes de meta.volumes), na ordem do caderno"""
     import json
     r = subprocess.run(["node", os.path.join(RAIZ, "ferramentas", "questoes_json.js")], capture_output=True, text=True, encoding="utf-8")
     qs = [q for q in json.loads(r.stdout) if q["area"] == area]
-    if volume == 1: qs = [q for q in qs if numero_na_area(q) <= 50]
-    if volume == 2: qs = [q for q in qs if numero_na_area(q) > 50]
+    if volume is not None: qs = [q for q in qs if volume_de(q) == volume]
     # a etiqueta da ficha é "Questão NN · <rótulo da fonte>" (caderno.js); o rótulo vem de meta.js
     m = subprocess.run(["node", "-e", "console.log(JSON.stringify(require(%s).fontes))" % json.dumps(os.path.join(RAIZ, "ferramentas", "meta.js"))], capture_output=True, text=True, encoding="utf-8")
     rotulo = {f["id"]: f["rotulo"] for f in json.loads(m.stdout)}
@@ -120,9 +127,9 @@ if __name__ == "__main__":
     p = servidor(); erros = 0
     try:
         for a in pedidas:
-          volumes = [None] if len(questoes_da_area(a)) <= DUAS_APOSTILAS else [1, 2]
+          volumes = [None] if not CORTES.get(a) else list(range(1, len(CORTES[a]) + 2))
           for vol in volumes:
-            ets = rotulos(a, vol); nome = "caderno-%s.pdf" % a if vol in (None, 1) else "caderno-%s-2.pdf" % a; caminho = os.path.join(RAIZ, "pdf", nome)
+            ets = rotulos(a, vol); nome = "caderno-%s.pdf" % a if vol in (None, 1) else "caderno-%s-%d.pdf" % (a, vol); caminho = os.path.join(RAIZ, "pdf", nome)
             consulta = "area=" + a + ("" if vol is None else "&volume=%d" % vol); etiqueta = a if vol is None else "%s vol. %d" % (a, vol)
             # 1ª passada: só para ler onde cada ficha começa
             if imprimir(nome, consulta) is None: erros += 1; continue

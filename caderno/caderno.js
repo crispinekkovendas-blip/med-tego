@@ -41,13 +41,18 @@
   let op = normalizar(daUrl(ler()));
   if (op.area !== "todas" && !NOME_AREA[op.area]) op.area = "todas";
   if (op.edicao !== "todas" && !EDICOES.some(f => f.id === op.edicao)) op.edicao = "todas";
-  if (!["todos", "1", "2"].includes(String(op.volume))) op.volume = "todos"; else op.volume = String(op.volume);
-  /* o número da questão dentro da área: obst07 → 7, obst110 → 110; o volume 1 são as 50 primeiras de cada área, o 2 as seguintes.
-     Só a área com mais de DUAS_APOSTILAS questões sai em dois PDFs (pdf.py); as outras saem inteiras num só */
-  const DUAS_APOSTILAS = 100;
+  /* o número da questão dentro da área: obst07 → 7, obst110 → 110. Os volumes vêm de meta.volumes
+     (cortes: o último número de cada volume); a área sem cortes sai inteira num volume só (pdf.py) */
+  const CORTES = B.meta.volumes || {};
+  const cortes = a => CORTES[a] || [];
   const numeroNaArea = q => Number(q.id.slice(q.area.length));
-  const doVolume = q => op.volume === "todos" || (op.volume === "1" ? numeroNaArea(q) <= 50 : numeroNaArea(q) > 50);
-  const doisVolumes = a => Q.filter(q => q.area === a).length > DUAS_APOSTILAS;
+  const volumeDe = q => 1 + cortes(q.area).filter(c => numeroNaArea(q) > c).length;
+  const nVolumes = a => cortes(a).length + 1;
+  const MAX_VOLUMES = Math.max(1, ...AREAS.map(a => nVolumes(a.id)));
+  if (!Array.from({ length: MAX_VOLUMES }, (_, i) => String(i + 1)).concat("todos").includes(String(op.volume))) op.volume = "todos"; else op.volume = String(op.volume);
+  const doVolume = q => op.volume === "todos" || volumeDe(q) === Number(op.volume);
+  /* "Volume 2 (questões 51–110)" quando a área escolhida tem volumes; senão só "Volume 2" */
+  const rotuloVolume = k => { const c = op.area !== "todas" ? cortes(op.area) : []; if (!c.length || k > c.length + 1) return `Volume ${k}`; const de = k === 1 ? 1 : c[k - 2] + 1; return k <= c.length ? `Volume ${k} (questões ${de}–${c[k - 1]})` : `Volume ${k} (questões ${de} em diante)`; };
 
   /* --- utilidades ------------------------------------------------------------ */
   const h = (tag, attrs, ...filhos) => {
@@ -81,7 +86,7 @@
       h("div", { class: "cab" },
         h("div", null, h("h1", null, "Caderno para imprimir"), h("p", { class: "sub" }, `${n} fichas · cada questão sai com gabarito, comentário, figura, referências, Simplificando, Sobre a matéria, QR codes dos vídeos e pauta para anotar`),
           /* os PDFs prontos (ferramentas/pdf.py, opções padrão) ficam em /pdf/ */
-          h("p", { class: "sub pdfs" }, "PDF pronto, com as opções padrão (um por área, com o índice paginado; a área com mais de 100 questões em dois volumes): ", AREAS.flatMap(a => doisVolumes(a.id) ? [[a.nome, `../pdf/caderno-${a.id}.pdf`], [a.nome + " (vol. 2)", `../pdf/caderno-${a.id}-2.pdf`]] : [[a.nome, `../pdf/caderno-${a.id}.pdf`]]).map(([t, href], i) => [i ? " · " : "", h("a", { href }, t)]))),
+          h("p", { class: "sub pdfs" }, "PDF pronto, com as opções padrão (um por área, com o índice paginado; a Obstetrícia em volumes): ", AREAS.flatMap(a => Array.from({ length: nVolumes(a.id) }, (_, i) => i === 0 ? [a.nome, `../pdf/caderno-${a.id}.pdf`] : [`${a.nome} (vol. ${i + 1})`, `../pdf/caderno-${a.id}-${i + 1}.pdf`])).map(([t, href], i) => [i ? " · " : "", h("a", { href }, t)]))),
         h("div", { class: "acoes" },
           h("a", { class: "acao", href: "../" }, "← Banco na tela"),
           h("a", { class: "acao", href: "../videos/", title: "Para o cliente: cada questão com os dois vídeos escolhidos, para vetar ou trocar" }, "Vídeos: página de revisão"),
@@ -92,7 +97,7 @@
             onchange: e => { op.nome = e.target.value.trim(); gravar(); render(); } })),
         opcao("area", "Área", [["todas", "Todas"]].concat(AREAS.map(a => [a.id, a.nome]))),
         opcao("edicao", "Edição", [["todas", "Todas"]].concat(EDICOES.map(f => [f.id, f.rotulo]))),
-        opcao("volume", "Volume", [["todos", "Todos"], ["1", "Volume 1 (questões 1–50)"], ["2", "Volume 2 (questões 51 em diante)"]]),
+        opcao("volume", "Volume", [["todos", "Todos"]].concat(Array.from({ length: MAX_VOLUMES }, (_, i) => [String(i + 1), rotuloVolume(i + 1)]))),
         opcao("simples", "Simplificando", [[true, "Incluir"], [false, "Não"]]),
         opcao("materia", "Sobre a matéria", [["junto", "Depois do comentário"], ["pagina", "Em página própria"], [false, "Não"]]),
         /* com figura toda ficha vira duas páginas; sem, 4 em 10 cabem numa */
