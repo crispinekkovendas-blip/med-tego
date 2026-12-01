@@ -9,8 +9,10 @@ referências, Simplificando, **uma figura por questão** (Wikimedia Commons,
 licença livre) e, quando a questão depende dela, **a imagem da própria
 prova**. Sem framework, sem build, sem servidor. Irmão dos bancos SUS-SP
 (`med/susp/`) e AMRIGS (`med/amrigs/`), de onde herdou o motor inteiro
-(caderno em fluxo corrido, preto e branco, cinco QR codes por ficha,
-marca-texto e post-its em OpenDyslexic, uma apostila por área).
+(caderno preto e branco, cinco QR codes por ficha, marca-texto e post-its em
+OpenDyslexic, uma apostila por área). Desde 2026-12-01 cada questão começa no
+alto de uma página, e o branco que ficaria no pé da página anterior vira
+quadriculado de anotações (ver "Caderno: cada questão no alto da página").
 
 | O quê | Onde |
 |---|---|
@@ -286,6 +288,29 @@ abertura do comentário "Questão N (TEGO Ginecologia 2025)"; o crédito da
 imagem da banca com FEBRASGO; a projeção da página e do caderno, que fala dos
 60% em cada prova (não há Certificado de Bom Desempenho); as chaves do
 localStorage `tego:*`; e o cabeçalho corrido "Caderno TEGO · FEBRASGO".
+
+### Caderno: cada questão no alto da página
+
+Pedido do usuário (2026-12-01): a questão nunca começa no meio da página, e o
+branco que sobra antes dela é preenchido pelo quadriculado de escrever. No
+impresso, `.questao { break-before: page }`; o divisor da área abre a página e
+a primeira ficha vem embaixo dele (`.divisor + .questao { break-before: auto
+}`). O `pdf.py` imprime cada apostila duas vezes: na 1ª lê em que página cada
+ficha começa e mede o branco no pé da última página dela (o ponto mais baixo
+pintado na área útil que não seja fundo branco); na 2ª passa as páginas
+(`&paginas=`) e esses milímetros (`&sobra=`, menos 1,5 mm de folga) pela URL,
+e o `caderno.js` soma a sobra à pauta "Minhas anotações" (`.notas .linhas {
+min-height: calc(50mm + var(--sobra, 0mm)) }`). A conferência do PDF final
+exige cada ficha no alto da sua página (cabeçalho até 25 mm do topo), nas
+mesmas páginas da 1ª passada, e no máximo 6 mm em branco no pé da última
+página de cada uma. Impresso pelo navegador, sem a medida, a ficha começa no
+alto da página e a pauta fica com os 50 mm. Os blocos que não se partem
+(figura, post-its, faixa dos QR codes) ainda podem deixar um resto de página
+no meio de uma ficha. No mesmo dia, a etiqueta que o `pdf.py` procura passou a
+ser a do cabeçalho da ficha ("TEGO Ginecologia 2025 · Questão 45"): a de antes
+("Questão 45 · TEGO Ginecologia 2025") é a linha de fonte do fim do
+comentário, e o índice das apostilas impressas até então apontava a página em
+que o comentário de cada ficha terminava, não a em que ela começava.
 
 ## Verificação
 

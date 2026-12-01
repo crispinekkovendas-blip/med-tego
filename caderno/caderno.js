@@ -37,6 +37,11 @@
      começou e imprime de novo com ?paginas=6,10,13,… (na ordem das fichas);
      sem isso, o índice traz a estimativa medida no navegador */
   const PAGINAS_URL = (() => { try { return (new URLSearchParams(window.location.search).get("paginas") || "").split(",").filter(Boolean).map(Number); } catch (e) { return []; } })();
+  /* o pé da página, pela URL: cada questão começa no alto de uma página, e pdf.py mede, na 1ª passada, os
+     mm em branco no pé da última página de cada ficha; na 2ª passa ?sobra=12.5,0,48.2,… (na ordem das
+     fichas) e o caderno soma isso à pauta "Minhas anotações" — o quadriculado vai até o fim da folha.
+     Impresso pelo navegador, sem a medida, a pauta fica com os 50 mm */
+  const SOBRA_URL = (() => { try { return (new URLSearchParams(window.location.search).get("sobra") || "").split(",").filter(s => s !== "").map(Number); } catch (e) { return []; } })();
   const gravar = () => { try { localStorage.setItem(CH, JSON.stringify(op)); } catch (e) { /* sem armazenamento */ } };
   let op = normalizar(daUrl(ler()));
   if (op.area !== "todas" && !NOME_AREA[op.area]) op.area = "todas";
@@ -252,7 +257,11 @@
           apoio = h("div", { class: "texto" }, h("p", { class: "rot" }, fim > i ? `Texto para as fichas ${dois(numero)} a ${dois(fim + 1)}` : `Texto para a ficha ${dois(numero)}`), h("div", { html: q.texto }));
         } else apoio = h("p", { class: "texto-ref" }, `Texto de apoio: o mesmo da ficha ${dois(ini + 1)}.`);
       }
-      itens.push(...ficha(q, numero, apoio));
+      /* ?sobra=: a pauta da última ficha da questão cresce até o pé da página (--sobra em .notas .linhas) */
+      const fichasQ = ficha(q, numero, apoio);
+      const sobra = SOBRA_URL[numero - 1], pauta = fichasQ[fichasQ.length - 1].querySelector(".linhas");
+      if (pauta && Number.isFinite(sobra) && sobra > 0) pauta.setAttribute("style", `--sobra: ${sobra.toFixed(1)}mm`);
+      itens.push(...fichasQ);
     });
     return h("section", { class: "pagina questoes" }, h("h2", null, h("span", { class: "sec" }, "Fichas"), "Questões comentadas"), itens);
   }
@@ -300,9 +309,9 @@
   }
 
   const raiz = document.getElementById("app");
-  /* Fluxo corrido: a ficha tem a altura do conteúdo e a seguinte começa logo
-     depois. A medida só serve ao índice no navegador — uma estimativa pela
-     posição de cada ficha dentro da seção, na geometria da folha impressa
+  /* Cada ficha começa no alto de uma página (a primeira, embaixo do divisor da
+     área). A medida só serve ao índice no navegador — uma estimativa pelas
+     páginas que cada ficha ocupa, na geometria da folha impressa
      (classe "medindo" no body); nos PDFs publicados o pdf.py lê as páginas
      reais e as passa pela URL (?paginas=). Só no navegador: o DOM de
      mentira do harness não mede. */
@@ -318,12 +327,14 @@
     document.body.classList.add("medindo");
     const paginasDe = sel => { const el = document.querySelector(sel); return el ? Math.max(1, Math.ceil((el.getBoundingClientRect().height - 1) / pagina)) : 0; };
     const antes = paginasDe(".pagina.capa") + paginasDe(".pagina.folha") + paginasDe(".pagina.mapa");
-    const secao = document.querySelector(".questoes") || fichas[0].parentNode;
-    const topo = secao.getBoundingClientRect().top;
-    const paginaDe = {};
+    /* a próxima ficha começa depois das páginas que a anterior ocupa (com o divisor, quando ele vem antes) */
+    const paginaDe = {}; let proxima = antes + 1;
     fichas.forEach(f => {
       const id = f.getAttribute("data-id");
-      if (!f.classList.contains("materia-pagina") && !(id in paginaDe)) paginaDe[id] = antes + Math.floor((f.getBoundingClientRect().top - topo) / pagina) + 1;
+      const r = f.getBoundingClientRect(), d = f.previousElementSibling;
+      const alto = r.height + (d && d.classList.contains("divisor") ? r.top - d.getBoundingClientRect().top : 0);
+      if (!f.classList.contains("materia-pagina") && !(id in paginaDe)) paginaDe[id] = proxima;
+      proxima += Math.max(1, Math.ceil((alto - 1) / pagina));
     });
     document.body.classList.remove("medindo");
     if (!PAGINAS_URL.length) preencherIndice(Object.values(paginaDe));

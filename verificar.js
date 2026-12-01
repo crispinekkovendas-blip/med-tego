@@ -432,7 +432,11 @@ for (const arq of ["banco.js", "app.js", "app.css", "index.html", "caderno/cader
   /* fluxo corrido: a ficha tem a altura do conteúdo, a seguinte começa logo depois, nada fica em branco */
   exige(!/\.questao\s*\{[^}]*min-height/.test(css) && !/\.questao\.(dupla|tripla)/.test(css), "caderno.css: fluxo corrido — a ficha não pode ter min-height nem as classes dupla/tripla (uma ficha curta deixaria o resto da página em branco)");
   exige(!/classList\.add\("(dupla|tripla)"\)/.test(fs.readFileSync(path.join(AQUI, "caderno", "caderno.js"), "utf8")), "caderno.js: não pode marcar fichas como dupla/tripla (fluxo corrido)");
-  exige(/\.questao\s*\{[^}]*margin:\s*0 0 6mm;[^}]*break-after:\s*auto/.test(css), "caderno.css: no impresso a ficha seguinte começa logo depois da anterior (.questao { margin: 0 0 6mm; break-after: auto } no @media print)");
+  /* cada questão começa no alto de uma página (2026-12-01): a ficha abre página, o divisor da área abre a
+     página e a primeira ficha vem embaixo dele; o pé da última página vira quadriculado (pdf.py mede, ?sobra=) */
+  exige(/\.questao\s*\{[^}]*break-before:\s*page/.test(css) && /\.divisor\s*\{[^}]*break-before:\s*page/.test(css) && /\.divisor \+ \.questao\s*\{[^}]*break-before:\s*auto/.test(css), "caderno.css: no impresso cada questão começa no alto de uma página (.questao { break-before: page }, .divisor { break-before: page } e .divisor + .questao { break-before: auto } no @media print)");
+  const pdfpy = fs.readFileSync(path.join(AQUI, "ferramentas", "pdf.py"), "utf8");
+  exige(/def sobras\(/.test(pdfpy) && /&sobra=/.test(pdfpy) && /if s > SOBRA_MAX_MM:/.test(pdfpy) && /if topo > TOPO_MAX_MM:/.test(pdfpy), "ferramentas/pdf.py: precisa medir o branco no pé da última página de cada ficha (sobras), passá-lo pela URL (&sobra=) e conferir o PDF final (cabeçalho até TOPO_MAX_MM do topo, no máximo SOBRA_MAX_MM em branco no pé)");
   exige(/\.questao > header\s*\{[^}]*break-after:\s*avoid/.test(css), "caderno.css: o cabeçalho da ficha não pode ficar órfão no fim da página (.questao > header { break-after: avoid })");
   /* figuras: altura limitada na ficha, medida refeita quando as imagens
      carregam, e a versão ampliada da página cobre a tela */
@@ -440,7 +444,7 @@ for (const arq of ["banco.js", "app.js", "app.css", "index.html", "caderno/cader
   exige(/"load"/.test(cjs), "caderno.js: a medida das fichas precisa ser refeita depois que as imagens carregam (evento load)");
   exige(/\.ampliar\s*\{[^}]*position:\s*fixed/.test(acss), "app.css: falta .ampliar { position: fixed … } (a figura ampliada precisa cobrir a tela)");
   /* Sobre a matéria: ficha de três páginas, caixa do Ponto clínico nos dois CSS */
-  exige(/\.notas \.linhas\s*\{[^}]*min-height:\s*50mm/.test(css), "caderno.css: a pauta de anotações (.notas .linhas) precisa de 50 mm fixos (no fluxo corrido ela não cresce até o fim da página)");;
+  exige(/\.notas \.linhas\s*\{[^}]*min-height:\s*calc\(50mm \+ var\(--sobra, 0mm\)\)/.test(css), "caderno.css: a pauta de anotações (.notas .linhas) precisa de 50 mm mais o branco do pé da página (min-height: calc(50mm + var(--sobra, 0mm)))");
   exige(/\.notas \.termos\s*\{[^}]*height:\s*40mm/.test(css), "caderno.css: o quadro dos termos-chave (.notas .termos) precisa de 40 mm fixos");
   exige(/pauta: "quadriculado"/.test(cjs), "caderno.js: a pauta padrão precisa ser a quadriculada");
   exige(/\.notas\.quadriculado \.linhas[^{]*\{[^}]*background-size:\s*5mm 5mm/.test(css), "caderno.css: a pauta quadriculada (.notas.quadriculado .linhas) precisa do quadriculado de 5 mm");
@@ -829,7 +833,8 @@ const todos = (el, sel) => el.querySelectorAll(sel);
       const { window: w3, app: app3 } = domDeMentira();
       const n3 = Q.filter(q => q.area === a0.id).length;
       const lista3 = Array.from({ length: n3 }, (_, i) => 5 + 3 * i);
-      w3.location.search = `?area=${a0.id}&paginas=${lista3.join(",")}`;
+      const sobra3 = Array.from({ length: n3 }, (_, i) => (i % 3) * 20.5);
+      w3.location.search = `?area=${a0.id}&paginas=${lista3.join(",")}&sobra=${sobra3.join(",")}`;
       const c3 = contexto(w3);
       vm.runInContext(src, c3, { filename: "banco.js" });
       vm.runInContext(fs.readFileSync(path.join(AQUI, "caderno", "qrcode.js"), "utf8"), c3, { filename: "qrcode.js" });
@@ -842,6 +847,9 @@ const todos = (el, sel) => el.querySelectorAll(sel);
       exige(pags.length === n3 && pags.every((p, i) => p === `página ${lista3[i]}`), `com ?paginas= na URL o mapa de temas não mostra essas páginas como \"página N\", na ordem (${pags.slice(0, 4)})`);
       const pagsG = todos(app3, ".chave").flatMap(t => todos(t, "tbody")).flatMap(t => todos(t, "tr")).map(tr => (tr.querySelector(".pag") || {}).textContent);
       exige(pagsG.length === n3 && pagsG.every((p, i) => p === `página ${lista3[i]}`), "com ?paginas= na URL o gabarito resumido não mostra as mesmas páginas");
+      /* o pé da página: com ?sobra= (mm, na ordem das fichas) a pauta de cada ficha leva o seu --sobra; zero não leva nada */
+      const pautas3 = todos(app3, ".questao").filter(f => !f.className.includes("materia-pagina")).map(f => f.querySelector(".linhas"));
+      exige(pautas3.length === n3 && pautas3.every((l, i) => !!l && (sobra3[i] > 0 ? l.attrs.style === `--sobra: ${sobra3[i].toFixed(1)}mm` : !l.attrs.style)), `com ?sobra= na URL a pauta (.notas .linhas) de cada ficha não recebe o --sobra da sua posição (${pautas3.slice(0, 3).map(l => l && l.attrs.style)})`);
     }
     /* uma edição, outro nome */
     const f0 = B.meta.fontes.find(f => Q.some(q => q.fonte === f.id));

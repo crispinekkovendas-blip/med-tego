@@ -155,9 +155,9 @@ table.chave td.pag { font-weight: 400; color: var(--ink-2); width: 18mm; font-si
 /* 256 mm: 297 − 14 − 16 de margens − 6 do rodapé − 5 de folga para o
    arredondamento do navegador, para nenhuma ficha vazar para a página seguinte */
 :root { --pagina: 256mm; }
-/* fluxo corrido (2026-10-27, a pedido do usuário): a ficha tem a altura do seu conteúdo e a
-   seguinte começa logo depois — nenhuma página fica em branco por causa de uma ficha curta.
-   (--pagina segue servindo à estimativa do índice no navegador.) */
+/* a ficha tem a altura do seu conteúdo (sem min-height). No impresso, desde 2026-12-01, cada
+   questão começa no alto de uma página, e o pé da última página da ficha é preenchido pela pauta
+   (ver @media print e .notas .linhas). (--pagina segue servindo à estimativa do índice no navegador.) */
 .questao { margin: 0 0 7mm; border: 1px solid var(--line-2); border-radius: 3px;
   display: flex; flex-direction: column; }
 /* geometria de medida (caderno.js liga a classe no body só enquanto mede):
@@ -264,8 +264,9 @@ table.chave td.pag { font-weight: 400; color: var(--ink-2); width: 18mm; font-si
 .auto { display: flex; align-items: center; gap: 5mm; padding: 2.5mm 5mm; border-top: 1px dashed var(--line-2); font-family: var(--sans); font-size: 9pt; color: var(--ink-2); }
 .auto .caixa { display: inline-flex; align-items: center; gap: 1.6mm; }
 .auto .quadrado { display: inline-block; width: 3.6mm; height: 3.6mm; border: 1.2px solid var(--ink); border-radius: 1px; background: #fff; }
-/* O espaço do estudante tem tamanho fixo (no fluxo corrido nada cresce até o fim da folha):
-   40 mm de termos-chave e 50 mm de anotações. */
+/* O espaço do estudante: 40 mm de termos-chave e, em "Minhas anotações", 50 mm mais o branco que
+   sobraria no pé da última página da ficha (--sobra, medido pelo pdf.py e passado pela URL ?sobra=):
+   a questão seguinte começa no alto da página, e o quadriculado vai até o fim da folha. */
 .rascunho, .notas { margin: 0; padding: 2mm 5mm 3mm; border-top: 1px dashed var(--line-2); display: flex; flex-direction: column; min-height: 24mm; }
 .rascunho .rot, .notas .rot { display: block; margin-bottom: 1.5mm; }
 /* matemática: quadriculado de 5 mm, bem leve (linhas a 9% de opacidade),
@@ -274,7 +275,7 @@ table.chave td.pag { font-weight: 400; color: var(--ink-2); width: 18mm; font-si
   background-image: linear-gradient(to right, rgba(16,21,27,.09) 0.25mm, transparent 0.25mm), linear-gradient(to bottom, rgba(16,21,27,.09) 0.25mm, transparent 0.25mm);
   background-size: 5mm 5mm; background-position: 0 0; }
 /* português: pauta, quadriculado ou em branco */
-.notas .linhas { min-height: 50mm; }
+.notas .linhas { min-height: calc(50mm + var(--sobra, 0mm)); }
 /* o quadro dos termos-chave: 40 mm fixos, mesmo fundo da pauta; depois dele, "Minhas anotações" */
 .notas .termos { flex: none; height: 40mm; border: 1px solid rgba(16,21,27,.22); border-radius: 2px; }
 .notas .termos + .rot { margin-top: 2.5mm; }
@@ -334,9 +335,13 @@ table.chave td.pag { font-weight: 400; color: var(--ink-2); width: 18mm; font-si
      quadro dos termos não se parte, e os rótulos não ficam órfãos */
   .notas .termos { break-inside: avoid; page-break-inside: avoid; }
   .notas .rot { break-after: avoid; page-break-after: avoid; }
-  /* fluxo corrido: a ficha seguinte começa logo depois da anterior, na mesma página;
-     o cabeçalho da ficha não fica órfão no fim da folha; o título da seção some */
-  .questao { margin: 0 0 6mm; break-after: auto; page-break-after: auto; }
+  /* cada questão começa no alto de uma página (pedido do usuário, 2026-12-01; antes era o fluxo
+     corrido): a ficha abre página, e o branco que sobra no pé da última página dela vira quadriculado
+     (a pauta cresce com --sobra). O divisor da área abre a página e a primeira ficha vem logo embaixo
+     dele; o cabeçalho da ficha não fica órfão; o título da seção some */
+  .questao { margin: 0; break-before: page; page-break-before: always; break-after: auto; page-break-after: auto; }
+  .divisor { break-before: page; page-break-before: always; }
+  .divisor + .questao { break-before: auto; page-break-before: auto; }
   .questao > header { break-after: avoid; page-break-after: avoid; }
   .questoes > h2 { display: none; }
   h2 { break-after: avoid; page-break-after: avoid; }
