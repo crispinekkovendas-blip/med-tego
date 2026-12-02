@@ -20,7 +20,7 @@ quadriculado de anotações (ver "Caderno: cada questão no alto da página").
 | Caderno para imprimir | https://tego-febrasgo.vercel.app/caderno/ |
 | Vídeos — página de revisão (para o cliente) | https://tego-febrasgo.vercel.app/videos/ (os links curtos dos QR codes: `/v/<id>/q`, `/m`, `/mais`, `/flash`, `/mapa`) |
 | Deploy | Pelo GitHub Actions (`.github/workflows/conferir.yml`, a cada push na `main` ou à mão, desde 2026-11-12): o job `conferir` roda o harness, os testes, o README e os controles; o job `apostilas` imprime os PDFs com `pdf.py` (Chrome do runner) e publica com `vercel deploy --prod` usando o segredo `VERCEL_TOKEN` do repositório — sem o segredo, só guarda os PDFs no artefato `apostilas`. Projeto `tego`, domínio `tego-febrasgo.vercel.app` (`tego.vercel.app` já era de outra conta); git em `main`, remoto privado `crispinekkovendas-blip/med-tego`. `vercel.json` desliga o deploy automático do GitHub, porque um build a partir do git não teria os PDFs: o deploy é sempre pela CLI, no Actions ou local (`python ferramentas/pdf.py` e `npx vercel deploy --prod --yes` em `med/tego/`) |
-| PDFs prontos | https://tego-febrasgo.vercel.app/pdf/caderno-obst.pdf (volume 1, obst01–obst50), `caderno-obst-2.pdf` (volume 2, obst51–obst110) e `caderno-obst-3.pdf` (volume 3, obst111–obst175), `caderno-gine.pdf`, `caderno-repro.pdf`, `caderno-onco.pdf` e `caderno-masto.pdf`: uma apostila por área (a Obstetrícia, com 175 questões, em três volumes), paginada, com o índice dizendo a página de cada ficha — links no painel do caderno |
+| PDFs prontos | https://tego-febrasgo.vercel.app/pdf/caderno-obst.pdf (volume 1, obst01–obst50), `caderno-obst-2.pdf` (volume 2, obst51–obst110) e `caderno-obst-3.pdf` (volume 3, obst111–obst175), `caderno-gine.pdf` (volume 1, gine01–gine50) e `caderno-gine-2.pdf` (volume 2, gine51–gine87), `caderno-repro.pdf`, `caderno-onco.pdf` e `caderno-masto.pdf`: uma apostila por área (a Obstetrícia, com 175 questões, em três volumes; a Ginecologia, com 87, em dois), paginada, com o índice dizendo a página de cada ficha — links no painel do caderno |
 
 ## Números (2026-12-01, sessão 8: o lote 3 — as alternativas em imagem; as três edições inteiras, 360 de 360)
 
@@ -70,8 +70,11 @@ Ginecologia 2023 rendeu 25 de Ginecologia (`gine51`–`gine75`), 18 de Reproduç
 essa ordem, e inserir 2023 antes de 2022 renumeraria as questões já publicadas.
 A Obstetrícia, com 175 questões, sai em **três volumes** impressos
 (`caderno-obst.pdf` = obst01–obst50; `caderno-obst-2.pdf` = obst51–obst110;
-`caderno-obst-3.pdf` = obst111–obst175; `?volume=1|2|3` no caderno). Os cortes
-ficam em `meta.volumes` (`{ obst: [50, 110] }`, o último número de cada volume),
+`caderno-obst-3.pdf` = obst111–obst175; `?volume=1|2|3` no caderno). A
+Ginecologia, com 87, sai em **dois** desde 2026-12-02 (`caderno-gine.pdf` =
+gine01–gine50, as provas de 2025 e 2022; `caderno-gine-2.pdf` = gine51–gine87,
+a de 2023 e os lotes 2 e 3). Os cortes ficam em `meta.volumes` (`{ obst: [50,
+110], gine: [50] }`, o último número de cada volume),
 lidos pelo caderno, pelo `pdf.py` e pelo harness; as outras áreas saem numa
 apostila só.
 
@@ -304,8 +307,8 @@ min-height: calc(50mm + var(--sobra, 0mm)) }`). A conferência do PDF final
 exige cada ficha no alto da sua página (cabeçalho até 25 mm do topo), nas
 mesmas páginas da 1ª passada, e no máximo 6 mm em branco no pé da última
 página de cada uma (a primeira ficha, embaixo do divisor da área, pode descer
-15 mm a mais). Se a pauta, ao crescer, ainda deixa branco em alguma ficha (o
-Chrome às vezes a reparte de outro jeito), o `pdf.py` imprime de novo — até
+15 mm a mais). Se a pauta, ao crescer, ainda deixa branco em alguma ficha (a
+causa não foi apurada), o `pdf.py` imprime de novo — até
 cinco passadas — dando a essa ficha o que faltou; a que empurrar a ficha
 seguinte volta ao tamanho anterior. Os PDFs ficam no artefato mesmo quando a
 conferência falha. Impresso pelo navegador, sem a medida, a ficha começa no

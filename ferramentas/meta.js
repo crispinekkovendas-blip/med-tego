@@ -31,8 +31,10 @@ module.exports = {
   /* a área longa sai em volumes impressos (pdf.py, caderno ?volume=N, links do painel):
      cada número é o último id de um volume; a área sem entrada sai num volume só.
      Obstetrícia: vol. 1 = obst01–obst50 (2025), vol. 2 = obst51–obst110 (2023),
-     vol. 3 = obst111 em diante (o lote 2: a reserva de 2025 e 2022, sessão 7) */
-  volumes: { obst: [50, 110] },
+     vol. 3 = obst111 em diante (o lote 2: a reserva de 2025 e 2022, sessão 7).
+     Ginecologia (pedido do usuário, 2026-12-02): vol. 1 = gine01–gine50 (2025 e 2022),
+     vol. 2 = gine51 em diante (2023 e os lotes 2 e 3) */
+  volumes: { obst: [50, 110], gine: [50] },
   /* uma fonte por prova (a FEBRASGO numera Ginecologia e Obstetrícia de 1 a 60, cada
      uma); os cadernos oficiais de 2023 a 2026 só existem na área do candidato (eduCAT),
      por isso as edições públicas: 2022 (caderno oficial, hospedado pelos cursinhos) e

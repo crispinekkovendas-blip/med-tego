@@ -65,6 +65,9 @@ window.BANCO = {
       "obst": [
         50,
         110
+      ],
+      "gine": [
+        50
       ]
     },
     "fontes": [

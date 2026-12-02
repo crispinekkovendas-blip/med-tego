@@ -91,7 +91,7 @@
       h("div", { class: "cab" },
         h("div", null, h("h1", null, "Caderno para imprimir"), h("p", { class: "sub" }, `${n} fichas · cada questão sai com gabarito, comentário, figura, referências, Simplificando, Sobre a matéria, QR codes dos vídeos e pauta para anotar`),
           /* os PDFs prontos (ferramentas/pdf.py, opções padrão) ficam em /pdf/ */
-          h("p", { class: "sub pdfs" }, "PDF pronto, com as opções padrão (um por área, com o índice paginado; a Obstetrícia em volumes): ", AREAS.flatMap(a => Array.from({ length: nVolumes(a.id) }, (_, i) => i === 0 ? [a.nome, `../pdf/caderno-${a.id}.pdf`] : [`${a.nome} (vol. ${i + 1})`, `../pdf/caderno-${a.id}-${i + 1}.pdf`])).map(([t, href], i) => [i ? " · " : "", h("a", { href }, t)]))),
+          h("p", { class: "sub pdfs" }, "PDF pronto, com as opções padrão (um por área, com o índice paginado; a Obstetrícia e a Ginecologia em volumes): ", AREAS.flatMap(a => Array.from({ length: nVolumes(a.id) }, (_, i) => i === 0 ? [a.nome, `../pdf/caderno-${a.id}.pdf`] : [`${a.nome} (vol. ${i + 1})`, `../pdf/caderno-${a.id}-${i + 1}.pdf`])).map(([t, href], i) => [i ? " · " : "", h("a", { href }, t)]))),
         h("div", { class: "acoes" },
           h("a", { class: "acao", href: "../" }, "← Banco na tela"),
           h("a", { class: "acao", href: "../videos/", title: "Para o cliente: cada questão com os dois vídeos escolhidos, para vetar ou trocar" }, "Vídeos: página de revisão"),

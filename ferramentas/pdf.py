@@ -21,9 +21,8 @@ pintado na área útil — texto, imagem ou traço que não seja fundo branco); 
 soma à pauta "Minhas anotações": o quadriculado vai até o fim da folha. A
 conferência exige cada ficha no alto da sua página (cabeçalho a até
 TOPO_MAX_MM do topo), nas mesmas páginas da 1ª passada, e no máximo
-SOBRA_MAX_MM em branco no pé da última página de cada uma. Quando a pauta
-cresce, o Chrome às vezes a reparte de outro jeito entre as páginas e ainda
-sobra branco: da 3ª passada em diante (até MAX_PASSADAS) a ficha que ficou
+SOBRA_MAX_MM em branco no pé da última página de cada uma. Às vezes a pauta
+cresce e ainda sobra branco (a causa não foi apurada): da 3ª passada em diante (até MAX_PASSADAS) a ficha que ficou
 com branco ganha o que faltou; a que empurrar a ficha seguinte para outra
 página volta ao tamanho anterior e não cresce mais. A primeira ficha vem
 embaixo do divisor da área, que tem DIVISOR_MM a mais no alto da página.
