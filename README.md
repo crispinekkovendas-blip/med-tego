@@ -303,7 +303,12 @@ e o `caderno.js` soma a sobra à pauta "Minhas anotações" (`.notas .linhas {
 min-height: calc(50mm + var(--sobra, 0mm)) }`). A conferência do PDF final
 exige cada ficha no alto da sua página (cabeçalho até 25 mm do topo), nas
 mesmas páginas da 1ª passada, e no máximo 6 mm em branco no pé da última
-página de cada uma. Impresso pelo navegador, sem a medida, a ficha começa no
+página de cada uma (a primeira ficha, embaixo do divisor da área, pode descer
+15 mm a mais). Se a pauta, ao crescer, ainda deixa branco em alguma ficha (o
+Chrome às vezes a reparte de outro jeito), o `pdf.py` imprime de novo — até
+cinco passadas — dando a essa ficha o que faltou; a que empurrar a ficha
+seguinte volta ao tamanho anterior. Os PDFs ficam no artefato mesmo quando a
+conferência falha. Impresso pelo navegador, sem a medida, a ficha começa no
 alto da página e a pauta fica com os 50 mm. Os blocos que não se partem
 (figura, post-its, faixa dos QR codes) ainda podem deixar um resto de página
 no meio de uma ficha. No mesmo dia, a etiqueta que o `pdf.py` procura passou a

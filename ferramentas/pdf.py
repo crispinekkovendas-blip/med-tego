@@ -21,7 +21,12 @@ pintado na área útil — texto, imagem ou traço que não seja fundo branco); 
 soma à pauta "Minhas anotações": o quadriculado vai até o fim da folha. A
 conferência exige cada ficha no alto da sua página (cabeçalho a até
 TOPO_MAX_MM do topo), nas mesmas páginas da 1ª passada, e no máximo
-SOBRA_MAX_MM em branco no pé da última página de cada uma.
+SOBRA_MAX_MM em branco no pé da última página de cada uma. Quando a pauta
+cresce, o Chrome às vezes a reparte de outro jeito entre as páginas e ainda
+sobra branco: da 3ª passada em diante (até MAX_PASSADAS) a ficha que ficou
+com branco ganha o que faltou; a que empurrar a ficha seguinte para outra
+página volta ao tamanho anterior e não cresce mais. A primeira ficha vem
+embaixo do divisor da área, que tem DIVISOR_MM a mais no alto da página.
 
 As opções do caderno vão pela URL (?area=ped&materia=pagina…), que caderno.js
 lê sem gravar; o padrão é Sobre a matéria depois do comentário, com figuras
@@ -109,6 +114,8 @@ PT_POR_MM = 72 / 25.4
 FOLGA_MM = 1.5      # a pauta cresce um pouco menos que o branco medido: o arredondamento do Chrome não abre página
 SOBRA_MAX_MM = 6    # conferência: no pé da última página de cada ficha sobram no máximo 6 mm em branco
 TOPO_MAX_MM = 25    # conferência: o cabeçalho da ficha fica no alto da página (a primeira vem embaixo do divisor da área)
+DIVISOR_MM = 15     # o divisor da área (abre a página da 1ª ficha): o cabeçalho dela pode descer isso a mais
+MAX_PASSADAS = 5    # 1ª mede; da 2ª em diante a pauta cresce, e de novo onde ainda sobrou branco
 
 def fim_do_conteudo(pagina):
     """a altura (pt, do topo da folha) do ponto mais baixo pintado na área útil da página: texto, imagem
@@ -146,9 +153,10 @@ def conferir_pdf(caminho, etiquetas, ini_antes=None):
     if idx != ini: problemas.append("índice: o mapa diz %s… e as fichas começam em %s…" % (idx[:6], ini[:6]))
     if ini_antes is not None and ini != ini_antes: problemas.append("a pauta do pé da página empurrou fichas: na 1ª passada começavam em %s…, agora em %s…" % (ini_antes[:6], ini[:6]))
     m = MARGEM_MM * PT_POR_MM
-    for et, p in zip(etiquetas, ini):
+    for i, (et, p) in enumerate(zip(etiquetas, ini)):
         if p is None: continue
-        topo = (min(r.y0 for r in doc[p - 1].search_for(et)) - m) / PT_POR_MM
+        # a 1ª ficha vem logo embaixo do divisor da área, que abre a página: desconta a altura dele
+        topo = (min(r.y0 for r in doc[p - 1].search_for(et)) - m) / PT_POR_MM - (DIVISOR_MM if i == 0 else 0)
         if topo > TOPO_MAX_MM: problemas.append("ficha '%s' não começa no alto da página %d (cabeçalho a %.0f mm do topo)" % (et, p, topo))
     if None not in ini:
         for et, s in zip(etiquetas, sobras(caminho, ini)):
@@ -188,11 +196,33 @@ if __name__ == "__main__":
             if None in ini: print("   !", etiqueta, "ficha sem etiqueta na 1ª passada", flush=True); erros += 1; continue
             sob = sobras(caminho, ini)
             print("   %s: 1ª passada, branco no pé das fichas: média %.0f mm, maior %.0f mm" % (etiqueta, sum(sob) / len(sob), max(sob)), flush=True)
-            # 2ª passada: o índice exato e a pauta até o pé da página, pela URL
-            pauta = ",".join("%.1f" % max(0.0, s - FOLGA_MM) for s in sob)
-            if imprimir(nome, "%s&paginas=%s&sobra=%s" % (consulta, ",".join(map(str, ini)), pauta)) is None: erros += 1; continue
+            # 2ª passada: o índice exato e a pauta até o pé da página, pela URL; da 3ª em diante, só se
+            # alguma ficha ainda deixou branco no pé: ela ganha o que faltou (a que empurrar a seguinte
+            # volta ao tamanho anterior e trava)
+            pauta = [max(0.0, s - FOLGA_MM) for s in sob]; antes = [0.0] * len(pauta); travadas = set()
+            historico = {k: ["%.0f" % s] for k, s in enumerate(sob)}; falhou = False
+            for passada in range(2, MAX_PASSADAS + 1):
+                if imprimir(nome, "%s&paginas=%s&sobra=%s" % (consulta, ",".join(map(str, ini)), ",".join("%.1f" % x for x in pauta))) is None: falhou = True; break
+                agora = inicios(caminho, ets)
+                if None in agora: break
+                if agora != ini:
+                    j = next(k for k in range(len(ini)) if agora[k] != ini[k])
+                    if j == 0 or passada == MAX_PASSADAS: break
+                    pauta[j - 1] = antes[j - 1]; travadas.add(j - 1)
+                    print("   %s: %dª passada, a pauta da ficha '%s' empurrou a seguinte: volta a %.1f mm" % (etiqueta, passada, ets[j - 1], pauta[j - 1]), flush=True)
+                    continue
+                falta = sobras(caminho, agora)
+                for k, w in enumerate(falta): historico[k].append("%.0f" % w)
+                crescer = [k for k, w in enumerate(falta) if w > SOBRA_MAX_MM and k not in travadas]
+                if not crescer or passada == MAX_PASSADAS: break
+                antes = list(pauta)
+                for k in crescer: pauta[k] += falta[k] - FOLGA_MM
+                print("   %s: %dª passada, %d ficha(s) ainda com branco no pé: a pauta delas cresce de novo" % (etiqueta, passada, len(crescer)), flush=True)
+            if falhou: erros += 1; continue
             problemas = conferir_pdf(caminho, ets, ini)
             for pr in problemas: print("   !", etiqueta, pr, flush=True)
+            for k, h in historico.items():
+                if len(h) > 1 and float(h[-1]) > SOBRA_MAX_MM: print("     (branco no pé de '%s', mm por passada: %s; pauta +%.1f mm)" % (ets[k], " → ".join(h), pauta[k]), flush=True)
             print("   %s: %s" % (etiqueta, "índice e rodapé conferem" if not problemas else "%d problema(s)" % len(problemas)), flush=True)
             erros += len(problemas)
     finally:

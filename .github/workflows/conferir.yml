@@ -68,6 +68,8 @@ jobs:
           CHROME: /usr/bin/google-chrome
         run: python ferramentas/pdf.py
       - name: Guardar os PDFs como artefato
+        # também quando a conferência do pdf.py falha: os PDFs ficam para inspeção (a produção não muda)
+        if: ${{ !cancelled() }}
         uses: actions/upload-artifact@v4
         with:
           name: apostilas
