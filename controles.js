@@ -16,7 +16,7 @@
    Não vai para o deploy (.vercelignore). */
 const fs = require("fs"), path = require("path"), cp = require("child_process");
 const DIR = __dirname;
-const ARQS = ["banco.js", "app.js", "app.css", "caderno/caderno.js", "caderno/caderno.css", "videos.json", "v/destino.js"];
+const ARQS = ["banco.js", "app.js", "app.css", "caderno/caderno.js", "caderno/caderno.css", "videos.json", "v/destino.js", "ferramentas/pdf.py"];
 const originais = Object.fromEntries(ARQS.map(a => [a, fs.readFileSync(path.join(DIR, a), "utf8")]));
 
 function roda() {
